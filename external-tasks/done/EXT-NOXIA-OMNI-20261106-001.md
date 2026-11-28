@@ -1,7 +1,7 @@
 ---
 id: EXT-NOXIA-OMNI-20261106-001
 title: Omnizedenz-Symbolik für NOXIA-Ontogenese fachlich abgleichen
-status: open
+status: done
 source: NOXIA
 target: OMNI
 created: 2026-11-06
@@ -30,3 +30,15 @@ Dokumentierter, versionierter Mapping-Vorschlag mit Provenienz, Ungewissheiten u
 
 ## Hinweise
 NOXIA-Ausgangspunkt: PR #598, docs/research/omnizedenz-ontogenesis-v0.1.md. Kanonische External Task nach ECO-ARC-0006.
+
+## Erledigt
+
+Status: done – Ökosystem-Kreislauf (Claude), 28.11.2026, Branch `claude/EXT-NOXIA-OMNI-20261106-001`.
+
+## Umgesetzt
+
+- Mapping-Vorschlag `docs/anschluesse/2026-11-28-noxia-ontogenese-symbol-mapping-v0.1.md` (`MAP:OMNI-NOXIA:ONTOGENESE:0.1.0`): kanonische Bedeutung, Status und Fundstelle je Symbol (Kanonstand `main`@`ec88b72`), Abgleich mit dem NOXIA-Prototyp, getrennt nach philosophischer Bedeutung, experimenteller Operationalisierung und offenen Hypothesen; Vertragsentwurf (nur lesende Annotation) und reproduzierbare Prüffälle PF-01 bis PF-07.
+- Befund: Die NOXIA-Proxys für Avi, Nunc, Ori und Val fangen nur Nebenaspekte; Reso, Ira, Kora und Lume sind im Prototyp bereits richtig zurückhaltend. Kora (`[H]`, ethisches Kernprinzip) bleibt unoperationalisiert; ob es auf Lernvorgänge abgebildet werden soll, ist eine Kanonfrage für Thomas.
+- Keine Änderung an `src/content/symbole/` und keine produktive Kopplung.
+- Rückmeldung an NOXIA als Umschlag `.kueper/outbox/EXT-NOXIA-OMNI-20261106-001--NOXIA--ontogenese-symbol-mapping.json`.
+- Fundstelle: Das NOXIA-Protokoll liegt nicht unter `docs/research/`, sondern unter `noxiagame/docs/design/prototypen/598-mehrzweck-objekte/` (PR #598 ohne Merge geschlossen).
