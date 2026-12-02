@@ -1,0 +1,11 @@
+{
+  "target": "BW",
+  "title": "ENDIA Band 1, Kapitel 7: Omnizedenz-Herleitung „omni + sentire“ an den Kanon anpassen oder als Frühdeutung kennzeichnen",
+  "reason": "omnizedenz.org Issue #4: Die ENDIA-Fassung von Kapitel 7 (Drive-Datei 1gY1rOIcFRMb1cMofqj7olgNEXzbEjQds, von Bücherwelten als ABGEGLICHEN geführt) leitet Omnizedenz aus „omni + sentire“ her und erklärt es als „mit allem mitschwingen“. Kanonentscheidung vom 09.09.2026 (Kommentar in Issue #4): Omnizedenz = omni + Zedenz; Zedenz ist aus Transzendenz ohne trans- gewonnen. So steht es auf omnizedenz.org (src/pages/index.astro, src/pages/philosophie.astro) und in src/content/archiv/konsistenzmatrix-2026-09-16.md („Alternative Herleitungen sind keine Varianten des Kanons“). Das ENDIA-Manuskript liegt nicht auf GitHub; Autorenzuständigkeit laut works/endia-band-1/work.yaml bei buecherwelten.",
+  "requested_change": "Bei der Übernahme bzw. Überarbeitung von ENDIA Band 1, Kapitel 7 die Herleitung entweder an den Kanon angleichen (omni + Zedenz aus Transzendenz ohne trans-) oder sie ausdrücklich als figureninterne, frühe oder irrige Eigenherleitung kennzeichnen, die die Erzählung als solche erkennbar macht. Welche der beiden Lösungen gilt, ist eine Autorenentscheidung; die gewählte Lösung in den Werkmetadaten oder Redaktionsentscheidungen von ENDIA vermerken. Die Omnizedenz-Herleitung selbst nicht ändern.",
+  "expected_result": "ENDIA Kapitel 7 widerspricht dem Omnizedenz-Kanon nicht mehr unkommentiert: Die Herleitung ist angeglichen oder als Frühdeutung markiert, und die Entscheidung ist in buecherwelten dokumentiert.",
+  "priority": "low",
+  "parent_task": "omnizedenz.org#4",
+  "depth": 1,
+  "affects": ["BW", "ENDIA", "OMNI"]
+}
