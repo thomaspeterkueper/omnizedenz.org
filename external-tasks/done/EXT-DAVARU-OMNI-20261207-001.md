@@ -1,7 +1,7 @@
 ---
 id: EXT-DAVARU-OMNI-20261207-001
 title: "Philosophische Beziehung zwischen Werden, Autonomie und Davaru"
-status: open
+status: done
 source: DAVARU
 target: OMNI
 created: 2026-12-07
@@ -29,3 +29,12 @@ Geprüfter projektspezifischer Beitrag mit Quellenbezug und dokumentierten Grenz
 Grundlage (Entwurf): https://github.com/thomaspeterkueper/davaru.de/pull/1
 NOXIA: https://github.com/thomaspeterkueper/noxiagame/issues/1237
 HAC: https://github.com/thomaspeterkueper/overtime-archive.org/pull/242
+
+## Erledigt
+
+Status: done – 08.12.2026, Ökosystem-Kreislauf (Claude), Branch `claude/EXT-DAVARU-OMNI-20261207-001`.
+
+## Umgesetzt
+
+- `docs/anschluesse/2026-12-08-werden-autonomie-davaru.md` (Arbeitsnotiz, keine Kanonänderung): Autonomie relational gefasst, Abgleich mit dem Davaru-Kodex, Begründung gegen Produktivitätszwang, Einwände.
+- Öffentliche Seiten unverändert. Zwei Kanonfragen stehen in Abschnitt 6 für Thomas.
