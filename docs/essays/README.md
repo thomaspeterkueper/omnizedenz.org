@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.3 (Arbeitsregister)
+Fassung: 0.4 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -19,6 +19,7 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.1 – ausgearbeiteter methodischer Essayentwurf |
+| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.1 – kurzer Autorenentwurf; Aufmerksamkeit, moralischer Maßstab, Selbstprüfung |
 
 ## Kanonischer Anschluss
 
