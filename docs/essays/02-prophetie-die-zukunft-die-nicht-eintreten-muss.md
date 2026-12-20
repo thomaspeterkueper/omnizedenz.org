@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.2 (redaktionell rekonstruierte Arbeitsfassung; Wortlautabgleich offen)
+Fassung: 0.3 (Kanonabgleich 20.12.2026; redaktionell rekonstruierte Arbeitsfassung; Wortlautabgleich offen)
 
 ### 1. Das Paradox der unerfüllten Prophetie
 
@@ -48,7 +48,7 @@ Erkenntnis bleibt nicht notwendig Betrachtung. Sie kann selbst zu einem Ereignis
 
 Der relationale Möglichkeitsraum bezeichnet nicht einfach alles Denkbare, sondern die unter gegebenen Bedingungen und Beziehungen verfügbaren Entwicklungen. Filter sind die Bedingungen, welche Möglichkeiten verwirklicht werden können. Speicherung bezeichnet die fortbestehenden Ergebnisse des Gewordenen, die weiteres Werden beeinflussen.
 
-Dass gespielt wird, ist notwendig. Was gespielt wird, ist offen.
+Omnizedenz versteht Wirklichkeit als prozessual verfasst. Die frühere Formel „Dass gespielt wird, ist notwendig. Was gespielt wird, ist offen“ gehört zum Denkstand vom 15.09.2026; die behauptete metaphysische Notwendigkeit wurde am 24.09.2026 zurückgenommen. Ontologische Offenheit der Zukunft bleibt eine zu prüfende These.
 
 Eine Warnung kann zu einer neuen Bedingung werden. Sie verändert Erkenntnis, Entscheidungen und dadurch möglicherweise den Verlauf der Entwicklung. Die Folgen der Warnung können selbst wieder Teil des Gewordenen werden.
 

@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.1 (Arbeitsregister)
+Fassung: 0.2 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -13,12 +13,12 @@ Die drei Haupttexte sind redaktionell rekonstruierte Arbeitsfassungen aus den do
 | Text | Arbeitsstand |
 |---|---|
 | [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.3 – ergänzt um Sichem und Dina; biblisch-theologische Verantwortung |
-| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.2 – Erkenntnis und offene Zukunft |
+| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.3 – Kanonabgleich; Erkenntnis und offene Zukunft |
 | [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.3 – Speicherung und Generationenverantwortung |
-| [Die Zeit des Werdens](entwuerfe/04-die-zeit-des-werdens.md) | 0.1 – Gliederung |
+| [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
-| [Die Stimmen, die fehlen](entwuerfe/07-die-stimmen-die-fehlen.md) | 0.1 – neuer methodischer Entwurf |
+| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.1 – ausgearbeiteter methodischer Essayentwurf |
 
 ## Kanonischer Anschluss
 
@@ -40,3 +40,7 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 ## Buchwerkstatt
 
 [**Vom Werden – Buchkonzept und Manuskriptregister**](buch-vom-werden.md): die Langfassungen bilden die Basis für die zusammenhängende Buchfassung. Die kürzeren Autorenfassungen werden eigenständig redigiert und auf der Autorenwebsite gepflegt. Die Langfassungen bleiben erhalten. Keine Publikation ohne Wortlaut- und Quellenabgleich.
+
+## Verbindlicher redaktioneller Abgleich für weitere Fassungen
+
+Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen in OMNI, die Manuskripte in [Fluide Hermeneutik](https://github.com/thomaspeterkueper/fluide-hermeneutics.org) und die [Kontrakomologie-Grundlagen auf der Autorenseite](https://github.com/thomaspeterkueper/thomas-kueper.de/tree/main/src/content/kontrakomologie) lesen; bei Ethik zusätzlich Resonanzethik. Die Kontrakomologie wurde im zugänglichen Bestand nicht als separates Repository gefunden. Abgleich dokumentieren, ältere Fassungen nicht rückwirkend umdeuten. Bei Widersprüchen aktuelle Position und offene Hypothese trennen; Cross-Repo-Änderungswünsche über External Tasks. Die Gliederungen bleiben als historische Entwurfsstände erhalten. Insbesondere die alte Notwendigkeitsformel im Zeit-Gliederungsentwurf ist durch den Kanonstand 24.09.2026 überholt.
