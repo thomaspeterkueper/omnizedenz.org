@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.2 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.3 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -15,12 +15,14 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 | Teil | Kapitel | Manuskript |
 |---|---|---|
 | I – Ursprung | Warum Gott erschuf – die Schöpfungsgeschichte vom Großen und Kleinen | [Gliederung 0.1](entwuerfe/06-schoepfung-und-liebe.md) |
-| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.3](01-israel-im-spiegel-seiner-propheten.md) |
-| III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.3](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
-| IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.3](03-das-gedaechtnis-des-werdens.md) |
+| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.4](01-israel-im-spiegel-seiner-propheten.md) |
+| III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.4](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
+| IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.4](03-das-gedaechtnis-des-werdens.md) |
 | V – Zeit | Die Zeit des Werdens | [Essayentwurf 0.1](04-die-zeit-des-werdens.md) |
 | VI – Verstehen | Die Stimmen, die fehlen | [Essayentwurf 0.1](07-die-stimmen-die-fehlen.md) |
 | VII – Ethik | Die Ethik des Werdens | [Gliederung 0.1](entwuerfe/05-die-ethik-des-werdens.md) |
+
+Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Spielräume, die Nichtverwirklichung einer möglichen Zukunft und die Erinnerung an die Bedingungen ihres Ausbleibens. Die Anwendung von Fluider Hermeneutik und kontrakomologischem Lesen in Kapitel II verweist auf die eigenständige methodische Vertiefung in Kapitel VI. Die Autorenfassung 0.6 bleibt separat und wird hier nicht verändert.
 
 Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungsreihenfolge der Essays. Der Ursprung bildet den Einstieg, danach folgen Verantwortung, Zukunft, Vergangenheit, Zeit, Verstehen und Ethik. Reihenfolge und Titel bleiben ein Vorschlag.
 

@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.3 (Kanonabgleich 20.12.2026; redaktionell rekonstruierte Arbeitsfassung; Wortlautabgleich offen)
+Fassung: 0.4 – redaktionelle Arbeitsfassung (Querabgleich mit Essay I; Wortlaut- und Quellenabgleich offen)
 
 ### 1. Das Paradox der unerfüllten Prophetie
 
@@ -76,6 +76,8 @@ Wenn das angekündigte Ereignis ausbleibt, ist die Warnung dadurch nicht notwend
 
 Umgekehrt ist eine nicht eingetretene Vorhersage nicht schon deshalb wahr, weil man sie nachträglich als erfolgreiche Warnung ausgibt. Der Zusammenhang zwischen ursprünglichen Bedingungen, Warnung, Handlung und Ausgang bedarf einer nachvollziehbaren Begründung. Die nicht eingetretene Alternative ist nicht direkt beobachtbar.
 
+Eine verwandte, aber nicht mit Prophetie gleichzusetzende Form der Nichtverwirklichung ist der bewusste Verzicht auf eine Handlung. Im ersten Essay dieser Reihe wird dies am Beispiel Davids erörtert, der Saul verschont. Das Unterlassen einer möglichen Tat kann weitere Spielräume bewahren; umgekehrt kann auch Nichtstun angesichts erkennbaren Unrechts Spielraum zerstören. Entscheidend sind die konkreten Alternativen, Folgen und Handlungsmöglichkeiten, nicht die bloße Tatsache, dass etwas ausbleibt.
+
 Deuteronomium 18,20–22 erinnert an die Notwendigkeit der Prüfung prophetischer Aussagen. Die Frage nach Wahrheit wird durch die Frage nach Wirksamkeit ergänzt, nicht ersetzt.
 
 ### 8. Drei biblische Formen bedingter Zukunft
@@ -94,7 +96,7 @@ Die Verschonung einer Gemeinschaft ist keine für alle Zeiten gesicherte Zukunft
 
 Gerade eine erfolgreiche Warnung kann später unterschätzt werden, weil die Katastrophe, die ihre Bedeutung sichtbar gemacht hätte, ausblieb. Auch die Erkenntnis des verhinderten Ereignisses muss überliefert werden.
 
-Eine Gemeinschaft muss nicht nur bewahren, was geschehen ist. Sie muss auch zu verstehen versuchen, weshalb manches nicht geschehen ist.
+Eine Gemeinschaft muss nicht nur bewahren, was geschehen ist. Sie muss auch zu verstehen versuchen, weshalb manches nicht geschehen ist. Dabei wird nicht das ausgebliebene Ereignis selbst gespeichert, sondern gegebenenfalls die Warnung, die Reaktion und das Wissen um ihren Zusammenhang. Dieser Gedanke wird im [Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) vertieft.
 
 ### 10. Göttliches Wissen und die Offenheit der Zukunft
 
@@ -164,6 +166,6 @@ Göttliche Offenbarung, menschliche Erkenntnis und menschliches Handeln können 
 
 ### Arbeitsapparat
 
-Bibel: 1. Samuel 23,10–13; Deuteronomium 18,20–22; Jeremia 18,1–12; 26,17–23; Ezechiel 33,10–20; Amos 7–8; Jona 3–4.
+Bibel: 1. Samuel 23,10–13; 24 (Querverweis auf [Essay I](01-israel-im-spiegel-seiner-propheten.md)); Deuteronomium 18,20–22; Jeremia 18,1–12; 26,17–23; Ezechiel 33,10–20; Amos 7–8; Jona 3–4.
 
 Philosophische Gesprächspartner (Fundstellen/Primärquellen noch abgleichen): Aristoteles, De interpretatione 9; Gersonides, Die Kriege des Herrn; Luis de Molina, Concordia (1588); Alfred North Whitehead, Process and Reality (1929); Charles Hartshorne, The Divine Relativity (1948); Abraham Joshua Heschel, The Prophets (1962); Hans Jonas, Das Prinzip Verantwortung (1979); Clark Pinnock u. a., The Openness of God (1994); Jean-Pierre Dupuy, Pour un catastrophisme éclairé (2002).

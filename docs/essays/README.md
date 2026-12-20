@@ -4,17 +4,17 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.2 (Arbeitsregister)
+Fassung: 0.3 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
-Die drei Haupttexte sind redaktionell rekonstruierte Arbeitsfassungen aus den dokumentierten Gesprächsentwürfen und Rückmeldungen. Wo die jüngsten Gesprächsausgaben abgeschnitten waren, wurde der Gedankengang vervollständigt. Ein exakter Wortlautabgleich mit den letzten ungekürzten Fassungen steht aus. Die Versionsnummern bezeichnen die jeweiligen Arbeitsstände, keine autorisierten Druckfassungen.
+Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurück aus den dokumentierten Gesprächsentwürfen und Rückmeldungen. Wo die jüngsten Gesprächsausgaben abgeschnitten waren, wurde der Gedankengang vervollständigt. Ein exakter Wortlautabgleich mit den letzten ungekürzten Fassungen steht aus. Die Versionsnummern bezeichnen die jeweiligen Arbeitsstände, keine autorisierten Druckfassungen.
 
 | Text | Arbeitsstand |
 |---|---|
-| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.3 – ergänzt um Sichem und Dina; biblisch-theologische Verantwortung |
-| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.3 – Kanonabgleich; Erkenntnis und offene Zukunft |
-| [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.3 – Speicherung und Generationenverantwortung |
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.4 – Abgleich mit Autorenfassung 0.6; Sichem, fehlende Stimmen, Macht, Gewaltverzicht und Spielraum |
+| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.4 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
+| [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.4 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
 | [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
@@ -43,4 +43,4 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 
 ## Verbindlicher redaktioneller Abgleich für weitere Fassungen
 
-Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen in OMNI, die Manuskripte in [Fluide Hermeneutik](https://github.com/thomaspeterkueper/fluide-hermeneutics.org) und die [Kontrakomologie-Grundlagen auf der Autorenseite](https://github.com/thomaspeterkueper/thomas-kueper.de/tree/main/src/content/kontrakomologie) lesen; bei Ethik zusätzlich Resonanzethik. Die Kontrakomologie wurde im zugänglichen Bestand nicht als separates Repository gefunden. Abgleich dokumentieren, ältere Fassungen nicht rückwirkend umdeuten. Bei Widersprüchen aktuelle Position und offene Hypothese trennen; Cross-Repo-Änderungswünsche über External Tasks. Die Gliederungen bleiben als historische Entwurfsstände erhalten. Insbesondere die alte Notwendigkeitsformel im Zeit-Gliederungsentwurf ist durch den Kanonstand 24.09.2026 überholt.
+Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen in OMNI, die Manuskripte in [Fluide Hermeneutik](https://github.com/thomaspeterkueper/fluide-hermeneutics.org) und die [Kontrakomologie-Grundlagen auf der Autorenseite](https://github.com/thomaspeterkueper/thomas-kueper.de/tree/main/src/content/kontrakomologie) lesen; bei Ethik zusätzlich Resonanzethik. Die eigenständige [Contracomology-Webfassade](https://github.com/thomaspeterkueper/contracomology) ist inzwischen identifiziert; sie verweist auf den KG als fachliche Quelle. Abgeglichen wurden deshalb zusätzlich [KG-0017](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/docs/KG-0017-CONTRACOMOLOGY-CANON.md), das KG-Kernmodell und die Lesegrundlagen der Autorenseite. Abgleich dokumentieren, ältere Fassungen nicht rückwirkend umdeuten. Bei Widersprüchen aktuelle Position und offene Hypothese trennen; Cross-Repo-Änderungswünsche über External Tasks. Die Gliederungen bleiben als historische Entwurfsstände erhalten. Insbesondere die alte Notwendigkeitsformel im Zeit-Gliederungsentwurf ist durch den Kanonstand 24.09.2026 überholt.

@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.3 (redaktionell rekonstruierte Arbeitsfassung; Wortlautabgleich offen)
+Fassung: 0.4 – redaktionelle Arbeitsfassung (Querabgleich mit Essays I und II; Wortlaut- und Quellenabgleich offen)
 
 ### 1. Was bleibt?
 
@@ -240,6 +240,8 @@ Hier zeigt sich, weshalb die bloße Speicherung gesellschaftlicher Erkenntnisse 
 
 Eine Gemeinschaft muss nicht nur bewahren, was geschehen ist. Sie muss auch zu verstehen versuchen, weshalb manches nicht geschehen ist.
 
+Was dabei überliefert werden kann, ist nicht die unverwirklichte Zukunft selbst. Es sind Spuren der damaligen Bedingungen, der Warnung, der Entscheidungen und ihrer tatsächlichen Folgen. Auch der bewusste Verzicht auf eine Handlung kann so als Erkenntnis bewahrt werden. Die Gegenbeispiele – unterlassene Hilfe oder verdrängte Warnungen – erinnern daran, dass ein Nichtgeschehen allein kein ethisches Gütesiegel ist. Vgl. [Essay I](01-israel-im-spiegel-seiner-propheten.md) und [Essay II](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md).
+
 Die Erfahrung einer Generation schützt die nächste nicht automatisch.
 
 Entwicklung besteht deshalb nicht ausschließlich darin, neue Möglichkeiten hervorzubringen. Sie besteht auch darin, bereits gewonnene Möglichkeiten zu erhalten und die Bedingungen ihres Fortbestehens zu verstehen.
@@ -306,7 +308,7 @@ Doch nicht jede zusätzliche Handlungsmöglichkeit ist gleichermaßen schützens
 
 Heinz von Foersters ethischer Imperativ der Erweiterung von Wahlmöglichkeiten und Hans Jonas' Verantwortungsethik gegenüber zukünftigen Menschen sind nachträglich erkannte Gesprächspartner. Die Omnizedenz betrachtet insbesondere die geschichtliche Entwicklung der Möglichkeitsräume und die Bedingungen, unter denen weitere Generationen eigene Möglichkeiten hervorbringen können.
 
-Dabei geht es nicht allein um die Anzahl verfügbarer Entscheidungen. Auch ihre Qualität, ihre Folgen, ihre Umkehrbarkeit und die Verteilung realer Entwicklungsmöglichkeiten sind von Bedeutung.
+Dabei geht es nicht allein um die Anzahl verfügbarer Entscheidungen. Auch ihre Qualität, ihre Folgen, die Verteilung realer Entwicklungsmöglichkeiten und insbesondere die Regenerierbarkeit beschädigter Spielräume sind von Bedeutung. Regenerierbarkeit ist nach dem Kanonstand vom 24.09.2026 nicht mit einer Rückkehr zum früheren Zustand gleichzusetzen: Es geht darum, ob in der neuen Lage wieder eigener Spielraum entstehen kann.
 
 Die Möglichkeitsethik setzt eine normative Entscheidung voraus: dass die Fähigkeit anderer zum eigenständigen Werden einen Wert besitzt. Sie ist keine zwangsläufige Folgerung aus der bloßen Existenz dynamischer Systeme.
 

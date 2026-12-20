@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.3 (redaktionell rekonstruierte Arbeitsfassung; Wortlautabgleich offen)
+Fassung: 0.4 – Vertiefungsfassung (Abgleich mit Autorenfassung 0.6; Freigabe und vollständiger Quellenapparat offen)
 
 ### Einleitung – Der Spiegel
 
@@ -14,7 +14,11 @@ Es gehört zu den bemerkenswertesten Eigenschaften der hebräischen Bibel, dass 
 
 Die Fehler werden nicht verschwiegen. Sie werden überliefert.
 
-Zwei Beobachtungen gegenwärtiger Ereignisse waren Anlass dieses Essays: Die Zerstörung im Gazastreifen erinnerte mich an die Erzählung von Dina und Sichem in Genesis 34, die Auseinandersetzungen um politische Macht in Israel an die Königsüberlieferung im ersten Buch Samuel. Diese Assoziationen sind keine Behauptung, dass konkrete Ereignisse unserer Zeit vorhergesagt wurden. Sie führen vielmehr zur Frage, weshalb uns menschliche Verhaltensweisen aus Jahrtausende alten Schriften vertraut erscheinen.
+Der erste Gedanke kam mir vor dem Fernseher. Nach dem von der Hamas geführten Angriff vom 7. Oktober 2023, bei dem Menschen getötet und verschleppt wurden, sah ich in den Nachrichten die zunehmende Zerstörung im Gazastreifen und das Leid der dort lebenden Menschen. Ich erinnerte mich an die Geschichte von Dina und Sichem in Genesis 34: Aus einem Unrecht an einer Frau erwächst Gewalt gegen eine ganze Stadt. Mich beschäftigte die Frage, wie aus erfahrenem Unrecht neues Unrecht entstehen kann.
+
+Am 20. Dezember 2026 las ich bei ntv eine Meldung über Benjamin Netanjahus Aufruf zu fortgesetzten Protesten bis zum Sturz der Regierung seines Nachfolgers Gadi Eisenkot. Ein weiterer Bericht hielt auch seinen Aufruf zum Gewaltverzicht fest. Diesmal erinnerte ich mich an Saul und David.
+
+Diese beiden Erinnerungen waren der Anlass dieses Essays, nicht sein Beweis. Eine demokratische Auseinandersetzung ist kein antiker Thronkampf, und die Geschichte Sichems lässt sich nicht mit dem Krieg im Gazastreifen gleichsetzen. Mich beschäftigt weniger, ob die Bibel unsere Gegenwart vorhergesagt hat, als die Frage, weshalb uns menschliche Verhaltensweisen aus Jahrtausende alten Schriften vertraut erscheinen.
 
 Dabei müssen wir zwischen dem biblischen Israel, dem Judentum als lebendiger religiöser Tradition, dem modernen Staat Israel und seinen jeweiligen Regierungen unterscheiden. Gerade aus einer deutschen und christlich geprägten Perspektive ist zu beachten, dass prophetische Selbstkritik über Jahrhunderte von Christen gegen das Judentum gewendet wurde. Die innerjüdische Tradition der Selbstkritik bedarf keiner Wiederentdeckung durch das Christentum.
 
@@ -22,13 +26,17 @@ Wer Israel im Spiegel seiner Propheten betrachtet, darf nicht übersehen, dass e
 
 ### 1. Die Versuchung der Macht
 
-Bereits im ersten Buch Samuel wird die Einführung des Königtums von einer grundsätzlichen Warnung begleitet. Samuel beschreibt, wie der König Menschen und Besitz für seine eigenen Zwecke beanspruchen könnte (1. Samuel 8,10–18).
+Bereits im ersten Buch Samuel wird die Einführung des Königtums von einer grundsätzlichen Warnung begleitet. Die Söhne Samuels beugen das Recht; die Menschen verlangen nach einem König. Samuel beschreibt jedoch, wie der König Menschen und Besitz für seine eigenen Zwecke beanspruchen könnte (1. Samuel 8).
 
 Die politische Ordnung, die dem Schutz der Gemeinschaft dienen soll, kann sich gegen diese Gemeinschaft wenden.
 
-Die Überlieferung lehnt das Königtum nicht grundsätzlich ab. Das Königsgesetz begrenzt die Macht des Herrschers und fordert ihn auf, sich nicht über seine Mitmenschen zu erheben (Deuteronomium 17,14–20). Nicht die Existenz politischer Macht, sondern ihre Entgrenzung ist das Problem.
+Die Überlieferung lehnt das Königtum nicht grundsätzlich ab. Das Königsgesetz setzt der Anhäufung von Pferden, Frauen und Reichtum Grenzen. Es verpflichtet den König, eine Abschrift der Weisung anfertigen zu lassen und in ihr zu lesen, damit er sich nicht über seine Mitmenschen erhebt (Deuteronomium 17,14–20). Nicht die Existenz politischer Macht, sondern ihre Entgrenzung ist das Problem.
 
 In der Geschichte Sauls und Davids begegnet uns das Motiv eines Herrschers, der seinen möglichen Nachfolger als Bedrohung der eigenen Stellung wahrnimmt. Die Erzählung ist keine neutrale Chronik, sondern eine theologische Deutung des Herrschaftswechsels.
+
+Die Überlieferung bewahrt jedoch einen anderen möglichen Umgang mit Bedrohung. Im vierundzwanzigsten Kapitel verschont David den ihn verfolgenden Saul, obwohl seine Gefährten ihn zur Gewalt drängen. Seine Begründung liegt in Sauls Stellung als Gesalbter Gottes (1. Samuel 24,5–8). Das ist kein allgemeines politisches Programm und David wird dadurch nicht zum gewaltlosen Herrscher. Aber die Erzählung zeigt einen Menschen, der eine ihm offenstehende Handlung nicht vollzieht.
+
+Nicht nur das, was ein Mensch tut, bestimmt das weitere Werden. Auch das, worauf er bewusst verzichtet, kann die Bedingungen der Zukunft verändern. Davids Verzicht beendet den Konflikt nicht dauerhaft. Er verhindert jedoch in dieser Situation eine unwiderrufliche Tat. Darin liegt ein Unterschied zwischen der Beseitigung einer Gefahr und der Vernichtung des Menschen, von dem sie ausgeht.
 
 Auch David bleibt nicht von Kritik ausgenommen. Als er seine Stellung missbraucht und den Tod Urias herbeiführt, konfrontiert ihn Nathan mit dem Gleichnis vom reichen Mann, der dem Armen sein einziges Lamm nimmt. David empört sich und erkennt zunächst nicht, dass er über sich selbst urteilt. Nathan antwortet: „Du bist der Mann!“ (2. Samuel 12,7).
 
@@ -39,6 +47,8 @@ Was damals in der Sprache des Königtums beschrieben wurde, begegnet uns heute i
 Eine der folgenreichsten Fehlinterpretationen religiöser Erwählung besteht darin, sie als Privileg zu verstehen. Amos 3,2 verbindet die besondere Beziehung zwischen Gott und Israel mit der Verantwortung für das eigene Handeln. Deuteronomium 7,7–8 begründet Erwählung nicht mit der Größe des Volkes, sondern mit Gottes Zuwendung.
 
 Erwählung ist Beziehung und Verpflichtung.
+
+Amos 9,7 stellt Israels Auszug aus Ägypten neben die Wege anderer Völker: Auch die Philister und Aramäer werden als Gegenstand göttlichen Handelns genannt. Diese Aussage hebt die besondere Beziehung Israels zu Gott nicht auf. Sie widerspricht aber der Vorstellung, Gottes geschichtliche Zuwendung sei auf die eigene Gemeinschaft beschränkt.
 
 Wer sich auf Gott beruft, entzieht sich damit nicht dem moralischen Urteil. Er unterstellt sich ihm.
 
@@ -78,9 +88,23 @@ Ein erlittenes Unrecht wird zum Ausgangspunkt neuen Unrechts, das Menschen triff
 
 Bemerkenswert ist, dass die Überlieferung die Spannung nicht durch eine einfache moralische Entscheidung auflöst. Jakob äußert zunächst Sorge um die Sicherheit seiner Familie; die Brüder rechtfertigen ihr Handeln mit dem Verweis auf Dina. Später verurteilt Jakob den Zorn und die Gewalttätigkeit Simeons und Levis (Genesis 49,5–7).
 
+Die abschließende Gegenfrage der Brüder in Genesis 34,31, ob ihre Schwester auf diese Weise behandelt werden dürfe, bleibt im Kapitel unbeantwortet. Das Unrecht an Dina wird im Text benannt; die moralische Auseinandersetzung über die Reaktion erhält jedoch mehr Raum als ihr eigenes Erleben.
+
 Dina selbst erhält in Genesis 34 keine direkte Rede. Wir erfahren nicht, wie sie das Geschehen erlebt, wie sie über die Vergeltung denkt oder welche Zukunft sie sich wünschte. Das bedeutet nicht, dass sie keine eigene Haltung hatte. Es bedeutet, dass die Überlieferung sie uns nicht mitteilt.
 
 Die Gewalt an ihr wird erzählt; die Auseinandersetzung um die Vergeltung wird von anderen geführt. Das Leid eines Menschen darf jedoch nicht zum Besitz derjenigen werden, die in seinem Namen handeln.
+
+### 5.1 Die Stimmen, die fehlen – ein hermeneutischer Versuch
+
+Die Geschichte lässt mehrere gleichzeitig wirksame Stimmen erkennen: die Sorge Jakobs um das Überleben seiner Familie, den Anspruch der Brüder auf Vergeltung und die Interessen der Männer Sichems. Daneben steht die Leerstelle Dinas. Auch die Erfahrungen der Frauen und Kinder der Stadt bleiben weitgehend unerzählt.
+
+Das kontrakomologische Lesen, ursprünglich aus der Beschäftigung mit dem Hören und der Vielstimmigkeit von Werken entwickelt, fragt nach der Eigenlogik der Stimmen und nach dem, was im Nichtgesagten wahrnehmbar wird. Es fragt auch, was spätere Passagen dem Verständnis des Anfangs hinzufügen. Jakobs Worte in Genesis 49 verändern unsere Lektüre von Genesis 34, ohne das frühere Geschehen oder dessen offene Fragen aufzuheben. Das heißt nicht, dass die beiden Texte eine einheitliche ursprüngliche Autorenabsicht beweisen.
+
+Die Fluide Hermeneutik setzt an einer anderen, ergänzenden Stelle an: Avi bezeichnet die Bereitschaft zum Nichtwissen. Reso lässt mich wahrnehmen, was eine Erzählung in mir auslöst; Lume nimmt die verkörperte Dimension des Verstehens ernst. Kora führt die verschiedenen Wahrnehmungen zusammen, ohne die Deutung zur endgültigen Wahrheit zu erklären.
+
+In dieser Anwendung heißt das: Mein Erschrecken über Dina ist wirklich, aber es ist nicht Dinas überliefertes Erleben. Eine Leerstelle darf nicht einfach mit der eigenen Vorstellung gefüllt werden. Auch das Auffinden einer fehlenden Stimme bedeutet nicht, über sie verfügen zu können.
+
+Die Suche nach solchen Stellen, an denen Beteiligte nicht zu Gehör kommen oder vergessen werden, war für mich ein wichtiges Motiv der Entwicklung dieser beiden Zugänge. Sie werden hier auf die Schrift angewandt, nicht als Ersatz für historisch-kritische Exegese und nicht als Anspruch auf eine abschließende Auslegung.
 
 Die Erinnerung an Sichem angesichts der Zerstörung in Gaza ist keine Gleichsetzung zweier historisch völlig verschiedener Situationen und kein Beweis einer bestimmten politischen Absicht. Sie führt zur Frage, in welchem Verhältnis das ursprüngliche Unrecht, der Schutz vor weiteren Angriffen und die Verantwortung gegenüber Unbeteiligten stehen.
 
@@ -88,7 +112,11 @@ Die Erinnerung an Sichem angesichts der Zerstörung in Gaza ist keine Gleichsetz
 
 Verfolgung, Vertreibung, Antisemitismus und die nationalsozialistische Vernichtung der europäischen Juden gehören zu den Erfahrungen, vor deren Hintergrund die Bedeutung jüdischer Selbstbestimmung und Sicherheit verstanden werden muss. Die Bedrohung wiegt besonders schwer, wenn Akteure Menschen das Recht auf eine sichere Existenz absprechen.
 
-Zugleich gehören Krieg, Vertreibung, Besatzung, Heimatverlust und politische Ohnmacht zur Geschichte vieler palästinensischer Menschen. Diese Erfahrungen sind historisch unterschiedlich. Sie dürfen weder miteinander verrechnet noch gegeneinander aufgehoben werden.
+Auch der von der Hamas geführte Angriff vom 7. Oktober 2023, die Gewalt gegen Zivilisten und Geiselnahmen gehören zum konkreten gegenwärtigen Erfahrungshorizont. Zugleich gehören Krieg, Vertreibung, Besatzung, Heimatverlust und politische Ohnmacht zur Geschichte vieler palästinensischer Menschen. Die Zerstörung von Wohnraum, Infrastruktur und Lebenszusammenhängen in Gaza ist dokumentiert; aus dem Ausmaß der Schäden allein leite ich keine bestimmte Absicht ab. Diese Erfahrungen sind historisch unterschiedlich. Sie dürfen weder miteinander verrechnet noch gegeneinander aufgehoben werden.
+
+Auch in diesem Essay sprechen weder Israelis noch Palästinenser selbst. Ich spreche über sie, nicht für sie. Ihre unterschiedlichen Stimmen, Erfahrungen und politischen Positionen lassen sich nicht durch meine Lektüre ersetzen.
+
+Deuteronomium 10,17–19 verbindet Gottes Zuwendung zu Schutzbedürftigen mit der Erinnerung Israels an das eigene Fremdsein in Ägypten. Die Erinnerung an erlittenes Leid kann folglich zur Grundlage einer Verantwortung für andere werden. Sie muss den Horizont nicht auf die eigene Gemeinschaft verengen.
 
 Auch die alten Propheten kannten die Suche nach politischer und militärischer Sicherheit. Jesaja setzt sich kritisch mit dem Vertrauen auf militärische Stärke und Bündnisse auseinander (Jesaja 30–31). Seine Worte lassen sich nicht unmittelbar in moderne Sicherheitspolitik übersetzen.
 
@@ -108,6 +136,12 @@ Prophetie kann Erkenntnis jener Zusammenhänge sein, durch die Menschen ihre eig
 
 Wenn die Zukunft nicht unabhängig vom Handeln entsteht, kann die Erkenntnis einer drohenden Zukunft Bestandteil ihrer Veränderung werden.
 
+In der Omnizedenz verstehe ich Wirklichkeit als prozessual verfasst. Unterschied und Beziehung entstehen miteinander; unsere Spielräume bestehen nicht unabhängig von den Beziehungen, in denen wir leben. Handlungen können den individuellen Spielraum anderer sowie den Gemeinraum, der aus diesen Beziehungen hervorgeht, bewahren, erweitern oder beschädigen. Das ist eine philosophische Lesart, keine zwingende Folgerung aus der Bibel und kein Beweis einer metaphysisch offenen Zukunft.
+
+Die ethische Folgerung setzt vielmehr voraus, dass wir eigenständiges Werden anderer als Wert anerkennen. Sie bedeutet nicht, jede Möglichkeit offenzuhalten. Eine Gemeinschaft darf gefährliche Handlungsspielräume begrenzen, um Menschen zu schützen. Entscheidend bleibt, ob und wie dabei die Bedingungen eigenen Werdens und die Möglichkeit ihrer Regeneration erhalten werden. Verantwortung ist nach Erkenntnis, realen Alternativen, Zwang und Einwirkungsmacht zu unterscheiden.
+
+Gerade deshalb ist der Verzicht Davids interessant: Eine nicht gewählte Möglichkeit kann andere Verläufe offenhalten. Die Erinnerung an diesen Verzicht gehört ebenso zur Geschichte wie die Erinnerung an verwirklichte Gewalt. Diese Verbindung von Erkenntnis, Handlung und Nichtverwirklichung wird in den Essays über Prophetie und das Gedächtnis des Werdens weiter untersucht.
+
 ### 8. Die Zukunft, die nicht eintreten muss
 
 Im Töpfergleichnis (Jeremia 18,1–12) wird die Beziehung zwischen menschlichem Handeln und angekündigter Zukunft beschrieben. Kehrt ein Volk um, kann eine Unheilsankündigung ausbleiben. Auch eine verheißene gute Zukunft kann verloren gehen.
@@ -122,7 +156,7 @@ Jona wird nach Ninive gesandt, um den Untergang der Stadt anzukündigen. Die Men
 
 **Das Ausbleiben einer angekündigten Zukunft muss nicht das Scheitern der Prophetie bedeuten, sondern kann Ausdruck ihres Erfolgs sein.**
 
-Jona selbst kann diesen Erfolg zunächst nicht annehmen. Gott konfrontiert ihn mit seinem Erbarmen gegenüber Menschen und Tieren der Stadt (Jona 4). Nicht nur Ninive, auch Jona muss sich verändern. Die Erfüllung seiner Worte ist nicht wichtiger als das Leben derjenigen, an die sie gerichtet waren.
+Jona selbst kann diesen Erfolg zunächst nicht annehmen. Gott konfrontiert ihn mit seinem Erbarmen gegenüber Menschen und Tieren der Stadt (Jona 4). Nicht nur Ninive, auch Jona wird mit der Möglichkeit der Veränderung konfrontiert. Nach Jona 4,2 wusste er um Gottes Gnade; dennoch erzürnt ihn die Verschonung. Ob er Gottes abschließende Frage annimmt, lässt das Buch offen. Die Erfüllung seiner Worte ist nicht wichtiger als das Leben derjenigen, an die sie gerichtet waren.
 
 Die Überlieferung kennt ebenso Gerichtsworte ohne erkennbaren Ausweg (Amos 8,1–2) und Maßstäbe zur Prüfung falscher Prophetie (Deuteronomium 18,20–22). Nicht jede unerfüllte Vorhersage kann deshalb nachträglich als Erfolg ausgegeben werden. Ein möglicher Zusammenhang zwischen Warnung, Umkehr und verändertem Ausgang muss begründet werden.
 
@@ -136,6 +170,8 @@ Das hebräische Verb schuv bezeichnet Umkehren und Zurückkehren; die jüdische 
 
 Hier begegnen sich Freiheit und Gnade. Gnade wäre dann nicht die Aufhebung der Mündigkeit, sondern eine ihrer Voraussetzungen.
 
+Die prophetische Überlieferung endet auch nicht bei der Anklage. Im Jesajabuch eröffnet der Aufruf zum Trost (Jesaja 40,1) einen anderen Horizont. Das Gewordene lässt sich nicht ungeschehen machen; dennoch kann nach der Erfahrung des Gerichts wieder Zukunft entstehen. Im Vokabular der Omnizedenz geht es nicht notwendig um die Wiederherstellung des früheren Zustands, sondern um die Regeneration eigenen Spielraums.
+
 ### 10. Der Mensch vor dem Spiegel
 
 Die alten Schriften gewähren ihren Lesern keinen bequemen Platz außerhalb der Kritik. Dies gilt für das heutige Israel ebenso wie für christliche, muslimische und säkulare Gemeinschaften und jeden einzelnen Menschen.
@@ -143,6 +179,8 @@ Die alten Schriften gewähren ihren Lesern keinen bequemen Platz außerhalb der 
 Es gilt auch für diejenigen, die sich im Namen der Gerechtigkeit gegen das Handeln anderer wenden. Selbst wer Unrecht erkennt, ist nicht davor geschützt, die eigene Überzeugung mit moralischer Unfehlbarkeit zu verwechseln.
 
 Die entscheidende Frage lautet deshalb nicht, ob sich Israels Geschichte wiederholt, sondern ob Menschen bereit sind, aus einer Geschichte zu lernen, deren grundlegende Konflikte seit Jahrtausenden bekannt sind.
+
+Ich denke dabei auch an die Bilder vom Anfang und daran, was es mit uns macht, dass wir sie sehen und weiter zusehen. Die Frage nach den Stimmen, die fehlen, richtet sich deshalb auch an meine eigene Wahrnehmung.
 
 Erwählung ist kein Freispruch. Sie ist ein Auftrag.
 
@@ -152,6 +190,10 @@ Prophetie ist nicht notwendig die Festschreibung einer Zukunft. Sie kann die Ein
 
 ### Schriftstellen und Literatur (Arbeitsapparat)
 
-Genesis 34; 49,5–7; Deuteronomium 7,7–8; 17,14–20; 18,20–22; 20; 25,17–19; 1. Samuel 8,10–18; 18–26; 15; 2. Samuel 11–12; Jesaja 30–31; Jeremia 7; 18; 26; Amos 3,2; 5,21–24; 8,1–2; Micha 3,9–12; Jona 3–4; Ezechiel 33,10–20. Abraham Joshua Heschel: The Prophets (1962).
+Genesis 34; 49,5–7; Deuteronomium 7,7–8; 10,17–19; 17,14–20; 18,20–22; 20; 25,17–19; 1. Samuel 8; 15; 18–26 (besonders 24); 2. Samuel 11–12; Jesaja 30–31; 40,1; Jeremia 7; 18; 26; Amos 3,2; 5,21–24; 8,1–2; 9,7; Micha 3,9–12; Jona 3–4; Ezechiel 33,10–20. Abraham Joshua Heschel: The Prophets (1962).
 
-Vor Freigabe: Bibelübersetzung und historisch-kritischen Apparat prüfen; aktuelle Sachverhalte gesondert datiert belegen. Keine aktuelle Schadensquote oder Absichtszuschreibung aus der Analogie ableiten. Dina-Perspektive als eigene methodische Fragestellung weiterentwickeln.
+Nachrichtenanlass: [ntv, 20.12.2026](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html); [WELT, 19.12.2026](https://www.welt.de/article6b2700318046f03a1d38de95). Hintergrund: [UN-Untersuchungskommission, A/HRC/56/26](https://www.un.org/unispal/sites/default/files/2024/06/a-hrc-56-26-auv.pdf); [UNOSAT, 31.10.2025](https://unosat.org/products/4213); [Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [USHMM: Antisemitismus](https://encyclopedia.ushmm.org/content/en/article/antisemitism?series=121).
+
+Redaktioneller Abgleich: [Kanonstand vom 24.09.2026](../../src/content/archiv/kanonstand-relationale-prozessontologie-2026-09-24.md); [Fluide Hermeneutik – Praxisleitfaden](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/blob/main/manuskript/fluide-hermeneutik-praxisleitfaden-v2-lektoriert.md); [Kontrakomologisch lesen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/kontrakomologisch-lesen.md); [KG-0017](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/docs/KG-0017-CONTRACOMOLOGY-CANON.md); [Essay II](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md), [Essay III](03-das-gedaechtnis-des-werdens.md), [Essay VII](07-die-stimmen-die-fehlen.md). Die Contracomology-Webfassade ist keine eigenständige Definitionsquelle.
+
+Neu hinzugekommene Bezüge zu Genesis 34, 1. Samuel 24, Deuteronomium 10 und 17, Amos 9, Jesaja 40 und Jona 4 wurden in der Lutherbibel 2017 gegengeprüft. Vollständige historisch-kritische Untersuchung, erneuter Abgleich sämtlicher zeitgeschichtlicher Quellen und Literaturfundstellen sowie Autorfreigabe bleiben vor Druck oder Webpublikation erforderlich. Keine aktuelle Schadensquote oder Absichtszuschreibung aus der Analogie ableiten.
