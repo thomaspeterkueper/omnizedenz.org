@@ -1,0 +1,38 @@
+# Essaywerkstatt – Omnizedenz
+
+Thomas Peter Küper
+
+Entstanden: 20.12.2026  
+Letzte Überarbeitung: 20.12.2026  
+Fassung: 0.1 (Arbeitsregister)
+
+Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
+
+Die drei Haupttexte sind redaktionell rekonstruierte Arbeitsfassungen aus den dokumentierten Gesprächsentwürfen und Rückmeldungen. Wo die jüngsten Gesprächsausgaben abgeschnitten waren, wurde der Gedankengang vervollständigt. Ein exakter Wortlautabgleich mit den letzten ungekürzten Fassungen steht aus. Die Versionsnummern bezeichnen die jeweiligen Arbeitsstände, keine autorisierten Druckfassungen.
+
+| Text | Arbeitsstand |
+|---|---|
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.3 – ergänzt um Sichem und Dina; biblisch-theologische Verantwortung |
+| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.2 – Erkenntnis und offene Zukunft |
+| [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.3 – Speicherung und Generationenverantwortung |
+| [Die Zeit des Werdens](entwuerfe/04-die-zeit-des-werdens.md) | 0.1 – Gliederung |
+| [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
+| [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
+| [Die Stimmen, die fehlen](entwuerfe/07-die-stimmen-die-fehlen.md) | 0.1 – neuer methodischer Entwurf |
+
+## Kanonischer Anschluss
+
+- [Kanonstand Werden, Spielraum und fluide Hermeneutik](../../src/content/archiv/kanonstand-werden-spielraum-hermeneutik-2026-09-15.md)
+- [Fluide Hermeneutik – Manuskript](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/tree/main/manuskript)
+
+Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eigene Arbeitsfolge; die endgültige Zählung gegenüber früheren theologischen Essays (Kinder Gottes, Das Gericht als Rückkehr) bleibt offen. Alle Folgetitel sind Vorschläge, keine festgelegte Publikationsreihenfolge.
+
+## Vor Veröffentlichung
+
+- Vollständigen Originalwortlaut abgleichen und Autor freigeben lassen.
+- Bibelstellen, historische und aktuelle Angaben sowie Literaturbezüge inklusive Ausgaben/Seiten prüfen.
+- Sichem gehört ausschließlich zu Essay I; die methodische Weiterführung in Essay VII ist separat.
+- Für Essay III ergänzend prüfen: Das Schöpfungsmodell erklärt im Denkrahmen, wie Neues ohne ein Außen des Ganzen entstehen könnte, beweist jedoch nicht den Ursprung der Wirklichkeit.
+- Den Unterschied zwischen empirischem Befund, ontologischer Grundannahme, metaphysischer Hypothese und ethischer Wertsetzung erhalten.
+- Neue Einsicht des Autors zur Suche nach fehlenden Stimmen als Entstehungsmotiv der Fluiden Hermeneutik und des kontrakomologischen Lesens bewahren und anhand bestehender Manuskripte weiterentwickeln.
+- Bei jeder weiteren redaktionellen Bearbeitung Entstehungsdatum unverändert lassen, Überarbeitungsdatum und Fassung aktualisieren.
