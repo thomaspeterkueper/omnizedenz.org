@@ -1,0 +1,50 @@
+# Vom Werden
+
+## Gedanken über Ursprung, Erkenntnis, Zeit und Verantwortung
+
+Thomas Peter Küper
+
+Entstanden: 20.12.2026  
+Letzte Überarbeitung: 20.12.2026  
+Fassung: 0.1 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+
+Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
+
+## Vorgeschlagenes Inhaltsverzeichnis
+
+| Teil | Kapitel | Manuskript |
+|---|---|---|
+| I – Ursprung | Warum Gott erschuf – die Schöpfungsgeschichte vom Großen und Kleinen | [Gliederung 0.1](entwuerfe/06-schoepfung-und-liebe.md) |
+| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.3](01-israel-im-spiegel-seiner-propheten.md) |
+| III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.2](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
+| IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.3](03-das-gedaechtnis-des-werdens.md) |
+| V – Zeit | Die Zeit des Werdens | [Gliederung 0.1](entwuerfe/04-die-zeit-des-werdens.md) |
+| VI – Verstehen | Die Stimmen, die fehlen | [Gliederung 0.1](entwuerfe/07-die-stimmen-die-fehlen.md) |
+| VII – Ethik | Die Ethik des Werdens | [Gliederung 0.1](entwuerfe/05-die-ethik-des-werdens.md) |
+
+Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungsreihenfolge der Essays. Der Ursprung bildet den Einstieg, danach folgen Verantwortung, Zukunft, Vergangenheit, Zeit, Verstehen und Ethik. Reihenfolge und Titel bleiben ein Vorschlag.
+
+## Drei redaktionelle Fassungen
+
+1. **Autorenfassung** – ein eigenständiger, persönlich geschriebener Essay (als Orientierung ca. 700–1.300 Wörter; komplexe Themen dürfen länger ausfallen). Die kurze Fassung gehört in den Bereich Texte der Autorenwebsite. Kein bloßer Abstract, kein vorgeschalteter philosophischer Fachapparat.
+2. **Vertiefungsfassung** – die ausführliche eigenständige Argumentation mit Begriffsarbeit, exegetischen Bezügen, Gegenargumenten und überprüfbaren Quellen. Sie bleibt im OMNI-Repository als Arbeitsquelle erhalten.
+3. **Buchfassung** – zusammenhängende Lesefassung. Die Kapitel werden aus den Langfassungen redigiert, erhalten Übergänge, eine gemeinsame Begriffseinführung und einen Literaturapparat. Wiederholungen, beispielsweise Jona in mehreren Kapiteln, werden durch gezielte Rückverweise ersetzt, ohne die selbstständig lesbaren Essays nachträglich zu kürzen.
+
+## Abgrenzung zu bestehenden Buchvorhaben
+
+- *Einführung in die Omnizedenz*: systematischer Einstieg in die philosophischen Grundbegriffe.
+- *Gott ist eine Wolke*: theologischer Dialog; verwandte Themen aus dem Ursprungskapitel und den biblischen Essays können später unter klarer redaktioneller Abgrenzung einfließen.
+- *Umfassende Gedanken zur Omnizedenz*: langfristige systematische Hauptarbeit; die Essays liefern Bausteine, ersetzen das Werk nicht.
+- *Resonanzethik*: methodische und praktische Vertiefung; Möglichkeitsethik und fehlende Stimmen sind Anschlussstellen, kein neuer Kanon.
+
+*Vom Werden* ist zunächst eine offene Essaysammlung bzw. ein Manuskriptrahmen, kein verbindlich beschlossenes fünftes Buch.
+
+## Spätere Darstellung auf omnizedenz.org
+
+Eine Buch-Landingpage mit Titel, Untertitel, Autor, Entstehung, letzter Überarbeitung, Inhaltsverzeichnis und Status. Kapitelweise Lesefassung mit vorherigem/nächstem Kapitel und Rückkehr zum Inhaltsverzeichnis. Links von der Autorenwebsite führen erst nach tatsächlicher Veröffentlichung auf die zugehörigen Kapitel. Keine Duplizierung der Langfassungen als unabhängige Quellen der Wahrheit; spätere Web-Ausleitung aus redaktionell freigegebenen Buchkapiteln.
+
+Die Website-Anbindung ist noch nicht umgesetzt. Vor ihr stehen Wortlautabgleich der rekonstruierten Arbeitsstände, Quellenarbeit, redaktionelle Freigabe und Prüfung der bestehenden Bucharchitektur. Kein Release oder scheinbar fertiggestelltes Buch.
+
+## Datierung und Erkenntnissicherung
+
+Autor, Entstehungsdatum, letzte inhaltliche Überarbeitung und Fassung im Kopf jedes Textes; Erstfassung erhalten. Für noch nicht fertig ausgearbeitete Teile bleibt der Status Gliederungsentwurf. Unterschiede zwischen empirischem Befund, ontologischer These, offener metaphysischer Hypothese und ethischer Wertsetzung bleiben ausdrücklich sichtbar.

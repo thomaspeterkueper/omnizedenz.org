@@ -36,3 +36,7 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 - Den Unterschied zwischen empirischem Befund, ontologischer Grundannahme, metaphysischer Hypothese und ethischer Wertsetzung erhalten.
 - Neue Einsicht des Autors zur Suche nach fehlenden Stimmen als Entstehungsmotiv der Fluiden Hermeneutik und des kontrakomologischen Lesens bewahren und anhand bestehender Manuskripte weiterentwickeln.
 - Bei jeder weiteren redaktionellen Bearbeitung Entstehungsdatum unverändert lassen, Überarbeitungsdatum und Fassung aktualisieren.
+
+## Buchwerkstatt
+
+[**Vom Werden – Buchkonzept und Manuskriptregister**](buch-vom-werden.md): die Langfassungen bilden die Basis für die zusammenhängende Buchfassung. Die kürzeren Autorenfassungen werden eigenständig redigiert und auf der Autorenwebsite gepflegt. Die Langfassungen bleiben erhalten. Keine Publikation ohne Wortlaut- und Quellenabgleich.
