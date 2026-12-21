@@ -6,15 +6,15 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 21.12.2026  
-Fassung: 0.2 – Autorenentwurf, nicht freigegeben
+Fassung: 0.3 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade dieses Unrecht?
 
 Nachdem ich meinen Essay *Israel im Spiegel seiner eigenen Propheten* geschrieben hatte, erreichte mich eine Rückfrage: Warum empören sich so viele Menschen gerade über das Handeln Israels?
 
-Am selben Tag wurde von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bemühungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
+Am 20. Dezember 2026 wurde auch von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bemühungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
 
-Auch diese Nachricht löst Fragen nach Macht, Angst und Verantwortung aus. Es sind im Grunde dieselben Fragen, die mich beim Lesen der biblischen Erzählungen beschäftigt hatten.
+Auch diese Nachricht löst Fragen nach Macht, Angst und Verantwortung aus. Die Hisbollah beruft sich auf den Schutz vor Israel, während die libanesische Regierung die bewaffneten Kräfte im Land staatlicher Kontrolle unterstellen will. Was für die einen Schutz bedeutet, können andere als Bedrohung erleben. Welche Verantwortung ergibt sich daraus für die Handelnden?
 
 Die Rückfrage brachte mich jedoch noch auf einen anderen Gedanken.
 
@@ -28,11 +28,13 @@ Auch mein vorheriger Essay hat eine solche Vorgeschichte. Ich sah Bilder aus dem
 
 Dass ich über Israel schrieb, bedeutet nicht, dass andere Konflikte weniger bedeutsam wären.
 
-Doch warum findet gerade Israel in Deutschland so viel Aufmerksamkeit? Dafür kann es Gründe geben, die nicht mit Antisemitismus zu tun haben. Unsere Geschichte, insbesondere die Verantwortung Deutschlands für die Schoah, verbindet uns auf besondere Weise mit Israel. Hinzu kommen die politischen Beziehungen, die Unterstützung durch westliche Staaten, die Bilder vom Leid der Zivilbevölkerung und die unterschiedliche Zugänglichkeit von Konflikten für die Medien. Auch die Frage, welche Verantwortung aus Entscheidungen der eigenen Regierung entsteht, kann bestimmen, welches Geschehen uns besonders beschäftigt.
+Doch warum findet gerade Israel in Deutschland so viel Aufmerksamkeit? Dafür gibt es verschiedene mögliche Gründe. Unsere Geschichte, insbesondere die Verantwortung Deutschlands für die Schoah, verbindet uns auf besondere Weise mit Israel. Hinzu kommen die politischen Beziehungen, die Unterstützung durch westliche Staaten, die Bilder vom Leid der Zivilbevölkerung und die unterschiedliche Zugänglichkeit von Konflikten für die Medien. Auch die Frage, welche Verantwortung aus Entscheidungen der eigenen Regierung entsteht, kann bestimmen, welches Geschehen uns besonders beschäftigt.
 
 Das erklärt nicht jede Form der Empörung und lässt sich nicht auf alle Menschen verallgemeinern. Die Frage nach der Auswahl eines Themas kann berechtigterweise auf einen blinden Fleck aufmerksam machen. Sie kann aber auch dazu dienen, einer konkreten Frage nach Unrecht auszuweichen. Der Hinweis auf ein anderes Unrecht beantwortet noch nicht die Frage, ob das gerade benannte Unrecht besteht.
 
-Im Sudan zum Beispiel kehren Familien nach ihrer Flucht in ihre Herkunftsorte zurück und finden dort zerstörte Häuser vor. Die Vereinten Nationen warnten im November 2026 davor, dass Menschen infolge des Krieges und fehlender Hilfsmittel ohne ausreichenden Schutz bleiben könnten. Was bedeutet es für eine Familie, nach Hause zurückkehren zu können und doch kein Zuhause mehr vorzufinden?
+Wie begrenzt unsere Aufmerksamkeit ist, wird schon beim Blick auf andere Konflikte derselben Zeit deutlich.
+
+Im Sudan kehren Familien nach ihrer Flucht in ihre Herkunftsorte zurück und finden dort zerstörte Häuser vor. Am 6. November 2026 warnten das UN-Flüchtlingshilfswerk UNHCR und die Internationale Organisation für Migration (IOM) davor, dass Menschen infolge des Krieges und fehlender Hilfsgelder ihre Notunterkünfte verlieren könnten. Was bedeutet es für eine Familie, nach Hause zurückkehren zu können und doch kein Zuhause mehr vorzufinden?
 
 Diese Frage hat für mich nicht weniger Bedeutung als die Frage nach den Menschen, deren Häuser im Gazastreifen zerstört wurden. Die Konflikte sind verschieden. Das Bedürfnis nach einem Ort, an dem Menschen wieder leben können, ist ihnen gemeinsam.
 
@@ -54,13 +56,13 @@ Oder erkennen wir eine reale Bedrohung nur dann als solche an, wenn sie diejenig
 
 Die Kritik an Entscheidungen einer israelischen Regierung ist nicht an sich antisemitisch. Sie kann jedoch in antisemitische Denkmuster übergehen, wenn Juden kollektiv verantwortlich gemacht oder ihnen Rechte abgesprochen werden, die wir anderen zugestehen. Ebenso wenig darf die Kritik an der Hamas oder der Hisbollah dazu führen, Palästinenser, Libanesen oder Muslime kollektiv unter Verdacht zu stellen.
 
-Ein gleicher moralischer Maßstab verlangt aber keine Gleichsetzung aller Beteiligten. Menschen und Organisationen verfügen über unterschiedliche Macht, Handlungsmöglichkeiten und Verantwortung. Auch ihre Geschichte und die Bedingungen ihres Handelns unterscheiden sich.
+Ein gleicher moralischer Maßstab verlangt aber keine Gleichsetzung aller Beteiligten. Geschichte und Machtverhältnisse bleiben verschieden. Wer weitreichende Entscheidungen treffen kann, trägt eine andere Verantwortung als jemand, dessen Möglichkeiten durch Gewalt, Abhängigkeit oder Zwang eingeschränkt sind. Gleiche menschliche Würde bedeutet nicht gleiche Verantwortung.
 
 Derselbe Maßstab kann deshalb zu unterschiedlichen Urteilen führen.
 
 ### Das Leid der anderen
 
-In meinem Essay über Israel hatte mich besonders die Geschichte Dinas beschäftigt. Andere Menschen sprechen und handeln in ihrem Namen, während sie selbst in der Überlieferung nicht zu Wort kommt.
+In meinem Essay über Israel hatte mich besonders die Geschichte Dinas beschäftigt (1. Mose 34). Das an ihr begangene Unrecht wird benannt, doch die Erzählung wendet sich vor allem den Verhandlungen und der Vergeltung der Männer zu. Andere sprechen über Dina und handeln in ihrem Namen. Was sie selbst erlebt und gewollt hat, erfahren wir nicht aus ihrem Mund.
 
 Auch unsere gegenwärtigen Auseinandersetzungen lassen mich an diese Leerstelle denken.
 
@@ -76,9 +78,11 @@ Auch mein Mitleid ist nicht bereits der Beweis dafür, dass ich den Menschen ver
 
 Als Musiker weiß ich, dass ich beim Hören einer vielstimmigen Komposition meine Aufmerksamkeit einer einzelnen Stimme zuwenden kann. Was ich dann höre, ist wirklich Bestandteil des Werkes. Doch es ist nicht das ganze Werk.
 
+Eine Gesellschaft ist allerdings keine komponierte Fuge. Ihre Stimmen besitzen weder gleich viel Macht noch lassen sich ihre Konflikte notwendigerweise harmonisch auflösen.
+
 Mich interessiert auch beim Lesen das Nebeneinander von Geschichten, die sich nicht vollständig auseinander erklären lassen. Was ich gerade wahrnehme, steht neben anderem Geschehen, das möglicherweise zu wenig von meiner Aufmerksamkeit erhält.
 
-Eine Gesellschaft ist allerdings keine komponierte Fuge. Ihre Stimmen besitzen weder gleich viel Macht noch lassen sich ihre Konflikte notwendigerweise harmonisch auflösen.
+Wer gehört wird, hängt auch von Macht ab. Es genügt deshalb nicht, mich auf das zu beschränken, was mir ohnehin begegnet. Manchmal muss ich nach den Erfahrungen derjenigen fragen, die kaum die Möglichkeit haben, sich Gehör zu verschaffen. Je stärker meine Entscheidungen das Leben anderer Menschen beeinflussen, desto größer ist auch meine Verantwortung, mich um dieses Verstehen zu bemühen.
 
 Deshalb gehört zum Verstehen für mich auch die Bereitschaft, das eigene Nichtwissen anzunehmen. Ich darf wahrnehmen, was mich berührt, und zugleich offenlassen, was ich noch nicht verstanden habe. Die Gegenstimme muss meine Überzeugung nicht widerlegen. Aber sie kann sichtbar machen, wo diese Überzeugung zu wenig von der Wirklichkeit erfasst. Wenn ich eine Gesellschaft immer nur dort wahrnehme, wo sie versagt, kann mir auch entgehen, wie Menschen innerhalb dieser Gesellschaft um Veränderung ringen.
 
@@ -88,7 +92,7 @@ Verstehen ist nicht dasselbe wie Zustimmung.
 
 ### Wenn Empörung den Spielraum verengt
 
-Die Empörung über Unrecht kann Menschen dazu bewegen, hinzusehen und zu handeln. Sie kann aber auch eine Form der Zugehörigkeit werden, durch die wir uns versichern, auf der richtigen Seite zu stehen.
+Die Empörung über Unrecht kann Menschen dazu bewegen, hinzusehen und zu handeln. Sie hält auch die Erinnerung an Geschehenes wach. Doch sie kann auswählen, an welches Unrecht wir uns erinnern und wessen Erfahrungen in unserem gemeinsamen Gedächtnis kaum vorkommen. Wird diese Auswahl zum Zeichen unserer Zugehörigkeit, kann Empörung vor allem dazu dienen, uns zu versichern, auf der richtigen Seite zu stehen.
 
 Mich interessiert deshalb nicht allein die gute Absicht, sondern auch, welche Möglichkeiten das eigene Handeln anderen Menschen eröffnet oder nimmt.
 
@@ -106,16 +110,14 @@ Darin liegt für mich eine besondere Form der Mündigkeit: nicht der Verzicht au
 
 **Gerechtigkeit beginnt nicht damit, dass wir uns über alles gleichermaßen empören. Sie beginnt damit, dass die Zugehörigkeit eines Menschen nicht darüber entscheidet, ob wir das Unrecht anerkennen, das ihm widerfahren ist.**
 
+
 ---
 
-### Bezugspunkte (Arbeitsapparat; nicht Bestandteil der späteren Autorenfassung)
+### Quellen und verwandte Texte
 
-- [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) und [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
-- Nachrichtenanlass: [Deutschlandfunk, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html); [Associated Press, 20.12.2026](https://apnews.com/article/1a1f0f8a5976e4c25bc5ad5976f13bb8); [Financial Times, 20.12.2026](https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a). Die drei Berichte bestätigen die Kundgebung und den Zusammenhang mit der Entwaffnung. DLF nennt rund 200.000 Teilnehmende; FT weist auf die fehlende offizielle Zählung hin. AP und FT wurden über die indexierten Berichtstexte geprüft; keine unabhängig gesicherte Teilnehmerzahl übernommen.
-- Deutsche Perspektive: [Auswärtiges Amt, Deutschland und Israel: Bilaterale Beziehungen, 18.03.2026](https://www.auswaertiges-amt.de/de/service/laender/israel-node/bilateral-203806). Die im Essay genannten Gründe für Aufmerksamkeit sind mögliche Einflüsse, keine empirische Erklärung des Verhaltens aller Leser.
-- Sudan: [UNHCR/IOM, gemeinsame Erklärung zu fehlenden Notunterkünften, 06.11.2026](https://www.unhcr.org/uk/news/press-releases/unhcr-and-iom-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs). Das Beispiel der Rückkehr in zerstörte Wohnorte ist dort dokumentiert; keine erfundene Einzelgeschichte und kein quantitativer Vergleich der Konflikte.
-- [Kanonstand relationale Prozessontologie, 24.09.2026](../../src/content/archiv/kanonstand-relationale-prozessontologie-2026-09-24.md), insbesondere §§ 6–9 (Spielraum, Regenerierbarkeit, Verantwortung und Macht).
-- [Fluide Hermeneutik, Praxisleitfaden](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/blob/main/manuskript/fluide-hermeneutik-praxisleitfaden-v2-lektoriert.md); [Kontrakomologisch lesen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/kontrakomologisch-lesen.md). Die Übertragung auf politische Wahrnehmung ist eine essayistische Anwendung, keine neue Fachdefinition.
-- [Resonanzethik: Mitleid und Spielraum](https://github.com/thomaspeterkueper/resonanceethics.org/blob/main/docs/anwendungen/2026-11-01-mitleid-und-spielraum.md): Selbst- und Wirkungsprüfung; gute Absicht oder starke Resonanz allein sind kein Maßstab des Guten.
+- [Deutschlandfunk: Kundgebung in Beirut, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html)
+- [Auswärtiges Amt: Deutschland und Israel, 18.03.2026](https://www.auswaertiges-amt.de/de/service/laender/israel-node/bilateral-203806)
+- [UNHCR/IOM: Sudan, 06.11.2026](https://www.unhcr.org/uk/news/press-releases/unhcr-and-iom-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs)
+- [Genesis 34](https://www.bibleserver.com/LUT/1.Mose34) und [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md)
 
-Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Autorfreigabe und Entscheidung über eine eigene Vertiefungsfassung. Die Nachrichten- und neuen Hintergrundbezüge wurden am 21.12.2026 geprüft. Die philosophischen Begriffe bleiben für die allgemein verständliche Autorenfassung im Arbeitsapparat; die Argumentation selbst ist erhalten. Keine Änderung des bestehenden Kanons.
+*Redaktioneller [Arbeitsapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md) separat; nicht Bestandteil der späteren Website-Fassung.*
