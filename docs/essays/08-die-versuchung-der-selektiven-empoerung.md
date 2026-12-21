@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.1 – Autorenentwurf, nicht freigegeben
+Letzte Überarbeitung: 21.12.2026  
+Fassung: 0.2 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade dieses Unrecht?
 
@@ -27,6 +27,14 @@ Kein Mensch kann das gesamte Leid der Welt gleichzeitig wahrnehmen. Was uns erre
 Auch mein vorheriger Essay hat eine solche Vorgeschichte. Ich sah Bilder aus dem Gazastreifen und las eine Meldung über die politische Auseinandersetzung in Israel. Beide erinnerten mich an Erzählungen aus der Bibel. Daraus entstand ein Text.
 
 Dass ich über Israel schrieb, bedeutet nicht, dass andere Konflikte weniger bedeutsam wären.
+
+Doch warum findet gerade Israel in Deutschland so viel Aufmerksamkeit? Dafür kann es Gründe geben, die nicht mit Antisemitismus zu tun haben. Unsere Geschichte, insbesondere die Verantwortung Deutschlands für die Schoah, verbindet uns auf besondere Weise mit Israel. Hinzu kommen die politischen Beziehungen, die Unterstützung durch westliche Staaten, die Bilder vom Leid der Zivilbevölkerung und die unterschiedliche Zugänglichkeit von Konflikten für die Medien. Auch die Frage, welche Verantwortung aus Entscheidungen der eigenen Regierung entsteht, kann bestimmen, welches Geschehen uns besonders beschäftigt.
+
+Das erklärt nicht jede Form der Empörung und lässt sich nicht auf alle Menschen verallgemeinern. Die Frage nach der Auswahl eines Themas kann berechtigterweise auf einen blinden Fleck aufmerksam machen. Sie kann aber auch dazu dienen, einer konkreten Frage nach Unrecht auszuweichen. Der Hinweis auf ein anderes Unrecht beantwortet noch nicht die Frage, ob das gerade benannte Unrecht besteht.
+
+Im Sudan zum Beispiel kehren Familien nach ihrer Flucht in ihre Herkunftsorte zurück und finden dort zerstörte Häuser vor. Die Vereinten Nationen warnten im November 2026 davor, dass Menschen infolge des Krieges und fehlender Hilfsmittel ohne ausreichenden Schutz bleiben könnten. Was bedeutet es für eine Familie, nach Hause zurückkehren zu können und doch kein Zuhause mehr vorzufinden?
+
+Diese Frage hat für mich nicht weniger Bedeutung als die Frage nach den Menschen, deren Häuser im Gazastreifen zerstört wurden. Die Konflikte sind verschieden. Das Bedürfnis nach einem Ort, an dem Menschen wieder leben können, ist ihnen gemeinsam.
 
 Wir dürfen von einem Menschen, der auf ein bestimmtes Unrecht aufmerksam macht, nicht verlangen, dass er zugleich über jedes andere Unrecht der Welt spricht. Wer einer leidenden Person hilft, handelt nicht schon deshalb ungerecht, weil er nicht allen anderen helfen kann.
 
@@ -68,11 +76,11 @@ Auch mein Mitleid ist nicht bereits der Beweis dafür, dass ich den Menschen ver
 
 Als Musiker weiß ich, dass ich beim Hören einer vielstimmigen Komposition meine Aufmerksamkeit einer einzelnen Stimme zuwenden kann. Was ich dann höre, ist wirklich Bestandteil des Werkes. Doch es ist nicht das ganze Werk.
 
-Im kontrakomologischen Lesen interessiert mich gerade das Nebeneinander verschiedener Stimmen und Zeitverläufe, die sich nicht vollständig auseinander ableiten lassen. Auf politische Wirklichkeit übertragen erinnert mich dieser Gedanke daran, dass die Geschichte, die ich gerade wahrnehme, neben anderen Geschichten steht.
+Mich interessiert auch beim Lesen das Nebeneinander von Geschichten, die sich nicht vollständig auseinander erklären lassen. Was ich gerade wahrnehme, steht neben anderem Geschehen, das möglicherweise zu wenig von meiner Aufmerksamkeit erhält.
 
 Eine Gesellschaft ist allerdings keine komponierte Fuge. Ihre Stimmen besitzen weder gleich viel Macht noch lassen sich ihre Konflikte notwendigerweise harmonisch auflösen.
 
-Die Fluide Hermeneutik setzt deshalb auch bei meinem eigenen Nichtwissen an. Ich darf wahrnehmen, was mich berührt, und zugleich offenlassen, was ich noch nicht verstanden habe. Die Gegenstimme muss meine Überzeugung nicht widerlegen. Aber sie kann sichtbar machen, wo diese Überzeugung zu wenig von der Wirklichkeit erfasst.
+Deshalb gehört zum Verstehen für mich auch die Bereitschaft, das eigene Nichtwissen anzunehmen. Ich darf wahrnehmen, was mich berührt, und zugleich offenlassen, was ich noch nicht verstanden habe. Die Gegenstimme muss meine Überzeugung nicht widerlegen. Aber sie kann sichtbar machen, wo diese Überzeugung zu wenig von der Wirklichkeit erfasst. Wenn ich eine Gesellschaft immer nur dort wahrnehme, wo sie versagt, kann mir auch entgehen, wie Menschen innerhalb dieser Gesellschaft um Veränderung ringen.
 
 Das bedeutet nicht, dass jede Behauptung gleichermaßen wahr wäre oder jedes Handeln gleichermaßen gerechtfertigt werden müsste.
 
@@ -82,9 +90,9 @@ Verstehen ist nicht dasselbe wie Zustimmung.
 
 Die Empörung über Unrecht kann Menschen dazu bewegen, hinzusehen und zu handeln. Sie kann aber auch eine Form der Zugehörigkeit werden, durch die wir uns versichern, auf der richtigen Seite zu stehen.
 
-In der Philosophie der Omnizedenz interessiert mich deshalb nicht allein die gute Absicht, sondern auch, welche Möglichkeiten das eigene Handeln anderen Menschen eröffnet oder nimmt.
+Mich interessiert deshalb nicht allein die gute Absicht, sondern auch, welche Möglichkeiten das eigene Handeln anderen Menschen eröffnet oder nimmt.
 
-Wenn meine Empörung dazu führt, dass ich andere nur noch als Angehörige einer gegnerischen Gruppe wahrnehme, kann sie deren Spielraum verengen. Wenn sie mich dagegen dazu bewegt, konkretes Unrecht zu benennen und die Würde der Betroffenen zu achten, kann sie zur Wiedergewinnung von Spielraum beitragen.
+Wenn meine Empörung dazu führt, dass ich andere nur noch als Angehörige einer gegnerischen Gruppe wahrnehme, kann sie deren Möglichkeiten einschränken. Wenn sie mich dagegen dazu bewegt, konkretes Unrecht zu benennen und die Würde der Betroffenen zu achten, kann sie zur Wiedergewinnung von Spielraum beitragen.
 
 Auch wer gegen Unrecht eintritt, kann in seinem eigenen Handeln neues Unrecht hervorbringen.
 
@@ -103,9 +111,11 @@ Darin liegt für mich eine besondere Form der Mündigkeit: nicht der Verzicht au
 ### Bezugspunkte (Arbeitsapparat; nicht Bestandteil der späteren Autorenfassung)
 
 - [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) und [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
-- Nachrichtenanlass: [Deutschlandfunk, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html); [Associated Press, 20.12.2026](https://apnews.com/article/1a1f0f8a5976e4c25bc5ad5976f13bb8); [Financial Times, 20.12.2026](https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a). Keine unabhängig bestätigte Teilnehmerzahl; deshalb bewusst keine Zahl im Essay.
+- Nachrichtenanlass: [Deutschlandfunk, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html); [Associated Press, 20.12.2026](https://apnews.com/article/1a1f0f8a5976e4c25bc5ad5976f13bb8); [Financial Times, 20.12.2026](https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a). Die drei Berichte bestätigen die Kundgebung und den Zusammenhang mit der Entwaffnung. DLF nennt rund 200.000 Teilnehmende; FT weist auf die fehlende offizielle Zählung hin. AP und FT wurden über die indexierten Berichtstexte geprüft; keine unabhängig gesicherte Teilnehmerzahl übernommen.
+- Deutsche Perspektive: [Auswärtiges Amt, Deutschland und Israel: Bilaterale Beziehungen, 18.03.2026](https://www.auswaertiges-amt.de/de/service/laender/israel-node/bilateral-203806). Die im Essay genannten Gründe für Aufmerksamkeit sind mögliche Einflüsse, keine empirische Erklärung des Verhaltens aller Leser.
+- Sudan: [UNHCR/IOM, gemeinsame Erklärung zu fehlenden Notunterkünften, 06.11.2026](https://www.unhcr.org/uk/news/press-releases/unhcr-and-iom-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs). Das Beispiel der Rückkehr in zerstörte Wohnorte ist dort dokumentiert; keine erfundene Einzelgeschichte und kein quantitativer Vergleich der Konflikte.
 - [Kanonstand relationale Prozessontologie, 24.09.2026](../../src/content/archiv/kanonstand-relationale-prozessontologie-2026-09-24.md), insbesondere §§ 6–9 (Spielraum, Regenerierbarkeit, Verantwortung und Macht).
 - [Fluide Hermeneutik, Praxisleitfaden](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/blob/main/manuskript/fluide-hermeneutik-praxisleitfaden-v2-lektoriert.md); [Kontrakomologisch lesen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/kontrakomologisch-lesen.md). Die Übertragung auf politische Wahrnehmung ist eine essayistische Anwendung, keine neue Fachdefinition.
 - [Resonanzethik: Mitleid und Spielraum](https://github.com/thomaspeterkueper/resonanceethics.org/blob/main/docs/anwendungen/2026-11-01-mitleid-und-spielraum.md): Selbst- und Wirkungsprüfung; gute Absicht oder starke Resonanz allein sind kein Maßstab des Guten.
 
-Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Autorfreigabe, redaktioneller Quellencheck und Entscheidung über eine eigene Vertiefungsfassung. Keine Änderung des bestehenden Kanons.
+Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Autorfreigabe und Entscheidung über eine eigene Vertiefungsfassung. Die Nachrichten- und neuen Hintergrundbezüge wurden am 21.12.2026 geprüft. Die philosophischen Begriffe bleiben für die allgemein verständliche Autorenfassung im Arbeitsapparat; die Argumentation selbst ist erhalten. Keine Änderung des bestehenden Kanons.
