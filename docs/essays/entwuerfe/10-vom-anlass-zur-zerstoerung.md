@@ -6,13 +6,15 @@ Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – Forschungsentwurf, nicht freigegeben
+Fassung: 0.2 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
 Ein begrenztes Ereignis kann weitreichende politische Folgen haben. Aber es erklärt nicht schon aus sich selbst, warum diese Folgen eingetreten sind. Zwischen dem Anlass und der Zerstörung stehen Entscheidungen.
 
 Diese Frage ergibt sich aus dem Essay über Israel und der [Rede-Recherche](netanjahu-kriegsbegruendungen-recherche.md), soll jedoch ausdrücklich außerhalb dieses Beispiels eigenständig untersucht werden. Den Hamas-Überfall nicht als geringfügig bezeichnen. Die Beziehung zwischen Anlass und Folgen wird hier untersucht, nicht der Wert von Menschenleben gemessen.
+
+Die [Gegenrecherche zu Hamas und Hisbollah](hamas-hisbollah-kriegsbegruendungen-recherche.md) ergänzt die israelische Regierungsrhetorik um eigenständige politische Selbstdarstellungen, historische Deutungen (u. a. Kreuzzüge, Karbala) und unabhängige Befunde. Die zivilen Bevölkerungen werden nicht mit den bewaffneten Organisationen oder Regierungen gleichgesetzt. Gleiche Prüfmaßstäbe, keine falsche Äquivalenz.
 
 ### Begriffliche Trennung
 

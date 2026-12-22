@@ -2,9 +2,11 @@
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – Rechercheprotokoll, nicht freigegeben
+Fassung: 0.2 – Rechercheprotokoll, nicht freigegeben
 
 Arbeitsgrundlage zu [Israel im Spiegel seiner eigenen Propheten](../01-israel-im-spiegel-seiner-propheten.md) und dem [vergleichenden Forschungsentwurf](10-vom-anlass-zur-zerstoerung.md). Kein abschließendes Urteil über eine Person, Bevölkerung, Religion oder juristische Verantwortlichkeit.
+
+Das getrennte [Rechercheprotokoll Hamas und Hisbollah](hamas-hisbollah-kriegsbegruendungen-recherche.md) führt die vergleichende Untersuchung mit denselben Prüfmaßstäben weiter, ohne Akteure oder Verantwortlichkeiten gleichzusetzen.
 
 ## Untersuchungsfrage
 
