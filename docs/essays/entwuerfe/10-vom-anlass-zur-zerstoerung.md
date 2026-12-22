@@ -6,7 +6,7 @@ Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.2 – Forschungsentwurf, nicht freigegeben
+Fassung: 0.3 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
@@ -15,6 +15,8 @@ Ein begrenztes Ereignis kann weitreichende politische Folgen haben. Aber es erkl
 Diese Frage ergibt sich aus dem Essay über Israel und der [Rede-Recherche](netanjahu-kriegsbegruendungen-recherche.md), soll jedoch ausdrücklich außerhalb dieses Beispiels eigenständig untersucht werden. Den Hamas-Überfall nicht als geringfügig bezeichnen. Die Beziehung zwischen Anlass und Folgen wird hier untersucht, nicht der Wert von Menschenleben gemessen.
 
 Die [Gegenrecherche zu Hamas und Hisbollah](hamas-hisbollah-kriegsbegruendungen-recherche.md) ergänzt die israelische Regierungsrhetorik um eigenständige politische Selbstdarstellungen, historische Deutungen (u. a. Kreuzzüge, Karbala) und unabhängige Befunde. Die zivilen Bevölkerungen werden nicht mit den bewaffneten Organisationen oder Regierungen gleichgesetzt. Gleiche Prüfmaßstäbe, keine falsche Äquivalenz.
+
+Die ergänzenden Rechercheprotokolle [Levante – historischer Längsschnitt](levante-historischer-laengsschnitt.md) und [Nachbarperspektiven](levante-nachbarperspektiven.md) erweitern den Ausgangsfall räumlich und zeitlich. Friedensverträge Ägypten–Israel 1979 und Jordanien–Israel 1994 sind zusätzliche Gegenfälle zur Vorstellung zwangsläufiger Eskalation; ihre Vorgeschichte und Bedingungen werden noch separat geprüft.
 
 ### Begriffliche Trennung
 
