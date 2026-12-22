@@ -4,7 +4,7 @@ Thomas Peter Küper – Recherchematerial zur Essaywerkstatt
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – Rechercheprotokoll, nicht freigegeben
+Fassung: 0.2 – Rechercheprotokoll, nicht freigegeben
 
 ## Fragestellung
 
@@ -55,3 +55,10 @@ Gegenstand der nächsten Vertiefung: Geschichte von Frauen, Kindern, Bauern, Han
 Offen: Spezialliteratur und Primärquellen je Epoche, jüdische/palästinensische/arabische und andere Historiografien, systematische Gegenprüfung der modernen Chronologie (insb. 2005–2026), Karten, Alltagsgeschichte und Kontinuitätsfragen. Die Übersicht dient der Orientierung und ist nicht publikationsreif.
 
 Anschluss: [Nachbarperspektiven](levante-nachbarperspektiven.md), [Vom Anlass zur Zerstörung](10-vom-anlass-zur-zerstoerung.md), [Gedächtnis des Werdens](../03-das-gedaechtnis-des-werdens.md). Keine Kanonänderung.
+
+## Ergänzung 22.12.2026 – Handel als eigenständige historische Schicht
+
+- Ugarit/Ras Shamra: spätbronzezeitlicher Austausch zwischen dem östlichen Mittelmeer und Mesopotamien ([Schniedewind/Hunt](https://www.cambridge.org/core/books/abs/primer-on-ugaritic/ancient-ugarit/06096D3C599119FBEE455581D97CC8ED); [Sauvage, 2017](https://www.cambridge.org/core/books/abs/sea-in-history-the-ancient-world/development-of-maritime-exchange-in-the-bronze-age-eastern-mediterranean/C2A42001210454995B21A35603C79DD9)).
+- [Scott et al., PNAS 2021](https://doi.org/10.1073/pnas.2014956117): Zahnstein von Megiddo und Tel Erani, Hinweise auf Sesam, Soja, Kurkuma und wahrscheinlich Banane; Nahrungsidentifikation und rekonstruierte Handelswege getrennt. [Linares et al., 2019](https://doi.org/10.1016/j.jasrep.2019.03.034): Vanillin und verwandte Verbindungen in Gefäßen aus Megiddo (ca. 1650–1550 v. Chr.); keine eindeutige Pflanzenart oder Transportroute allein aus Molekülnachweis ableiten.
+- [UNESCO Negev](https://whc.unesco.org/en/list/1107/) und [ICOMOS](https://whc.unesco.org/document/5857): später besonders gut belegter Abschnitt des Weihrauchhandels Petra–Gaza, Negev-Städte Haluza, Mamshit, Avdat und Shivta; Blüte ca. 3. Jh. v. Chr.–2. Jh. n. Chr. [Dhofar/Oman](https://whc.unesco.org/en/list/1010/): Produktionslandschaft, Karawanenoase und Häfen mit unterschiedlichen Datierungen. Frühere Handelsbelege sind kein Beweis einer seit 7000 Jahren gleichbleibenden Weihrauchstraße.
+- Querverweise [KG #503](https://github.com/thomaspeterkueper/kueper-knowledge-graph/issues/503), [ChronoMaps/NOXIA #1623](https://github.com/thomaspeterkueper/noxiagame/issues/1623): Ortsaufnahme und Quellenabgleich, keine bestätigte kanonische Geometrie, kein Import, keine Spielfreigabe.

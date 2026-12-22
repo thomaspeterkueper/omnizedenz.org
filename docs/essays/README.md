@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.10 (Arbeitsregister)
+Fassung: 0.11 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -30,8 +30,11 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 - [Hamas, Hisbollah – historische Erinnerung und politische Rechtfertigung](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) – Gegenrecherche 0.1; Selbstbeschreibungen, unabhängige Befunde, pluralistische Gegenstimmen.
 - [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.3, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
 
-- [Die Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) – Recherche 0.1 von Frühgeschichte bis Gegenwart.
-- [Die Levante – Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md) – Recherche 0.1 zu staatlichen, regionalen und zivilgesellschaftlichen Perspektiven.
+- [Die Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) – Recherche 0.2 von Frühgeschichte bis Gegenwart.
+- [Die Levante – Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md) – Recherche 0.2 zu staatlichen, regionalen und zivilgesellschaftlichen Perspektiven.
+
+- [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) – Autorenentwurf 0.1, nicht freigegeben.
+- [KG #503](https://github.com/thomaspeterkueper/kueper-knowledge-graph/issues/503), [ChronoMaps #1623](https://github.com/thomaspeterkueper/noxiagame/issues/1623): kulturhistorische Orts- und Handelsaufnahme. Keine Übertragung gegenwärtiger politischer Konflikte auf Fiktion/Simulation.
 
 ## Kanonischer Anschluss
 

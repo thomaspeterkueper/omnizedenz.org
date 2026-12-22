@@ -4,7 +4,7 @@ Thomas Peter Küper – Recherchematerial zur Essaywerkstatt
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – Rechercheprotokoll, nicht freigegeben
+Fassung: 0.2 – Rechercheprotokoll, nicht freigegeben
 
 ## Methode
 
@@ -52,3 +52,9 @@ Erste Sichtung von Originalen, ausgewählten Auszügen und Berichten, Stand 22.1
 ## Anschluss
 
 [Historischer Längsschnitt](levante-historischer-laengsschnitt.md), [Vom Anlass zur Zerstörung](10-vom-anlass-zur-zerstoerung.md), [Gegenrecherche](hamas-hisbollah-kriegsbegruendungen-recherche.md), [Die Stimmen, die fehlen](../07-die-stimmen-die-fehlen.md), [Selektive Empörung](../08-die-versuchung-der-selektiven-empoerung.md). Vor Essayredaktion den aktuellen Kanon und die methodischen Repositorien erneut prüfen. Keine Kanonänderung.
+
+## Ergänzung 22.12.2026: Iran und eine zivile Gegenstimme
+
+Iran ist regionaler Akteur, kein direkter Nachbar Israels. In einer [UN-Erklärung vom 17.06.2025](https://estatements.un.org/estatements/10.0010/20250617113001000/pBtdLWrVMI-y/erYnhrSMC_nyc_en.pdf) unterstützte die iranische Delegation eine Resolution zum Waffenstillstand, bekräftigte aber ausdrücklich die Nichtanerkennung Israels; dies unterscheidet ihre Position von Ägypten/Jordanien. [Pezeshkians UN-Rede 24.09.2025](https://transcripts.un.org/en/ga/80/7) beruft sich auch auf gemeinsame religiöse Werte und Gegenseitigkeit. Automatisches Transkript ist kein amtlicher Wortlaut. Die staatliche Selbstbeschreibung weder als Wahrheitsbeweis noch als Aussage über die iranische Bevölkerung behandeln. Tatsächliche Politik, unabhängige Befunde und 2026-Originaltexte bleiben separat zu prüfen.
+
+[Parents Circle – Families Forum](https://parentscirclefriends.org/listening/about/) beschreibt sich als israelisch-palästinensische Organisation trauernder Angehöriger, die eigene Erfahrungen in Dialog und Versöhnungsarbeit einbringen. Diese Selbstbeschreibung dokumentiert eine weitere Stimme, keine allgemeine Haltung aller Betroffenen oder Wirksamkeitsmessung. Für die spätere Vertiefung unabhängige Berichterstattung und freiwillig veröffentlichte Selbstzeugnisse suchen. Keine Pflicht zur Versöhnung aus dem Beispiel ableiten.

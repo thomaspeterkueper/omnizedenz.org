@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.10 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.11 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -31,6 +31,8 @@ Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie U
 Der vergleichende Entwurf [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) ist als eigenständige Forschung für Verantwortung/Ethik vorgemerkt. Das [Rechercheprotokoll zu Netanjahus Kriegsbegründungen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) ist getrennt davon Quellenarbeit zum Israel-Essay. Die ergänzende [Recherche zu Hamas und Hisbollah](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) erfasst historische und religiöse Bezugnahmen, unabhängige Befunde und fehlende Stimmen. Ergebnisse noch nicht in die bestehende Autorenfassung übernommen.
 
 Ergänzende Materialsammlungen zur historischen und geografischen Erweiterung: [Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) und [Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md). Sie dienen der späteren Essayarbeit, noch keine neuen Buchkapitel.
+
+[Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) (Entwurf 0.1) ist eine mögliche weitere Anwendung im Teil Verstehen oder Verantwortung. Der historische Quellenapparat und die Buchreihenfolge bleiben getrennt.
 
 Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungsreihenfolge der Essays. Der Ursprung bildet den Einstieg, danach folgen Verantwortung, Zukunft, Vergangenheit, Zeit, Verstehen und Ethik. Reihenfolge und Titel bleiben ein Vorschlag.
 
