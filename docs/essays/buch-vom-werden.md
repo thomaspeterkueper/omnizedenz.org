@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.7 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.8 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -27,6 +27,8 @@ Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Sp
 Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.4; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
 
 Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.1). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
+
+Der vergleichende Entwurf [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) ist als eigenständige Forschung für Verantwortung/Ethik vorgemerkt. Das [Rechercheprotokoll zu Netanjahus Kriegsbegründungen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) ist getrennt davon Quellenarbeit zum Israel-Essay. Ergebnisse noch nicht in die bestehende Autorenfassung übernommen.
 
 Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungsreihenfolge der Essays. Der Ursprung bildet den Einstieg, danach folgen Verantwortung, Zukunft, Vergangenheit, Zeit, Verstehen und Ethik. Reihenfolge und Titel bleiben ein Vorschlag.
 

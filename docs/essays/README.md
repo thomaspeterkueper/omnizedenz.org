@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.7 (Arbeitsregister)
+Fassung: 0.8 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -23,6 +23,11 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.1 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
 
 22.12.2026: Essay I um den belegten Samuel-Bezug der Rede vom 19.12.2026 ergänzt; Essays I–III, VII und VIII durch gezielte Querverweise auf Essay IX verbunden. Die genaue erinnerte Formulierung ist weiter offen. Keine Veröffentlichung.
+
+## Weitere Forschungsentwürfe
+
+- [Netanjahus öffentliche Kriegsbegründungen und biblische Bezugnahmen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) – Rechercheprotokoll 0.1, Quellenstatus und offene Originalprüfung.
+- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.1, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
 
 ## Kanonischer Anschluss
 
