@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 21.12.2026  
-Fassung: 0.3 – Autorenentwurf, nicht freigegeben
+Letzte Überarbeitung: 22.12.2026  
+Fassung: 0.4 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade dieses Unrecht?
 
@@ -101,6 +101,8 @@ Wenn meine Empörung dazu führt, dass ich andere nur noch als Angehörige einer
 Auch wer gegen Unrecht eintritt, kann in seinem eigenen Handeln neues Unrecht hervorbringen.
 
 Die Frage nach der Gerechtigkeit richtet sich daher nicht nur an diejenigen, über die ich mich empöre. Sie richtet sich ebenso an mich.
+
+Nicht allein unsere Empörung, auch ihr Ausbleiben verdient Aufmerksamkeit. Dabei darf ich fehlende Empörung nicht mit Zustimmung verwechseln. Doch wenn sich durch Gewöhnung oder Zugehörigkeit nicht mehr nur meine Aufmerksamkeit, sondern auch mein Urteil über ein Unrecht verändert, stellt sich eine weitere Frage. Ihr gehe ich in [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) nach.
 
 ### Was mich der Einwand lehrt
 

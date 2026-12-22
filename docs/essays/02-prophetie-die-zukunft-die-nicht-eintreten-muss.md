@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.4 – redaktionelle Arbeitsfassung (Querabgleich mit Essay I; Wortlaut- und Quellenabgleich offen)
+Letzte Überarbeitung: 22.12.2026  
+Fassung: 0.5 – redaktionelle Arbeitsfassung (Querabgleich mit Essay I; Wortlaut- und Quellenabgleich offen)
 
 ### 1. Das Paradox der unerfüllten Prophetie
 
@@ -145,6 +145,8 @@ Erkenntnis verändert nicht nur die Möglichkeiten des Handelns, sondern auch di
 Die Erinnerung an Micha wird in Jeremia 26 zum Argument für das Leben Jeremias. Der Bericht über Uria bildet den tragischen Gegenpol.
 
 Eine Gemeinschaft, die Warnungen unterdrückt, kann die Bedingungen ihrer eigenen Erkenntnis zerstören. Das bedeutet nicht, jede Warnung ungeprüft anzunehmen. Es bedeutet, die Möglichkeit ihrer Prüfung und die Stimme der Warnenden nicht mit der Kritik an deren Aussage auszulöschen.
+
+Die Möglichkeit, eine Warnung zu verstehen, hängt auch von den gesellschaftlichen Bedingungen ab, unter denen sie ausgesprochen wird. Wo sich Menschen an Unrecht gewöhnt haben oder Widerspruch mit Zugehörigkeitsverlust verbunden ist, kann die Warnung ihre Wirkung verlieren, ohne dadurch widerlegt zu sein. Vgl. [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
 ### 15. Die Grenzen der offenen Zukunft
 

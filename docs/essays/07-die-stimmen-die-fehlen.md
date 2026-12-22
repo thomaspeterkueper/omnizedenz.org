@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.1 – ausgearbeiteter Essayentwurf, nicht freigegeben
+Letzte Überarbeitung: 22.12.2026  
+Fassung: 0.2 – ausgearbeiteter Essayentwurf, nicht freigegeben
 
 ### 1. Dina
 
@@ -77,6 +77,8 @@ Wer über die Zukunft eines anderen entscheidet, beeinflusst dessen Spielraum. W
 Das bedeutet nicht, dass alle Menschen in jeder Situation dieselben Entscheidungen treffen können. Abhängigkeit, Schutzbedürfnisse, Machtverhältnisse und tatsächliche Handlungsmöglichkeiten müssen miteinander betrachtet werden.
 
 Wenn wir jedoch eigenständiges Werden als Wert anerkennen, gehört es zu unserer Verantwortung, Bedingungen zu schaffen, unter denen Menschen Gehör finden und an Entscheidungen teilnehmen können. Eine übergangene Stimme kann eine Gemeinschaft nicht nur moralisch etwas kosten. Sie kann ihr auch eine Erkenntnis vorenthalten.
+
+Das Fehlen einer Stimme kann bereits in der Gegenwart entstehen, wenn Widerspruch zwar ausgesprochen werden könnte, seine Folgen aber für den einzelnen Menschen nicht tragbar sind. Schweigen ist deshalb kein verlässliches Zeichen von Zustimmung. Die Frage nach dem Gehör ist ebenso eine Frage nach den Bedingungen des Sprechens. Vgl. [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
 ### 7. Schluss
 

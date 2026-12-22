@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.4 – redaktionelle Arbeitsfassung (Querabgleich mit Essays I und II; Wortlaut- und Quellenabgleich offen)
+Letzte Überarbeitung: 22.12.2026  
+Fassung: 0.5 – redaktionelle Arbeitsfassung (Querabgleich mit Essays I und II; Wortlaut- und Quellenabgleich offen)
 
 ### 1. Was bleibt?
 
@@ -245,6 +245,8 @@ Was dabei überliefert werden kann, ist nicht die unverwirklichte Zukunft selbst
 Die Erfahrung einer Generation schützt die nächste nicht automatisch.
 
 Entwicklung besteht deshalb nicht ausschließlich darin, neue Möglichkeiten hervorzubringen. Sie besteht auch darin, bereits gewonnene Möglichkeiten zu erhalten und die Bedingungen ihres Fortbestehens zu verstehen.
+
+Auch die gegenwärtige Gewöhnung an einen Umgang mit anderen Menschen kann beeinflussen, welche Vergangenheit einer Gemeinschaft bedeutsam erscheint. Nicht nur das Vergessen von Ereignissen, sondern auch die Veränderung der Maßstäbe ihrer Beurteilung kann früher erkannte Gefahren wieder unsichtbar machen. Vgl. [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
 ### 11. Das Gedächtnis des Ganzen
 

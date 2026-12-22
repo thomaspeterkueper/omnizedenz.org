@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.4 – Vertiefungsfassung (Abgleich mit Autorenfassung 0.6; Freigabe und vollständiger Quellenapparat offen)
+Letzte Überarbeitung: 22.12.2026  
+Fassung: 0.5 – Vertiefungsfassung (Abgleich mit Autorenfassung 0.6; Freigabe und vollständiger Quellenapparat offen)
 
 ### Einleitung – Der Spiegel
 
@@ -42,6 +42,18 @@ Auch David bleibt nicht von Kritik ausgenommen. Als er seine Stellung missbrauch
 
 Was damals in der Sprache des Königtums beschrieben wurde, begegnet uns heute in Regierungen, Parteien und politischen Institutionen. Die äußeren Formen haben sich verändert. Die Versuchung, das eigene politische Überleben mit dem Wohlergehen des Landes gleichzusetzen, ist geblieben.
 
+#### Ein Zitat und sein erzählerischer Zusammenhang
+
+Bei der weiteren Recherche zu der am 19. Dezember 2026 gehaltenen Videorede stieß ich auf einen Zusammenhang, den ich beim Schreiben des Essays noch nicht kannte. Nach Berichten der Jerusalem Post und des hebräischsprachigen Portals Emess schloss Netanjahu seine Rede mit einem Verweis auf die alte Wahrheit Israels: נצח ישראל לא ישקר. Es ist ein Zitat aus 1. Samuel 15,29.
+
+Der Vers steht ausgerechnet in Samuels Gespräch mit Saul über dessen verlorenes Königtum (1. Samuel 15,26–29). Die Lutherbibel gibt die Aussage als Bekräftigung wieder, dass Israels Ruhm nicht lügt. In der Rede dient sie der Bekräftigung des politischen Kampfes. Im erzählerischen Zusammenhang der Schrift steht sie dagegen zugleich für die Möglichkeit, dass ein König seine Herrschaft verliert.
+
+Das ist keine Gleichsetzung von Netanjahu mit Saul, von Eisenkot mit David oder von einer Wahl mit einem göttlichen Urteil. Ebenso wenig darf der schwierige Zusammenhang des Banngebots gegen Amalek in 1. Samuel 15 ausgeblendet oder das Kapitel als zeitloses Modell politischer Gewalt verwendet werden. Mich interessiert vielmehr, wie eine zitierte Überlieferung zugleich Fragen an ihren heutigen Gebrauch stellen kann. Auch das ausdrückliche Eintreten für Gewaltverzicht gehört zu der Rede und muss in ihrer Beurteilung berücksichtigt werden.
+
+Eine Überlieferung bleibt lebendig, wenn wir sie nicht ausschließlich dort hören, wo sie unsere Überzeugungen bestätigt.
+
+Quellen zum Nachtrag: [ntv, 20.12.2026](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html); [Jerusalem Post, 19.12., aktualisiert 20.12.2026](https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709); [Emess, 19.12.2026](https://www.emess.co.il/radio/1985554); [1. Samuel 15](https://www.bibleserver.com/LUT/1.Samuel15). [Videobotschaft auf Telegram](https://t.me/bnetanyahu/7666) über ntv ermittelt; Originalton nicht ausgewertet. Die erinnerte Formulierung einer jahrtausendealten Verpflichtung ist nicht wortgetreu bestätigt und wird nicht als Zitat übernommen.
+
 ### 2. Die missverstandene Erwählung
 
 Eine der folgenreichsten Fehlinterpretationen religiöser Erwählung besteht darin, sie als Privileg zu verstehen. Amos 3,2 verbindet die besondere Beziehung zwischen Gott und Israel mit der Verantwortung für das eigene Handeln. Deuteronomium 7,7–8 begründet Erwählung nicht mit der Größe des Volkes, sondern mit Gottes Zuwendung.
@@ -67,6 +79,8 @@ Die Propheten erinnern daran, dass religiöse Zugehörigkeit und moralisches Han
 Abraham Joshua Heschel entfaltet in The Prophets prophetisches Bewusstsein als Anteilnahme am göttlichen Pathos. Der Prophet ist nicht nur Kritiker, sondern Zeuge göttlicher Anteilnahme an der menschlichen Wirklichkeit und ihrem Leid. Er nimmt wahr, was eine Gesellschaft zu übersehen gelernt hat. Sein Widerspruch kann Ausdruck seiner Verbundenheit sein.
 
 Eine Gemeinschaft, die solche Stimmen in ihrer eigenen Überlieferung bewahrt, bewahrt damit auch die Möglichkeit, sich selbst zu korrigieren.
+
+Eine Gemeinschaft kann die Worte ihrer Kritiker bewahren und dennoch aufhören, ihnen zuzuhören. Die Bereitschaft zum Widerspruch muss auch in der Gegenwart Raum finden. Dies gilt über Israel und jede religiöse Tradition hinaus; vgl. [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
 ### 4. Die unbequeme Vielstimmigkeit der Schrift
 
