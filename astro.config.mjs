@@ -12,4 +12,8 @@ export default defineConfig({
   output: 'static',
   adapter: vercel(),
   integrations: [sitemap()],
+  // Zentrale Nutzungsbedingungen: gelten für jede Seite, die auf sie verweist; keine eigene Kopie.
+  redirects: {
+    '/nutzungsbedingungen': 'https://www.kueper.com/nutzungsbedingungen',
+  },
 });
