@@ -1,6 +1,6 @@
 # OMNI-MGI-0001 – Generative Informationsvererbung zwischen Omnizedenzen
 
-Erstfassung und letzte Überarbeitung: 2026-12-27 · Version: 0.1.0 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
+Erstfassung und letzte Überarbeitung: 2026-12-27 · Version: 0.1.1 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
 
 ## 1. Ausgangsfrage (Thomas Peter Küper, 27.12.2026)
 
@@ -109,3 +109,24 @@ OMNI besitzt die philosophische Begriffsarbeit. KG kuratiert prüfbare Aussagen 
 Keine neue kanonische Ontologie, keine Erteilung einer Owner-Freigabe, keine Änderung bestehender AVI-Gleichungen, keine Übertragung in Simulation/Spiel oder Website. Artikel nur paraphrasiert, Fachliteratur verlinkt; keine fremden Bilder oder Volltexte übernommen.
 
 Revision 0.1.0: Erstaufnahme der Frage von Thomas, vorläufige Formalisierung und Verknüpfung mit Hoyle-Dossier; gegenüber früheren Notizen explizite Nullvarianten und Begriffskonflikt ergänzt.
+
+## Nachtrag v0.1.1 – Generative Konsistenz über Entwicklungsepochen (27.12.2026)
+
+Der vertiefte [KG-Quellenstand](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523) führt zu einer Präzisierung: Ein einzelner Parametersatz kann verschiedene kosmische Prozesse gleichzeitig beeinflussen, und die jeweiligen Bedingungen sind unterschiedlich. Sternmodelle mit zulässiger C-/O-Produktion sind nicht gleichbedeutend mit Übereinstimmung mit den beobachteten primordialen Elementhäufigkeiten. Im Erratum von Meyer/Meißner (2025, doi:10.1007/JHEP01(2025)033) erwies sich eine zuvor nicht vollständig berücksichtigte Rückreaktionsabhängigkeit als wichtig. Harnik/Kribs/Perez (2006, doi:10.1103/PhysRevD.74.035006) modellieren einen alternativen Pfad, indem sie mehrere Parameter gemeinsam ändern. Beide Fälle motivieren, aber beweisen keine physische Weitergabe.
+
+**Arbeitsthese MGI-02 (offen):** Nicht bloß Werte, sondern die Beziehungen, durch welche ein konsistenter Parameter-/Zustandsraum entsteht, könnten den wesentlichen generativen Informationsgehalt bilden. Die gesuchte Information müsste (innerhalb einer gewählten Modellklasse) eine Folge kompatibler Entwicklungsbedingungen ermöglichen, nicht die Ausprägung eines einzelnen Ereignisses garantieren.
+
+Für eine Modellklasse mit Zustandsübergängen F_i und expliziter Parameter-/Regelstruktur p sei x_(i+1)=F_i(x_i,p,η_i), wobei η_i kontrollierte oder stochastische Randbedingungen repräsentiert. Für jede Epoche i bezeichnet V_i eine vorab definierte Zielklasse (z. B. langlebige Strukturen, bestimmte chemische Vielfalt oder funktionale Organisation). Ein Pfad ist relativ zu dieser Definition tragfähig, wenn x_i in V_i für alle ausdrücklich verlangten Epochen liegt. Der viable Raum ist also eine Menge kompatibler **Pfade**, nicht nur einzelner Zahlenpunkte. Das ist formale Modellnotation, kein empirisches Naturgesetz und keine postulierte universelle Zeit zwischen Omnizedenzen.
+
+Unterscheide mindestens zwei Zielregime:
+
+- **Referenztreue:** Modell reproduziert Messwerte unseres Universums (z. B. BBN-Deuterium/He-4, ausgewählte Sternausbeuten).
+- **Funktionale Reichweite:** Ein anderes Modell ermöglicht definierte Voraussetzungen für langlebige, differenzierte und potenziell evolutionsfähige Organisation. Andere Zwischenzustände und Pfade sind erlaubt; Erfolg ist kein Nachweis tatsächlichen Lebens.
+
+Die Schnittmenge von Referenzbedingungen ist nicht der gesamte Raum möglicher lebendiger Welten. Die Zielklassen müssen gemeinsam erfüllt werden, soweit sie auf demselben Pfad tatsächlich erforderlich sind. Alternativpfade können konträre Zwischenbedingungen erlauben. Vor einer Wahrscheinlichkeitsaussage ist ein begründetes Maß notwendig.
+
+**Konsequenz für Werden/Bleiben:** Bleiben kann die Verlässlichkeit einer Übergangsregel bedeuten, während die konkreten Zustände und Verläufe sich ändern. Weitergegeben werden könnte in einem hypothetischen Modell ein konsistenter Erzeugungsmechanismus, nicht die vollständige zukünftige Geschichte. Nullmodell: Dieselben Regeln entstehen unabhängig bzw. gelten ohne Weitergabe; ähnliche Resultate wären dann nicht Beleg für einen vererbten Informationsgehalt. Erhalt von Entwicklungsfähigkeit ist eine testbare Modellanforderung, kein vorgegebenes kosmisches Ziel.
+
+**Nächster Versuch:** G1-Analytik auf einen überprüfbaren Referenzfall aufbauen (KG v0.1.1; fiktive Energieverschiebung im festen thermischen Modell), anschließend G2-Zustandsraum mit gekoppelten Größen, Vorwärts-/Rückraten-Closure, Randbedingungen und Sensitivitätsmatrix spezifizieren. MGI-02 ist ein vorläufiger lokaler Thesenmarker, keine Kanonänderung. Keine neue Ontologie, AVI-Gleichung oder empirische Weitergabe behauptet.
+
+Revision 0.1.1: Mehr-Epochen-Konsistenz, Referenztreue vs. funktionale Lebensfähigkeit, gekoppelte Übergangsregeln und explizites Vererbungs-Nullmodell.
