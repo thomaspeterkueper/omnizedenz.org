@@ -1,0 +1,111 @@
+# OMNI-MGI-0001 – Generative Informationsvererbung zwischen Omnizedenzen
+
+Erstfassung und letzte Überarbeitung: 2026-12-27 · Version: 0.1.0 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
+
+## 1. Ausgangsfrage (Thomas Peter Küper, 27.12.2026)
+
+Welche Informationen bzw. Parameter müsste eine neu entstehende Omnizedenz erhalten, damit sie nicht nur funktioniert, sondern auch Leben hervorbringen kann? Die Frage betrifft nicht allein ein lebensfähiges Ergebnis, sondern den Ursprung und die Weitergabe der Fähigkeit zu dessen Hervorbringung. Der Zeitpunkt, Mechanismus und selbst die Möglichkeit einer solchen Weitergabe sind noch offen.
+
+Anlass: Otto Wöhrbach, Tagesspiegel, 26.12.2026, [Artikel über die kosmische Kohlenstoffentstehung und Feinabstimmung](https://www.tagesspiegel.de/wissen/das-grosste-geschenk-kam-von-den-sternen-warum-unser-leben-an-einem-seltsamen-zufall-hangt-16438573.html). Fachliche Quellen, Korrekturen und Evidenzgrenzen: [KG-Quellendossier](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/research/2026-12-27-hoyle-mgi/docs/research/KG-HOYLE-NUKLEOSYNTHESE-20261227.md). Historische Dokumentation: [OTA-Watch](https://github.com/thomaspeterkueper/overtime-archive.org/blob/research/2026-12-27-hoyle-mgi/docs/science/OTA-WATCH-2026-12-27-hoyle-generative-information.md).
+
+## 2. Anschluss und begriffliche Grenze
+
+Der [Kanonstand 24.09.2026](../../src/content/archiv/kanonstand-relationale-prozessontologie-2026-09-24.md) versteht Omnizedenz als relationalen Werdezusammenhang; Werden ist eine philosophische Setzung, keine nachgewiesene metaphysische Notwendigkeit. Der öffentliche Stand 15.11.2026 bezeichnet das Ganze als vollständig, aber nicht fertig. Die Identität eines Ganzen beruht auf geschichtlichem Zusammenhang, nicht statischer Gleichheit; die Spirale meint Rekursion mit Gedächtnis. Sie setzt keinen kosmischen Zyklus voraus. Siehe auch [Werden, Autonomie und Davaru](2026-12-08-werden-autonomie-davaru.md) sowie [Modell-C-Prüfung](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/docs/research/KG-OMNIZEDENZ-MODELL-C-OFFENE-VOLLSTAENDIGKEIT-WERDEN-20261115.md).
+
+Die Formulierung „neue Omnizedenz“ verlangt deshalb eine Entscheidung über Referent und Identität, bevor eine physikalische Modellierung beansprucht werden kann:
+
+- **Lesart R (kanonnaher Anschluss):** Eine neue, relativ autonome kosmische Formation bzw. ein neuer Werdezusammenhang innerhalb des Ganzen. Grenzen real, absolute Getrenntheit nicht vorausgesetzt. Eventuelle kausale Abkopplung erfordert ein spezifisches Modell.
+- **Lesart N (offene ontologische Erweiterung):** Eine neue Gesamtheit, die gegenüber einer vorangegangenen eine eigenständige Identität hat. Falls Omnizedenz strikt alles Existierende bezeichnet, wären zwei gleichzeitig existierende absolute Ganze begrifflich widersprüchlich. Ein generativer Vorgang mit aufeinanderfolgenden Gesamtzuständen, eine erweiterte Definition oder eine andere Ontologie wären gesondert zu begründen.
+- **Nullvarianten:** Keine Weitergabe; nur das eine beobachtete Universum; unabhängige Entstehungen mit gemeinsamen Regeln ohne Informationsfluss. Eine wiederkehrende Struktur ist nicht automatisch Vererbung.
+
+Keine dieser Varianten wird als empirisch erwiesen oder als neuer Kanon beschlossen. Der vorliegende Entwurf ändert den Stand der Startseite und Philosophie nicht; beide geprüft, die neue Frage ist noch keine öffentliche Werkstatt-These. Separater redaktioneller Abgleich erst bei Freigabe.
+
+## 3. Was könnte weitergegeben werden?
+
+| Ebene | Kandidaten | Zu klären |
+| --- | --- | --- |
+| Metaordnung | Klasse zulässiger Regeln; mathematische Konsistenz, Kausalität, Symmetrien, Dimensionalität | Was ist vorausgesetzt, was erzeugt? |
+| Dynamik / Gesetze | Wechselwirkungen, Symmetriebrechung, Auswahlmechanismus, Freiheitsgrade | Gesetz, Zustandsgröße und Parameter nicht verwechseln |
+| Parameter | dimensionslose Kopplungen und Massenverhältnisse, z. B. alpha_EM, m_q/Lambda_QCD | korrelierte Variation, Einheiteninvarianz, tolerierte Regionen |
+| Anfangs-/Randzustand | Expansion, Dichteschwankungen, Materie-Asymmetrie, Entropie, Quantenzustand/Topologie | Abhängigkeit von Gesetzen, mögliche Träger, Übergang |
+| Emergenz | langlebige Strukturen, Sterne, Elementbildung, stabile und reaktionsfähige Chemie, Energiegradienten | Folge statt zusätzlich vererbter Information? |
+| Leben / Evolution | Replikation mit Variation, Selbsterhaltung, Selektion, Informationsspeicherung, offene Evolution | nur funktionale Kandidaten; Leben ist nicht allein Kohlenstoff, kein gesicherter Suffizienztest |
+| Geschichtliche Information | mögliche Rückwirkung wirklich durchlaufener Geschichte auf die nächste Formation | Unterscheidbarkeit identischer Zustände mit verschiedener Historie; Nullmodell prüfen |
+
+Drei Formen sind zu unterscheiden: **Parametervererbung** (konkrete dimensionslose Werte und Anfangsbedingungen), **Gesetzesvererbung** (Regelstruktur, aus der Werte entstehen können), **generative Vererbung** (Mechanismus, der konsistente Ordnungen und einen Spielraum erzeugt). Letztere ist eine Arbeitshypothese, keine nachgewiesene Naturtatsache.
+
+Informationsbegriff: physisch codierte bzw. kausal wirksame Information ist von mathematischer Beschreibung, statistischer Unsicherheit und semantischer Bedeutung zu trennen. Die Existenz einer kompakten Beschreibung impliziert keinen physischen Speicher oder Übertragungsmechanismus.
+
+## 4. Minimale generative Information (MGI), formaler Arbeitsbegriff
+
+Sei B eine ausdrücklich festgelegte Beschreibungssprache, Modellklasse und Kodierung, L die Regelstruktur, theta ein dimensionsloser Parametervektor, s_0 der Anfangs-/Randzustand und R gegebenenfalls ein deklarierter Übergangsmechanismus. Ein Modellpaket I=(L,theta,s_0,R) erzeugt unter Annahmen eine Menge möglicher Verläufe oder eine Verteilung darüber. Die MGI-Frage lautet: Welche Komponenten sind für ein definiertes Ziel notwendig, welche können aus anderen abgeleitet werden und welche Freiheitsgrade dürfen offen bleiben?
+
+Als operationaler **Modellvergleich** (nicht absolutes Informationsmaß) kann man eine Beschreibungslänge C_B(I) minimieren, unter vorab festgelegten Anforderungen an Konsistenz, Robustheit und eine Zielklasse V. Bei stochastischen Modellen zusätzlich eine explizite Verteilung, Schwelle und Rechenbudget angeben. Ohne diese Definitionen ist weder ein Minimum noch eine Lebenswahrscheinlichkeit bestimmbar. Algorithmische Kolmogorov-Komplexität ist im Allgemeinen nicht berechenbar; jede praktische Kompressionsmetrik ist ein Surrogat. Mehrere gleich kurze, nicht gleichwertige Modelle sind möglich.
+
+**Zielhierarchie, keine zwangsläufige Kette:** Z0 konsistente Dynamik; Z1 langlebige differenzierbare Strukturen; Z2 Energiegradienten und chemische/andere nutzbare Vielfalt; Z3 funktionale Voraussetzungen für Replikation und Variation; Z4 nachgewiesene lebensartige Dynamik in einer konkreten Modellwelt; Z5 offene Evolution. Kohlenstoff/Sauerstoff sind wichtige Tests für unsere Art Leben, nicht universelle Kriterien für alles denkbare Leben. Bewusstsein separat offen, keine Behauptung, dass Leben oder Bewusstsein Ziel allen Werdens sind.
+
+## 5. Mehrdimensionaler Abhängigkeitsgraph (Entwurf)
+
+Kanten kennzeichnen Abhängigkeiten, nicht zwangsläufige Realisierung. In einem künftigen KG-Modell getrennte Kantentypen: empirisch gestützt, theoretisch modelliert, hypothetisch, alternativ, begrenzend, kompensierbar, abgeleitet. Notwendigkeit, Hinreichendheit, Korrelation und Kausalität nicht gleichsetzen.
+
+```mermaid
+flowchart TD
+  I["Hypothetische Übergabe I"] -.-> L["Regelstruktur"]
+  I -.-> P["Parameterrelationen"]
+  I -.-> S["Anfangs- und Randzustand"]
+  L --> P
+  L --> D["Dynamische Entwicklung"]
+  P --> D
+  S --> D
+  D --> F["Langlebige Formationen"]
+  D --> E["Energiegradienten"]
+  P --> H["Kernresonanzen / Bindungsenergien"]
+  H --> C["C/O und weitere Elementbildung"]
+  F --> C
+  C --> K["Chemische Vielfalt"]
+  D --> A["Alternative Organisationspfade (offen)"]
+  E --> V["Replikation, Variation, Selektion (Kandidaten)"]
+  K --> V
+  A -.-> V
+  V -.-> O["Offene Evolution (nicht garantiert)"]
+  D -.-> M["Historische Information?"]
+  M -.-> I
+```
+
+Der Hoyle-Zustand ist der erste mikro-zu-makroskopische Prüfpfad. Seine Energie relativ zur Triple-Alpha-Schwelle wird durch Kernphysik bestimmt; sie ist nicht ohne weiteres unabhängiger fundamentaler Parameter. Unterschiedliche Nukleosynthesewege können dieselbe elementare Zielklasse realisieren. Das erlaubt kein Urteil über den Anteil lebensfähiger Universen ohne Maß auf dem Modellraum.
+
+## 6. Forschungsprogramm / Simulation (G0–G5)
+
+- **G0:** Standardreferenz: Nukleardaten, BBN und stellare Modelle; dokumentierte Ausgangsparameter und Unsicherheiten. Reproduzierbaren Referenzfall für C/O-Ausbeuten und Sensitivität auf Resonanzenergie wählen.
+- **G1:** Ad-hoc-Variation der relativen Resonanzenergie bei sonst definierten Annahmen. Ergebnisse als Modell-Sensitivität markieren; Ausbeuten nach Masse, Metallizität, Reaktionsnetz und Randbedingungen auswerten.
+- **G2:** Gemeinsame Variation dimensionsloser fundamentaler Parameter, mathematische Kovariation/Bindungsenergie-Abhängigkeiten; unabhängige vs. korrelierte Stichproben, zulässige physikalische Region und Unsicherheiten aus Kern- und Sternmodellen.
+- **G3:** Vergleich geänderter Regelstruktur (etwa Modell mit stabilem Be-8) mit G0–G2; Alternativpfade und Nullfälle, keine willkürliche physikalische Konsistenz behaupten.
+- **G4:** Funktionale Kriterien alternativer Organisation (auch unbelebte Komplexität), explizit nur Surrogate. Nicht von chemischer Vielfalt auf Abiogenese oder Bewusstsein schließen.
+- **G5:** Toy-Modell einer Weitergabe mit Variation: Vergleich identischer Regeln, unabhängiger Ziehung und korrelierter Nachfolge; Informationserhalt, Robustheit und negative Fälle. Keine reale Kosmogonie behaupten. Mechanismus, zeitliche/kausale Ordnung und empirische Unterscheidbarkeit fehlen.
+
+Für jedes Experiment vorab Hypothese, Baseline, zulässiger Parameterraum, Stichprobenmaß, Seeds, Abbruchkriterien, Einheiten, Code-/Datenversion, Rechte, Unsicherheit und alternative Erklärungen festlegen. Kein Lauf gestartet, keine neuen wissenschaftlichen Resultate. SSF-Ausarbeitung zunächst als Review-Request; Bildungspublikation und weitere Nutzung nur mit erforderlicher Freigabe.
+
+## 7. Werden versus Bleiben – philosophische Lesart
+
+Was muss bleiben, damit etwas bestehen kann? Was darf sich verändern, damit etwas Neues entstehen kann? Langlebige Strukturen und zeitweilige Instabilität können sich gegenseitig ermöglichen. Der Hoyle-Prozess bietet hierfür ein konkretes Beispiel, keine Ableitung der Ontologie; chemische Elemente sind kein moralischer Maßstab. Der Spielraum betrifft realisierbare Möglichkeiten und nicht schiere Anzahl abstrakter Optionen. Regeneration ist Wiedergewinnung von Zukunft, nicht notwendig Rückkehr zu einer früheren Ordnung.
+
+Die Weitergabe von Entwicklungsmöglichkeiten statt einer vollständigen Kopie verbindet die Intuition mit relationaler Geschichte. Sie muss aber nicht Ziel, Absicht, Optimierung oder Bewusstsein des Ganzen bedeuten. Auch eine vollständige Kopie wäre nicht notwendig entwicklungsarm, sofern ihre Dynamik offen ist. Eine Variation ist nicht notwendig Verbesserung.
+
+Smolins [kosmologische natürliche Selektion](https://doi.org/10.1088/0264-9381/9/1/016) ist eine prüfbare spekulative Vergleichshypothese zu geänderten Parametern bei hypothetischen Nachfolgeuniversen; sie selektiert in ihrer ursprünglichen Form Schwarze-Loch-Produktion, nicht Leben. Kein Mechanismus wird übernommen.
+
+## 8. Entscheidungsfragen und Gegenargumente
+
+1. Ist „neue Omnizedenz“ Formation R, verändertes Ganzes, oder Modell N? Wie wird Identität über einen Übergang festgelegt?
+2. Gibt es einen kausalen Träger oder nur gemeinsame Gesetze? Was würde den Übergang von einer bloßen Analogie unterscheiden?
+3. Was ist tatsächlich vererbbar, was wird emergent rekonstruiert? Gibt es einen nachweislichen Mehrbedarf gegenüber Standardphysik und einem hinreichenden Zustand?
+4. Ist der Zielraum Z0–Z5 zu eng, zu teleologisch oder mangels Lebensreferenzen nicht operationalisierbar?
+5. Wie ändern andere Parameter das Ergebnis kompensatorisch? Können mehrere voneinander unabhängige Pfade ein Ziel erreichen?
+6. Welche Prädiktion würde MGI-Vererbung gegenüber unabhängigen Modellen unterscheiden? Ohne diese bleibt die physikalische Deutung spekulativ.
+
+## 9. Zuständigkeiten und Grenzen
+
+OMNI besitzt die philosophische Begriffsarbeit. KG kuratiert prüfbare Aussagen und Provenienz; OTA archiviert Entwicklung der Forschung ohne Fiktionalisierung; KRES koordiniert das Portfolio; AVI prüft nur im Einklang mit seinen bestehenden Gates; SSF kann methodisch/didaktisch nach Freigabe; KUE kann fachlich publizierbare Grundlagen nach Review/Freigabe; NXU höchstens nach seinem Kanon- und Release-Gate; Resonanz-Linguistik prüft formale Strukturähnlichkeiten ohne Gleichsetzung. Essaykonzept für TKD: „Das Universum, das werden konnte – über Resonanz, Zufall und die Möglichkeit des Lebens“, als eigenständige redaktionelle Arbeit, keine Veröffentlichung.
+
+Keine neue kanonische Ontologie, keine Erteilung einer Owner-Freigabe, keine Änderung bestehender AVI-Gleichungen, keine Übertragung in Simulation/Spiel oder Website. Artikel nur paraphrasiert, Fachliteratur verlinkt; keine fremden Bilder oder Volltexte übernommen.
+
+Revision 0.1.0: Erstaufnahme der Frage von Thomas, vorläufige Formalisierung und Verknüpfung mit Hoyle-Dossier; gegenüber früheren Notizen explizite Nullvarianten und Begriffskonflikt ergänzt.
