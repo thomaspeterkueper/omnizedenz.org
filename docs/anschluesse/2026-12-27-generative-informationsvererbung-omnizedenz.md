@@ -1,6 +1,6 @@
 # OMNI-MGI-0001 – Generative Informationsvererbung zwischen Omnizedenzen
 
-Erstfassung und letzte Überarbeitung: 2026-12-27 · Version: 0.1.1 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
+Erstfassung: 2026-12-27 · letzte Überarbeitung: 2026-12-29 · Version: 0.1.2 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
 
 ## 1. Ausgangsfrage (Thomas Peter Küper, 27.12.2026)
 
@@ -130,3 +130,41 @@ Die Schnittmenge von Referenzbedingungen ist nicht der gesamte Raum möglicher l
 **Nächster Versuch:** G1-Analytik auf einen überprüfbaren Referenzfall aufbauen (KG v0.1.1; fiktive Energieverschiebung im festen thermischen Modell), anschließend G2-Zustandsraum mit gekoppelten Größen, Vorwärts-/Rückraten-Closure, Randbedingungen und Sensitivitätsmatrix spezifizieren. MGI-02 ist ein vorläufiger lokaler Thesenmarker, keine Kanonänderung. Keine neue Ontologie, AVI-Gleichung oder empirische Weitergabe behauptet.
 
 Revision 0.1.1: Mehr-Epochen-Konsistenz, Referenztreue vs. funktionale Lebensfähigkeit, gekoppelte Übergangsregeln und explizites Vererbungs-Nullmodell.
+
+## Nachtrag v0.1.2 – MGI-03: Relationale Vererbung und kontrollierte Variation (29.12.2026)
+
+Erst entwickelt im Forschungsdurchlauf vom 28.12.2026; hier erstmals formalisiert, überprüft und dauerhaft gesichert. MGI-03 ist eine offene Arbeitshypothese, kein philosophischer Kanon und keine physikalisch nachgewiesene Vererbung.
+
+**Arbeitsthese MGI-03:** Eine hypothetische Weitergabe könnte nicht nur bestimmte Werte oder Erzeugungsregeln, sondern auch Bedingungen enthalten, die koordinierte Veränderungen mehrerer Parameter zulassen, ohne bestimmte Entwicklungsbedingungen zu verlieren. Die drei Kategorien (Werte, generative Regeln, relationale Beschränkungen) sind nicht zwangsläufig unabhängig; relationale Beschränkungen können bereits aus einer generativen Regel folgen. Dies muss vor jeder Aussage über minimale Information geprüft werden.
+
+Formal: theta ist ein dimensionsloser Parametervektor, F(theta) ein Vektor expliziter Zielgrößen. Für kleine Änderungen gilt bei differenzierbarem F lokal Delta F ≈ J Delta theta mit Jacobi-Matrix J. Ein Kompensationsraum bezüglich ausgewählter Zielgrößen liegt näherungsweise in deren Nullraum bzw. einem Toleranzbereich. Dies garantiert weder globale Zulässigkeit, Erhaltung anderer Zielgrößen noch die Existenz eines physikalischen Übergangsmechanismus. Bei mehreren Epochen sind die zugehörigen Bedingungen gemeinsam oder entlang expliziter Alternativpfade zu prüfen.
+
+### Erster synthetischer Kontrollversuch G2-T0 (eigene diskrete Rechnung, keine Kernphysik)
+
+Zwei dimensionslose Modellparameter a,b aus {-1,-0.9,...,1}. Zwei konstruierte Zielbedingungen A: |a+b| <= 0.2; B: |a-b| <= 0.8. Vergleich von unabhängiger gleichverteilter Wahl (441 gleichgewichtete Paare), Antikorrelation b=-a (21) und positiver Korrelation b=a (21). Alle haben dieselben diskreten Randverteilungen; ihre gemeinsamen Verteilungen und Stützräume sind bewusst verschieden. Berechnung mit ganzzahligen Gitterkoordinaten i=10a, j=10b.
+
+| Modell | Paare | A erfüllt | B erfüllt | A und B erfüllt |
+| --- | ---: | ---: | ---: | ---: |
+| unabhängig | 441 | 99/441 (22,45 %) | 285/441 (64,63 %) | 43/441 (9,75 %) |
+| b=-a | 21 | 21/21 (100 %) | 9/21 (42,86 %) | 9/21 (42,86 %) |
+| b=a | 21 | 3/21 (14,29 %) | 21/21 (100 %) | 3/21 (14,29 %) |
+
+Reproduktion ohne Zufallszahl, externe Abhängigkeit oder Fremdcode:
+
+```python
+G = range(-10, 11)
+for name, pairs in [('independent', [(i,j) for i in G for j in G]),
+                    ('anti', [(i,-i) for i in G]),
+                    ('positive', [(i,i) for i in G])]:
+    A = lambda i,j: abs(i+j) <= 2
+    B = lambda i,j: abs(i-j) <= 8
+    print(name, len(pairs), sum(A(i,j) for i,j in pairs),
+          sum(B(i,j) for i,j in pairs),
+          sum(A(i,j) and B(i,j) for i,j in pairs))
+```
+
+Die angegebenen Werte wurden durch vollständige Enumeration derselben ganzzahligen Paare ermittelt. Gegenbefund: Antikorrelation schützt A, verschlechtert aber die Erfolgsquote von B gegenüber unabhängiger Wahl. Die positive Korrelation schützt B, verschlechtert A. Ein lokal robuster Pfad kann anderswo Spielraum vernichten. Ein höherer Anteil im eigenen, kleineren Stützraum bedeutet nicht mehr unterschiedliche erfolgreiche Zustände (hier 9 gegenüber 43), größere absolute Freiheit oder nachgewiesene Informationsersparnis. Die Quoten sind nur Eigenschaften der konstruierten Stichprobenmaße; keine Wahrscheinlichkeiten für Universen oder Leben.
+
+**Nächste Gates:** (1) gemeinsame physikalische Parametersensitivitäten aus belastbaren Quellen mit Unsicherheiten beschaffen; (2) gleiche Referenzparameter und Epochenbedingungen definieren; (3) unabhängige und korrelierte Kandidaten einschließlich Nullmodellen mit explizitem Maß vergleichen; (4) die Kodierung, den Aufwand für die relationalen Regeln und die tatsächliche Vielfalt der erreichbaren Pfade erfassen, bevor MGI-Informationsersparnis beurteilt wird. Kein AVI-Trigger, keine NOXIA-/SSF-Freigabe, keine Kanonänderung. Bezug: [KG-Dossier](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523), Quellen S3–S11 bleiben unverändert.
+
+Revision 0.1.2: MGI-03 gesichert, synthetische Kontrollrechnung und negativer Befund dokumentiert; vollständige physikalische Replikation bleibt ausstehend.
