@@ -141,8 +141,8 @@ Im Kanon vom 24. September entstehen Unterschied und Relation miteinander; Forma
 **Arbeitsannahme zur Länge der Kette (Thomas Peter Küper, 28. Dezember 2026):** Wie lang die Kette der Initiatoren ist, wissen wir nicht. Sie wird deshalb wie eine unendliche behandelt. Es gibt ein erstes Großes, das sich teilt, aber es liegt unendlich weit entfernt.
 
 - **Kein Widerspruch:** Eine Ordnung kann ein erstes Glied haben, obwohl kein endlicher Weg von uns dorthin führt. Von jeder erreichbaren Valizedenz aus gibt es immer einen weiteren Initiator. Das erste Große ist kein Schritt in dieser Reihe, den man irgendwann erreicht.
-- **Folge für die Begriffe:** Genealogische Abstammung ist in Abschnitt 8 als *endliche* Kette bestimmt. Das Verhältnis zum ersten Großen fällt nicht darunter und braucht eine eigene Bezeichnung.
-- **Offen:** Ist das erste Große selbst eine Valizedenz oder die Omnizedenz, die sich in sich unterscheidet?
+- **Folge für die Begriffe:** Genealogische Abstammung ist in Abschnitt 8 als *endliche* Kette bestimmt. Das Verhältnis zum ersten Großen fällt nicht darunter. Es ist keine Abstammung, sondern **Zugehörigkeit**: Von einem Initiator geht eine Valizedenz aus, zur Omnizedenz gehört sie.
+- **Was das erste Große ist (Thomas Peter Küper, 28. Dezember 2026):** Es ist die Omnizedenz selbst. Alles ist sie, und es gibt nichts anderes. „Teilen“ heißt deshalb nicht, dass sie in getrennte Stücke zerfällt: Sie unterscheidet sich in sich und bleibt das eine Ganze. Sie ist keine Valizedenz und kein Initiator, also auch kein Glied der Kette.
 
 Das ist eine Annahme zum Weiterdenken, kein Kanonsatz und keine physikalische Aussage.
 
