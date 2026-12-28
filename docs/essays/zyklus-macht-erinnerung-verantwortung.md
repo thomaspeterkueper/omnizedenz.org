@@ -1,0 +1,33 @@
+# Macht, Erinnerung und Verantwortung
+
+## Über den Menschen im Spiegel seiner Geschichte
+
+Thomas Peter Küper
+
+Entstanden: 29.12.2026  
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.1 – Arbeitsregister, Titelvorschlag
+
+Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 20.12.2026 begannen. Die Nummerierung in dieser Tabelle ist die Reihenfolge des neuen Zyklus, keine Umbenennung der bereits vorhandenen Dateien.
+
+| Nr. | Essay | Stand | Leitfrage |
+|---|---|---|---|
+| 1 | [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | Langfassung 0.6; [kurzer Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) | Macht, Sicherheit, Selbstkritik und Verantwortung |
+| 2 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.3 | Wer wird überliefert, wer gehört und wer übergangen? |
+| 3 | [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 | Bleibt unser Maßstab gleich, wenn unsere Aufmerksamkeit begrenzt ist? |
+| 4 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 | Wie verändern sich die Bedingungen, unter denen Unrecht hingenommen wird? |
+| 5 | [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) | Forschungsentwurf 0.4 | Was geschieht zwischen einer Bedrohung und der politischen Entscheidung zur Gewalt? |
+| 6 | [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) | 0.2 | Welche Möglichkeiten eröffnet oder verschließt historische Erinnerung? |
+| 7 | [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) | 0.1 | Wie bleiben Menschen unter prägenden Bedingungen eigenverantwortlich? |
+
+## Redaktionelle Leitlinien
+
+- Keine Gleichsetzung von Volk, Religion, Regierung, bewaffneter Organisation und Individuum.
+- Reale Bedrohung, Vorgeschichte, konkrete Entscheidung, Folgen und Handlungsmöglichkeiten getrennt prüfen. Frieden und Gegenstimmen ebenfalls dokumentieren.
+- Erklärung, Rechtfertigung, individuelle Verantwortung und Verantwortung für Bedingungen unterscheiden.
+- Fehlende Stimmen nicht erfinden; historisch mögliche Erklärungen für Leerstellen nicht als bewiesene Motive ausgeben.
+- Gleiche Würde und Prüfmaßstäbe bedeuten nicht gleiche Macht oder identische Verantwortlichkeit.
+- Kurze Autorenfassungen verständlich und persönlich halten; Langfassungen und Quellenapparat in der Werkstatt bewahren. Keine Veröffentlichung ohne Freigabe.
+- Grundlagenreihe der Omnizedenz, Fluide Hermeneutik, Kontrakomologie und Resonanzethik als Anschluss, nicht als neue Fachdefinitionen.
+
+Die ursprüngliche Werkstattzählung und die bisherige Buchplanung bleiben erhalten. Die sieben Essays sind eine eigene redaktionelle Folge. Anregungen aus einem privaten Lesergespräch wurden anonymisiert in die jeweiligen Texte integriert; private Korrespondenz wird nicht gespeichert. Historische und empirische Vertiefungen sind weiterhin offen.

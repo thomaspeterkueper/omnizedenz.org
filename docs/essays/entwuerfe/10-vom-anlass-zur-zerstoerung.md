@@ -5,8 +5,8 @@
 Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.3 – Forschungsentwurf, nicht freigegeben
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.4 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
@@ -47,6 +47,14 @@ Weitere Vergleichsdimension: religiöse Legitimation auch ohne einzelnen begrenz
 Abrahamitische und buddhistische Traditionen sind keine geographisch trennscharfen Blöcke; in jeder existieren Gewaltlegitimation, Gewaltbegrenzung und interne Gegenstimmen. Unterschieden werden müssen religiöse Lehre, historische Auslegung, Staat und Institutionen, Identität, Nationalismus, Imperium, Kolonialgeschichte, säkulare Rechtfertigung und individuelle Verantwortung.
 
 Matthew J. Walton, [Buddhism, Cambridge History of Nationhood and Nationalism (2023), S. 437–458](https://doi.org/10.1017/9781108551458.021), beschreibt buddhistischen Nationalismus als kontextabhängige politische Verknüpfung religiöser und nationaler Zugehörigkeit, nicht als einheitliches Phänomen. Dieser Forschungsansatz ist geeignet, buddhistische Fälle ohne Wesenszuschreibung zu untersuchen. Weitere Kontexte: hinduistische, konfuzianische, indigene, antike und säkulare Traditionen. Diese sind Forschungsaufträge, noch keine ausgewerteten Fälle.
+
+### Weitere Prüffragen: Verantwortung und Friedensversuche
+
+- Schutzbedürfnis nicht als bloßen Vorwand behandeln. Reale Bedrohung, politische Zielsetzung, konkret gewählte Mittel und mögliche Alternativen sind getrennte Fragen.
+- Keine kollektive Täterschaft aus Nationalität oder Religion ableiten. Individuelle Beteiligung, organisierte Gewalt, staatliche Entscheidungen, Zustimmung und bloße Anwesenheit gesondert prüfen.
+- Nicht aus früherem Unrecht ableiten, dass spätere Gewalt zwangsläufig oder gerechtfertigt ist. Ebenso wenig allein aus dem Ergebnis einer gescheiterten Verhandlung ableiten, welche Seite Frieden wollte.
+- Für die moderne Levante die Kriege seit 1948, Gewalt gegen israelische und palästinensische Zivilbevölkerungen, Friedensverträge, Oslo und die wechselseitigen politischen Entscheidungen entlang verifizierter Quellen erfassen. Gegenstimmen aus beiden Bevölkerungen sowie die Rolle externer Staaten und Organisationen einbeziehen. [UN – Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [US Office of the Historian – Oslo](https://history.state.gov/milestones/1993-2000/oslo). Keine pauschale Schuldchronik, keine neue Fallauswertung.
+- Individuelle Handlungsspielräume und Verantwortung für gesellschaftliche Bedingungen getrennt untersuchen. Angst, Propaganda, soziale Prägung und politische Unterstützung sind mögliche Einflussfaktoren, deren tatsächliche Bedeutung belegt werden muss; siehe [Verstehen ohne Rechtfertigung](12-verstehen-ohne-rechtfertigung.md).
 
 ### Methodik
 

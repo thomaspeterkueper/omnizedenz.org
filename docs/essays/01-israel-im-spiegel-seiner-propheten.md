@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.5 – Vertiefungsfassung (Abgleich mit Autorenfassung 0.6; Freigabe und vollständiger Quellenapparat offen)
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.6 – Vertiefungsfassung, nicht freigegeben
 
 ### Einleitung – Der Spiegel
 
@@ -38,7 +38,11 @@ Die Überlieferung bewahrt jedoch einen anderen möglichen Umgang mit Bedrohung.
 
 Nicht nur das, was ein Mensch tut, bestimmt das weitere Werden. Auch das, worauf er bewusst verzichtet, kann die Bedingungen der Zukunft verändern. Davids Verzicht beendet den Konflikt nicht dauerhaft. Er verhindert jedoch in dieser Situation eine unwiderrufliche Tat. Darin liegt ein Unterschied zwischen der Beseitigung einer Gefahr und der Vernichtung des Menschen, von dem sie ausgeht.
 
-Auch David bleibt nicht von Kritik ausgenommen. Als er seine Stellung missbraucht und den Tod Urias herbeiführt, konfrontiert ihn Nathan mit dem Gleichnis vom reichen Mann, der dem Armen sein einziges Lamm nimmt. David empört sich und erkennt zunächst nicht, dass er über sich selbst urteilt. Nathan antwortet: „Du bist der Mann!“ (2. Samuel 12,7).
+Später wird David selbst König. Derjenige, der zuvor unter Sauls Macht litt, verfügt nun über Macht. Gerade diesen Wechsel begleitet die Überlieferung kritisch: Die Erfahrung, verfolgt worden zu sein, macht einen späteren Herrscher nicht unfehlbar.
+
+Als David seine Stellung missbraucht und den Tod Urias herbeiführt, konfrontiert ihn Nathan mit dem Gleichnis vom reichen Mann, der dem Armen sein einziges Lamm nimmt. David empört sich und erkennt zunächst nicht, dass er über sich selbst urteilt. Nathan antwortet: „Du bist der Mann!“ (2. Samuel 12,7).
+
+Bemerkenswert erscheint mir, dass dieselbe Überlieferung David sowohl als Verfolgten als auch als Verantwortlichen für Unrecht zeigt. Sie bewahrt neben der Geschichte seiner Herrschaft den Widerspruch Nathans gegen den eigenen König. Gerade eine solche Selbstkritik kann verhindern, dass Macht mit moralischem Recht verwechselt wird.
 
 Was damals in der Sprache des Königtums beschrieben wurde, begegnet uns heute in Regierungen, Parteien und politischen Institutionen. Die äußeren Formen haben sich verändert. Die Versuchung, das eigene politische Überleben mit dem Wohlergehen des Landes gleichzusetzen, ist geblieben.
 
@@ -96,7 +100,7 @@ Nicht jede Berufung auf Gott ist bereits Erkenntnis Gottes.
 
 ### 5. Die Grenzen der Vergeltung – Sichem
 
-Im vierunddreißigsten Kapitel der Genesis wird von der sexuellen Gewalt an Dina, der Tochter Jakobs, und der darauf folgenden kollektiven Vergeltung durch ihre Brüder erzählt.
+Im vierunddreißigsten Kapitel der Genesis wird erzählt, wie Sichem, ein Sohn des örtlichen Herrschers, Dina, der Tochter Jakobs, sexuelle Gewalt antut. Auch die Stadt trägt in der Erzählung den Namen Sichem. Ihre Brüder Simeon und Levi üben daraufhin Vergeltung an den Männern der Stadt; auch Frauen und Kinder werden gefangen genommen und Besitz wird geplündert.
 
 Ein erlittenes Unrecht wird zum Ausgangspunkt neuen Unrechts, das Menschen trifft, deren persönliche Verantwortung für die ursprüngliche Tat in der Erzählung nicht dargelegt wird.
 
@@ -105,6 +109,8 @@ Bemerkenswert ist, dass die Überlieferung die Spannung nicht durch eine einfach
 Die abschließende Gegenfrage der Brüder in Genesis 34,31, ob ihre Schwester auf diese Weise behandelt werden dürfe, bleibt im Kapitel unbeantwortet. Das Unrecht an Dina wird im Text benannt; die moralische Auseinandersetzung über die Reaktion erhält jedoch mehr Raum als ihr eigenes Erleben.
 
 Dina selbst erhält in Genesis 34 keine direkte Rede. Wir erfahren nicht, wie sie das Geschehen erlebt, wie sie über die Vergeltung denkt oder welche Zukunft sie sich wünschte. Das bedeutet nicht, dass sie keine eigene Haltung hatte. Es bedeutet, dass die Überlieferung sie uns nicht mitteilt.
+
+Eine mögliche Erklärung für diese Leerstelle liegt in patriarchalen Ordnungen, in denen männliche Verwandte die Ehre und Interessen einer Familie vertraten. Doch aus dem Text allein folgt weder, dass Dinas Gedanken allen gleichgültig waren, noch dass Frauen in sämtlichen damaligen Gesellschaften keine Stimme besaßen. Die Überlieferung selbst kennt auch Frauen, die sprechen und widersprechen. Vergleichbare Fragen stellen sich heute überall dort, wo Gewalt mit vermeintlicher Familienehre begründet wird. Das ist keine Eigenschaft einer bestimmten Religion; die jeweiligen sozialen und historischen Verhältnisse sind gesondert zu untersuchen.
 
 Die Gewalt an ihr wird erzählt; die Auseinandersetzung um die Vergeltung wird von anderen geführt. Das Leid eines Menschen darf jedoch nicht zum Besitz derjenigen werden, die in seinem Namen handeln.
 
@@ -126,6 +132,8 @@ Die Erinnerung an Sichem angesichts der Zerstörung in Gaza ist keine Gleichsetz
 
 Verfolgung, Vertreibung, Antisemitismus und die nationalsozialistische Vernichtung der europäischen Juden gehören zu den Erfahrungen, vor deren Hintergrund die Bedeutung jüdischer Selbstbestimmung und Sicherheit verstanden werden muss. Die Bedrohung wiegt besonders schwer, wenn Akteure Menschen das Recht auf eine sichere Existenz absprechen.
 
+Seit der Staatsgründung Israels 1948 gehören Kriege mit arabischen Nachbarstaaten, terroristische Gewalt und die Bedrohung jüdischer Existenz in der Region zu seiner Geschichte. Ebenso gehören die Bemühungen um Frieden dazu. Die Friedensverträge mit Ägypten und Jordanien sowie die gegenseitige Anerkennung Israels und der PLO 1993 zeigen, dass politische Entscheidungen nicht auf eine einzige Haltung festgelegt sind. Die Geschichte der gescheiterten Verhandlungen, der Gewalt und der Besatzung kann nicht allein aus dem Handeln einer Bevölkerung erklärt werden.
+
 Auch der von der Hamas geführte Angriff vom 7. Oktober 2023, die Gewalt gegen Zivilisten und Geiselnahmen gehören zum konkreten gegenwärtigen Erfahrungshorizont. Zugleich gehören Krieg, Vertreibung, Besatzung, Heimatverlust und politische Ohnmacht zur Geschichte vieler palästinensischer Menschen. Die Zerstörung von Wohnraum, Infrastruktur und Lebenszusammenhängen in Gaza ist dokumentiert; aus dem Ausmaß der Schäden allein leite ich keine bestimmte Absicht ab. Diese Erfahrungen sind historisch unterschiedlich. Sie dürfen weder miteinander verrechnet noch gegeneinander aufgehoben werden.
 
 Auch in diesem Essay sprechen weder Israelis noch Palästinenser selbst. Ich spreche über sie, nicht für sie. Ihre unterschiedlichen Stimmen, Erfahrungen und politischen Positionen lassen sich nicht durch meine Lektüre ersetzen.
@@ -135,6 +143,8 @@ Deuteronomium 10,17–19 verbindet Gottes Zuwendung zu Schutzbedürftigen mit de
 Auch die alten Propheten kannten die Suche nach politischer und militärischer Sicherheit. Jesaja setzt sich kritisch mit dem Vertrauen auf militärische Stärke und Bündnisse auseinander (Jesaja 30–31). Seine Worte lassen sich nicht unmittelbar in moderne Sicherheitspolitik übersetzen.
 
 Eine Gemeinschaft muss sich schützen dürfen. Doch auch notwendiger Schutz bleibt an moralische Grenzen gebunden. Unter realer Bedrohung sind Entscheidungen schwer; Verantwortung richtet sich auch nach Handlungsmöglichkeiten, Wissen und Macht. Die absichtliche Tötung Unbeteiligter, Entmenschlichung und die Vorstellung kollektiver Schuld werden durch die eigene Angst nicht gerechtfertigt.
+
+Wer Gewalt ausübt, unterstützt oder dazu aufruft, muss nach seinem eigenen Handeln beurteilt werden. Das gilt auch für Menschen außerhalb bewaffneter Organisationen, sofern ihre Beteiligung tatsächlich belegt ist. Weder Herkunft noch Religion beweisen eine Beteiligung. Zugleich kann das Handeln von Regierungen, Organisationen und öffentlichen Personen die Bedingungen verändern, unter denen andere Menschen entscheiden. Die Untersuchung solcher Wirkungen hebt die Verantwortung des Einzelnen nicht auf. Ebenso wenig macht die Eigenverantwortung die politischen Bedingungen bedeutungslos.
 
 Die moralische Verantwortung des Menschen beginnt nicht erst dort, wo seine Angst endet.
 
@@ -192,7 +202,7 @@ Die alten Schriften gewähren ihren Lesern keinen bequemen Platz außerhalb der 
 
 Es gilt auch für diejenigen, die sich im Namen der Gerechtigkeit gegen das Handeln anderer wenden. Selbst wer Unrecht erkennt, ist nicht davor geschützt, die eigene Überzeugung mit moralischer Unfehlbarkeit zu verwechseln.
 
-Die entscheidende Frage lautet deshalb nicht, ob sich Israels Geschichte wiederholt, sondern ob Menschen bereit sind, aus einer Geschichte zu lernen, deren grundlegende Konflikte seit Jahrtausenden bekannt sind.
+Die entscheidende Frage lautet für mich deshalb nicht, ob sich einzelne Erzählungen des biblischen Israel in der Gegenwart wiederholen. Sie lautet, ob wir als Leserinnen und Leser, als Menschen in politischen Gemeinschaften und auch ich als Autor bereit sind, aus den darin dargestellten Konflikten zwischen Macht und Verantwortung, Angst und Gerechtigkeit, erlittenem Unrecht und Vergeltung zu lernen.
 
 Ich denke dabei auch an die Bilder vom Anfang und daran, was es mit uns macht, dass wir sie sehen und weiter zusehen. Die Frage nach den Stimmen, die fehlen, richtet sich deshalb auch an meine eigene Wahrnehmung.
 
@@ -203,6 +213,8 @@ Prophetie ist nicht notwendig die Festschreibung einer Zukunft. Sie kann die Ein
 **Der tiefste Erfolg einer prophetischen Warnung liegt möglicherweise nicht darin, dass der Prophet recht behält, sondern darin, dass der Mensch einen anderen Weg findet.**
 
 ### Schriftstellen und Literatur (Arbeitsapparat)
+
+Ergänzung 29.12.2026: Historischer Kontext und Friedensbemühungen: [UN – Geschichte der Palästinafrage](https://www.un.org/unispal/en/history), [US Office of the Historian – Krieg 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), [Oslo-Abkommen](https://history.state.gov/milestones/1993-2000/oslo). Keine vollständige Konfliktchronik; strittige Schuldzuschreibungen und konkrete Beteiligungsbehauptungen bedürfen gesonderter Belege. Weiterführung: [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 Genesis 34; 49,5–7; Deuteronomium 7,7–8; 10,17–19; 17,14–20; 18,20–22; 20; 25,17–19; 1. Samuel 8; 15; 18–26 (besonders 24); 2. Samuel 11–12; Jesaja 30–31; 40,1; Jeremia 7; 18; 26; Amos 3,2; 5,21–24; 8,1–2; 9,7; Micha 3,9–12; Jona 3–4; Ezechiel 33,10–20. Abraham Joshua Heschel: The Prophets (1962).
 

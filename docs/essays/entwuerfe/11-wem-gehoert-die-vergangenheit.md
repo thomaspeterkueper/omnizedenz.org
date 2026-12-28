@@ -5,8 +5,8 @@
 Thomas Peter Küper – Autorenentwurf
 
 Entstanden: 22.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – nicht freigegeben
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.2 – Autorenentwurf, nicht freigegeben
 
 ### Wo eine Geschichte beginnt
 
@@ -37,6 +37,10 @@ Zwei Menschen können dieselbe Landschaft als Heimat empfinden und dennoch sehr 
 Das hebt politische Konflikte nicht auf. Es beantwortet noch keine Frage nach Eigentum, staatlicher Souveränität, Rückkehr oder Recht. Dafür bedarf es jeweils eigener historischer, politischer und rechtlicher Untersuchungen.
 
 Aber es verändert die Frage, die ich an die Vergangenheit richte: Dient meine Erinnerung dazu, meine eigene Zugehörigkeit zu verstehen, oder soll sie die Zugehörigkeit anderer Menschen unmöglich machen?
+
+Auch für die jüngere Geschichte entscheidet der gewählte Anfangspunkt darüber, was in den Vordergrund rückt. Wer bei der Staatsgründung Israels beginnt, wer bei der Schoah, bei der palästinensischen Vertreibung oder beim Krieg nach dem 7. Oktober 2023 beginnt, stellt andere Erfahrungen an den Anfang seiner Erzählung. Keine dieser Perspektiven macht die übrigen entbehrlich.
+
+Die Erinnerung an Gewalt und an gescheiterte Friedensbemühungen ist notwendig. Aber gerade deshalb sollten wir auch nach denjenigen suchen, die zu einer anderen Zukunft beitragen wollten. 1993 erkannten Israel und die PLO einander in unterschiedlicher politischer Funktion an; die spätere Entwicklung zeigt, dass solche Schritte noch keine Garantie für einen dauerhaften Frieden sind. Wer die Vergangenheit bewahrt, sollte auch die nicht verwirklichten Möglichkeiten bewahren, ohne zu behaupten, dass sie zwangsläufig erfolgreich gewesen wären.
 
 ### Die Stimmen neben meiner eigenen
 
@@ -69,6 +73,8 @@ Vielleicht sollten wir fragen, was wir aus den vielen Geschichten dieses Landes 
 ---
 
 ## Arbeitsapparat (separat von späterer Autorenfassung)
+
+- Ergänzung 29.12.2026: [UN – Oslo und gegenseitige Anerkennung](https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-v-1989-2000), [US Office of the Historian – Oslo](https://history.state.gov/milestones/1993-2000/oslo). Unterschiedliche Ausgangspunkte der Erinnerung sind analytische Perspektiven, keine Gleichsetzung historischer Erfahrungen oder exklusiven Rechtsansprüche.
 
 - [UNESCO Karmel](https://whc.unesco.org/en/list/1393), [Jericho](https://whc.unesco.org/en/list/1687/), [Byblos](https://whc.unesco.org/en/list/295).
 - [Ancient Ugarit, Cambridge](https://www.cambridge.org/core/books/abs/primer-on-ugaritic/ancient-ugarit/06096D3C599119FBEE455581D97CC8ED); [Scott et al., PNAS 2021](https://doi.org/10.1073/pnas.2014956117).

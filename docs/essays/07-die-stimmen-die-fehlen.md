@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.2 – ausgearbeiteter Essayentwurf, nicht freigegeben
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.3 – Essayentwurf, nicht freigegeben
 
 ### 1. Dina
 
@@ -31,6 +31,10 @@ Eine Person kann ungenannt bleiben. Sie kann benannt werden, ohne selbst zu spre
 Die Geschichte Tamars (2. Samuel 13) unterscheidet sich in diesem Punkt von der Dinas. Tamar spricht und widerspricht. Dass ihre Worte keine ausreichende Beachtung finden, ist nicht dasselbe wie ihr Fehlen in der Schrift.
 
 Diese Unterschiede interessieren mich. Es geht nicht allein um die Anzahl der Wörter, die einer Person zugestanden werden. Es geht darum, welche Wirkung ihre Stimme im Geschehen besitzt und was davon in der Erzählung erhalten geblieben ist.
+
+Die fehlende Rede Dinas kann mit einer Gesellschaftsordnung zusammenhängen, die männlichen Verwandten die Vertretung von Frauen zuschrieb. Eine solche Erklärung ist aber noch keine Rekonstruktion ihres Erlebens. Auch wenn ein Mensch innerhalb einer Ordnung wenig Entscheidungsbefugnis besitzt, folgt daraus nicht, dass er keine eigenen Gedanken hat. Historische Erklärung und moralische Billigung sind verschieden.
+
+Mich beschäftigt dabei auch das, was gegenwärtig als Gewalt im Namen familiärer Ehre bezeichnet wird. Wer über solche Gewalt spricht, sollte nach den konkreten sozialen Bedingungen, Betroffenen und Tätern fragen, statt sie einer gesamten Religion zuzuschreiben. Auch hier kann der vermeintliche Schutz einer Familie die Stimme des Menschen verdrängen, um dessen Leben es geht.
 
 ### 3. Kontrakomologisches Lesen
 
@@ -95,6 +99,8 @@ Aber wir können lernen, in der Gegenwart anders zuzuhören.
 ---
 
 ### Methodischer Arbeitsapparat
+
+Ergänzung 29.12.2026: Die historische Erklärung einer Leerstelle ist nicht mit der Entschuldigung einer Ordnung oder einer Rekonstruktion fehlender Gedanken gleichzusetzen. Der Vergleich mit gegenwärtiger Gewalt im Namen familiärer Ehre ist eine Fragestellung, kein belegter genealogischer Zusammenhang. Empirische Vertiefung separat. [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 Biblische Ausgangspunkte: Genesis 34 und 49,5–7; 2. Samuel 13. Weitere Fallstudien zur getrennten Prüfung: Hagar, Jiftachs Tochter, Batseba, Isaak. Keine Gleichsetzung ihrer Handlungsmacht, Redepositionen oder Textgeschichte.
 

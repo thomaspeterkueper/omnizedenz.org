@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.4 – Autorenentwurf, nicht freigegeben
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.5 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade dieses Unrecht?
 
@@ -15,6 +15,8 @@ Nachdem ich meinen Essay *Israel im Spiegel seiner eigenen Propheten* geschriebe
 Am 20. Dezember 2026 wurde auch von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bemühungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
 
 Auch diese Nachricht löst Fragen nach Macht, Angst und Verantwortung aus. Die Hisbollah beruft sich auf den Schutz vor Israel, während die libanesische Regierung die bewaffneten Kräfte im Land staatlicher Kontrolle unterstellen will. Was für die einen Schutz bedeutet, können andere als Bedrohung erleben. Welche Verantwortung ergibt sich daraus für die Handelnden?
+
+In meiner ersten Reaktion auf die Nachricht vermutete ich zu schnell, dass die Politik Israels und der USA Angst geschürt haben könnte. Ich wusste aber nicht, was die Demonstrierenden bewogen hatte oder welche Informationen sie erhalten hatten. Damit hätte ich eine mögliche Erklärung beinahe an die Stelle einer Untersuchung gesetzt. Dass Menschen sich bedroht fühlen können, macht die Unterstützung von Gewalt nicht gerechtfertigt. Und auch wer unter dem Einfluss einer Organisation steht, bleibt als einzelner Mensch ernst zu nehmen, statt lediglich als Produkt äußerer Einflüsse betrachtet zu werden.
 
 Die Rückfrage brachte mich jedoch noch auf einen anderen Gedanken.
 
@@ -58,7 +60,7 @@ Die Kritik an Entscheidungen einer israelischen Regierung ist nicht an sich anti
 
 Ein gleicher moralischer Maßstab verlangt aber keine Gleichsetzung aller Beteiligten. Geschichte und Machtverhältnisse bleiben verschieden. Wer weitreichende Entscheidungen treffen kann, trägt eine andere Verantwortung als jemand, dessen Möglichkeiten durch Gewalt, Abhängigkeit oder Zwang eingeschränkt sind. Gleiche menschliche Würde bedeutet nicht gleiche Verantwortung.
 
-Derselbe Maßstab kann deshalb zu unterschiedlichen Urteilen führen.
+Derselbe Maßstab kann deshalb zu unterschiedlichen Urteilen führen. Er verlangt zugleich, auch die Gewalt und die Friedensbemühungen jener wahrzunehmen, deren Geschichte nicht im Mittelpunkt meiner ursprünglichen Frage stand. Wer Israel kritisiert, muss sich der Frage nach Antisemitismus stellen können; wer auf Antisemitismus aufmerksam macht, sollte daraus nicht ohne Prüfung ein Urteil über die Motive eines konkreten Menschen ableiten. Dasselbe gilt für pauschale Urteile über Amerikaner oder über Menschen anderer Herkunft.
 
 ### Das Leid der anderen
 
@@ -88,7 +90,7 @@ Deshalb gehört zum Verstehen für mich auch die Bereitschaft, das eigene Nichtw
 
 Das bedeutet nicht, dass jede Behauptung gleichermaßen wahr wäre oder jedes Handeln gleichermaßen gerechtfertigt werden müsste.
 
-Verstehen ist nicht dasselbe wie Zustimmung.
+Verstehen ist nicht dasselbe wie Zustimmung. Eine mögliche Erklärung ist auch noch kein Beleg dafür, warum ein konkreter Mensch gehandelt hat. Diesem Unterschied gehe ich in [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) weiter nach.
 
 ### Wenn Empörung den Spielraum verengt
 

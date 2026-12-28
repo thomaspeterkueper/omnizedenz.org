@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 22.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.1 – Autorenentwurf, nicht freigegeben
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.2 – Autorenentwurf, nicht freigegeben
 
 ### Was verändert sich?
 
@@ -47,6 +47,8 @@ Das gilt für Politiker jeder Richtung ebenso wie für religiöse Autoritäten, 
 Dabei sind die Möglichkeiten, Einfluss zu nehmen, unterschiedlich verteilt. Wer eine öffentliche Stellung besitzt oder darüber entscheidet, ob jemand seine Arbeit behält, trägt eine andere Verantwortung als derjenige, der aus Angst vor Konsequenzen schweigt.
 
 Nicht jede Mitwirkung ist Schuld an einer späteren Tat. Aber die Verantwortung für die Bedingungen des Handelns endet nicht grundsätzlich an der Grenze der eigenen Absicht.
+
+Die tatsächliche Wirkung einer politischen Äußerung darf dennoch nicht aus ihrer bloßen zeitlichen Nähe zu einem Ereignis abgeleitet werden. Ob und wie Worte eine konkrete Handlung beeinflusst haben, ist eine Frage der Untersuchung. Auch wenn ein gesellschaftliches Klima Gewalt begünstigt, übernimmt es nicht die Entscheidung für denjenigen, der sie ausübt. Umgekehrt darf dessen Verantwortung nicht als Grund dienen, auf die Untersuchung der Bedingungen zu verzichten. Beides gehört zusammen.
 
 ### Wenn die Gegenstimme verstummt
 
@@ -110,6 +112,8 @@ Wir werden Unrecht nicht allein dadurch verhindern, dass wir uns an vergangenes 
 - [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md), [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md), [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md), [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md), [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md).
 
 ### Redaktioneller Arbeitsapparat (nicht Teil der Autorenfassung)
+
+Ergänzung 29.12.2026: Zuschreibung von Verantwortung für Bedingungen nicht mit nachgewiesener Verursachung einer Einzeltat gleichsetzen. Individuelle Verantwortung ausdrücklich erhalten; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 Eigenständige essayistische Anwendung, keine neue Fachdefinition und keine Kanonänderung. Das Arbeitsplatzbeispiel ist ein Gedankenbeispiel, keine dokumentierte Begebenheit. Der Nachrichtenanlass dient der Fragestellung, nicht der Verallgemeinerung über eine Bevölkerung. Die Unterscheidung zwischen Gewöhnung, Erschöpfung, Schweigen unter Druck und moralischer Billigung bleibt ausdrücklich erhalten. Empirische Vertiefung zu sozialen Normen, Gewöhnung und institutionellen Bedingungen bleibt für eine Buchfassung offen.
 

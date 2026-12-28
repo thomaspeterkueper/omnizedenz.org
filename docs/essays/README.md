@@ -3,8 +3,8 @@
 Thomas Peter Küper
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.11 (Arbeitsregister)
+Letzte Überarbeitung: 29.12.2026  
+Fassung: 0.12 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -12,15 +12,15 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 | Text | Arbeitsstand |
 |---|---|
-| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.5 – Abgleich mit Autorenfassung 0.6; Sichem, fehlende Stimmen, Macht, Gewaltverzicht und Spielraum |
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.6 – neue Vertiefung; Sichem, fehlende Stimmen, Macht, Gewaltverzicht und Spielraum |
 | [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.5 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
 | [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.5 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
 | [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
-| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.2 – ausgearbeiteter methodischer Essayentwurf |
-| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.4 – Autorenentwurf; Macht, Gedächtnis und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
-| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.1 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
+| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.3 – ausgearbeiteter methodischer Essayentwurf |
+| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 – Autorenentwurf; Macht, Gedächtnis und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
+| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
 
 22.12.2026: Essay I um den belegten Samuel-Bezug der Rede vom 19.12.2026 ergänzt; Essays I–III, VII und VIII durch gezielte Querverweise auf Essay IX verbunden. Die genaue erinnerte Formulierung ist weiter offen. Keine Veröffentlichung.
 
@@ -28,13 +28,17 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 - [Netanjahus öffentliche Kriegsbegründungen und biblische Bezugnahmen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) – Rechercheprotokoll 0.1, Quellenstatus und offene Originalprüfung.
 - [Hamas, Hisbollah – historische Erinnerung und politische Rechtfertigung](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) – Gegenrecherche 0.1; Selbstbeschreibungen, unabhängige Befunde, pluralistische Gegenstimmen.
-- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.3, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
+- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.4, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
 
 - [Die Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) – Recherche 0.2 von Frühgeschichte bis Gegenwart.
 - [Die Levante – Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md) – Recherche 0.2 zu staatlichen, regionalen und zivilgesellschaftlichen Perspektiven.
 
-- [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) – Autorenentwurf 0.1, nicht freigegeben.
+- [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) – Autorenentwurf 0.2, nicht freigegeben.
 - [KG #503](https://github.com/thomaspeterkueper/kueper-knowledge-graph/issues/503), [ChronoMaps #1623](https://github.com/thomaspeterkueper/noxiagame/issues/1623): kulturhistorische Orts- und Handelsaufnahme. Keine Übertragung gegenwärtiger politischer Konflikte auf Fiktion/Simulation.
+
+## Eigenständiger Essayzyklus
+
+[Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md): sieben politische, historische und hermeneutische Essays ausgehend vom Israel-Essay. Der Grundlagenzyklus bleibt separat. Neue Ergänzungen vom 29.12.2026 sind in den sechs vorhandenen Texten eingearbeitet; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) ist als Autorenentwurf 0.1 neu hinzugekommen. Keine Freigabe und keine Veröffentlichung.
 
 ## Kanonischer Anschluss
 
