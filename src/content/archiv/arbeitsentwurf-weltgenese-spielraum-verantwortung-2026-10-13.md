@@ -14,7 +14,7 @@ tags: ["entwurf", "omnizedenz", "weltgenese", "spielraum", "verantwortung", "beg
 
 **Omnizedenz** bezeichnet die eine, in sich differenzierte Wirklichkeit. Außerhalb des Ganzen liegt nach dieser ontologischen Setzung nichts. Daher ist die Rede von mehreren „Omnizedenzen“ oder „Mutter-/Tochteromnizedenzen“ im gegenwärtigen Kanon widersprüchlich.
 
-Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir den Begriff **Valizedenz** (Mehrzahl: Valizedenzen); **Welt** und **Kosmos** bleiben als allgemeinsprachliche Wörter möglich. Eine Valizedenz ist eine Welt mit eigenem Regelsatz, die sich innerhalb der einen Omnizedenz entfaltet. Das Wort verbindet ∇ Val, die Entfaltung, mit der Endung von „Omnizedenz“. Auch unsere Welt ist in diesem Sinn eine Valizedenz. Eine Valizedenz könnte aus einer anderen hervorgegangen sein, ohne damit außerhalb der Omnizedenz zu stehen. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
+Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir den Begriff **Valizedenz** (Mehrzahl: Valizedenzen); **Welt** und **Kosmos** bleiben als allgemeinsprachliche Wörter möglich. Eine Valizedenz ist eine Welt mit eigenem Regelsatz, die sich innerhalb der einen Omnizedenz entfaltet. Das Wort verbindet ∇ Val, die Entfaltung, mit der Endung von „Omnizedenz“. Auch unsere Welt ist in diesem Sinn eine Valizedenz. Eine Valizedenz könnte aus einer anderen hervorgegangen sein, ohne damit außerhalb der Omnizedenz zu stehen. Diese übergeordnete Valizedenz heißt, aus Sicht der hervorgegangenen, ihr **Initiator**. Das Wort bezeichnet hier eine Herkunftsbeziehung: keine Person, keine Absicht und keinen ersten Anfang. Ein Initiator kann selbst einen Initiator haben. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
 
 Eine Welt ist keine absolut getrennte Substanz. Die Grenze kann wirklich sein, obwohl die absolute Getrenntheit es nicht ist.
 
@@ -85,7 +85,7 @@ Die problematische Gegenposition eines grundsätzlichen Einwands gegen das Hervo
 
 ## Begriffsvermerk (28. Dezember 2026)
 
-Thomas Peter Küper hat „Valizedenz“ als Begriff festgelegt. Er ersetzt die vorläufige Bezeichnung „Tochterwelt“ in den Abschnitten 1, 8 und 11. Der Status dieses Textes als Arbeitsentwurf bleibt unverändert; ob und wie Valizedenzen entstehen, ist weiterhin offen.
+Thomas Peter Küper hat „Valizedenz“ als Begriff festgelegt. Er ersetzt die vorläufige Bezeichnung „Tochterwelt“ in den Abschnitten 1, 8 und 11. Ebenfalls festgelegt ist „Initiator“ für die übergeordnete Valizedenz, aus der eine andere hervorgeht; der Begriff ist an die Sprache der Fraktale angelehnt und ersetzt „Elternwelt“. Der Status dieses Textes als Arbeitsentwurf bleibt unverändert; ob und wie Valizedenzen entstehen, ist weiterhin offen.
 
 ## Dokumentationsregel
 
@@ -121,14 +121,14 @@ Die Debatte über *metaphysical grounding* untersucht nichtkausale Fundierungsbe
 
 **Methodische Grenze:** Weder eine geteilte abstrakte Ontologie noch die Behauptung „ohne A kein B“ liefert allein einen Mechanismus, der Kosmen mit unterschiedlichen Naturgesetzen erzeugt. Hier bleibt eine erkenntnistheoretische und möglicherweise physikalisch unentscheidbare Lücke.
 
-## 9. Gegenprobe: Weltentstehung ohne Elternwelt (13. Oktober 2026)
+## 9. Gegenprobe: Weltentstehung ohne Initiator (13. Oktober 2026)
 
 **Status:** philosophische Fallunterscheidung, kein neuer Kanon, kein physikalischer Nachweis.
 
-Die Frage, ob eine Welt ohne Elternwelt entstehen könne, setzt nicht schon die stärkere These voraus, sie entstehe ohne Bedingungen oder aus absolutem Nichts. Vier Modelle sind zu unterscheiden:
+Die Frage, ob eine Welt ohne Initiator entstehen könne, setzt nicht schon die stärkere These voraus, sie entstehe ohne Bedingungen oder aus absolutem Nichts. Vier Modelle sind zu unterscheiden:
 
 1. **Genealogisch:** Eine Welt B geht aus einer bestimmten Welt A hervor.
-2. **Mehrfach-relational:** Eine neue Weltformation entsteht aus dem Zusammenspiel verschiedener Formationen, ohne eindeutig eine Elternwelt zu besitzen.
+2. **Mehrfach-relational:** Eine neue Weltformation entsteht aus dem Zusammenspiel verschiedener Formationen, ohne eindeutig einen Initiator zu besitzen.
 3. **Nichtgenealogisch-fundamental:** Eine Welt ist hinsichtlich anderer Welten genealogisch unbegründet, gehört aber dennoch zur als Ganzes gesetzten Omnizedenz.
 4. **Absolutes Nichts:** Eine Welt entsteht ohne jede ontologische Voraussetzung. Das wird hier nicht erklärt und folgt insbesondere nicht aus den ersten drei Fällen.
 
@@ -136,11 +136,11 @@ Im Kanon vom 24. September entstehen Unterschied und Relation miteinander; Forma
 
 **Test auf Erklärungskraft:** Der Ausdruck „Weltbildung“ darf nicht lediglich umbenennen, was erklärt werden soll. Erforderlich wären Kriterien für (a) eine unterscheidbare Weltgrenze, (b) Stabilität oder eigene Beschreibungsgesetze, (c) Entstehungsrelation beziehungsweise deren begründete Abwesenheit, (d) historische Identität und mögliche Verzweigung.
 
-**Keine automatische erste Welt:** Nicht jede Welt muss eine Elternwelt haben. Daraus folgt weder, dass es tatsächlich elternlose Welten gibt, noch, dass es eine erste Welt geben muss. Fundierung, unendliche Abhängigkeitsreihen und mögliche Zyklen sind getrennte metaphysische Optionen (vgl. Stanford Encyclopedia of Philosophy, „Fundamentality“, https://plato.stanford.edu/entries/fundamentality/).
+**Keine automatische erste Welt:** Nicht jede Welt muss einen Initiator haben. Daraus folgt weder, dass es tatsächlich Welten ohne Initiator gibt, noch, dass es eine erste Welt geben muss. Fundierung, unendliche Abhängigkeitsreihen und mögliche Zyklen sind getrennte metaphysische Optionen (vgl. Stanford Encyclopedia of Philosophy, „Fundamentality“, https://plato.stanford.edu/entries/fundamentality/).
 
 **Raumzeitliche Vorsicht:** In der Philosophie der Kosmologie wird unterschieden zwischen dem Ursprung klassischer Raumzeit aus einer tieferen physikalischen Beschreibung und der metaphysischen Frage einer absoluten Schöpfung aus Nichts; ein physikalisches Vakuum ist nicht „nichts“ (Stanford Encyclopedia of Philosophy, „Philosophy of Cosmology“, https://plato.stanford.edu/entries/cosmology/).
 
-**Vorläufige These:** „Eine Welt kann innerhalb der Omnizedenz als neue relationale Formation gedacht werden, ohne genealogisch aus einer bestimmten Elternwelt hervorgegangen zu sein. Diese Denkbarkeit ist keine Erklärung eines realen Entstehungsmechanismus.“
+**Vorläufige These:** „Eine Welt kann innerhalb der Omnizedenz als neue relationale Formation gedacht werden, ohne genealogisch aus einem bestimmten Initiator hervorgegangen zu sein. Diese Denkbarkeit ist keine Erklärung eines realen Entstehungsmechanismus.“
 
 **Nächster Prüfstein:** Wann ist eine neue Formation tatsächlich eine *neue Welt* und nicht nur ein neuer Bereich innerhalb derselben Welt? Eine mögliche Antwort darf nicht bloß voraussetzen, dass unterschiedliche Naturgesetze immer eine getrennte Welt definieren; auch das Verhältnis von Grenze, Erklärung und Gesetzesregime muss geklärt werden.
 
@@ -165,7 +165,7 @@ Der dritte Punkt ist die kritische, bisher nicht operationalisierte Lücke. Das 
 - **Isoliertes Labor / Simulation:** Interne Regeln und eigene Entwicklung können bestehen, obwohl die Realisierung fortdauernd von einem Trägersystem abhängt. Dynamische Autonomie allein erzwingt keine ontologisch eigene Welt. Ob eine Simulation überhaupt als Welt zu zählen ist, ist eine offene metaphysische, nicht durch den Begriff allein entschiedene Frage.
 - **Kosmologischer Horizont:** Fehlende Beobachtbarkeit ist kein Nachweis einer eigenen Welt, da kausale Horizonte auch innerhalb einer zusammenhängenden Raumzeit vorkommen.
 - **Blasenregion mit abweichenden effektiven Gesetzen:** Ein Unterschied der Parameter oder Symmetriephasen ist nicht automatisch eine eigene Welt. In physikalischen Multiversumsszenarien können solche Bereiche demselben größeren dynamischen Rahmen angehören; die Weltzuordnung bleibt theorieabhängig.
-- **Zeitlose Minimalformation:** Ein einzelner Zustand besitzt möglicherweise keine interne Geschichte im Sinn zeitlicher Veränderung. Würde man historische Kohärenz als zwingende notwendige Eigenschaft definieren, müsste dieser Grenzfall ausgeschlossen werden. Zu prüfen ist stattdessen, ob *genealogische* Geschichte eine interne Zeit ersetzen könnte; das darf bei elternlosen Minimalformationen nicht stillschweigend vorausgesetzt werden.
+- **Zeitlose Minimalformation:** Ein einzelner Zustand besitzt möglicherweise keine interne Geschichte im Sinn zeitlicher Veränderung. Würde man historische Kohärenz als zwingende notwendige Eigenschaft definieren, müsste dieser Grenzfall ausgeschlossen werden. Zu prüfen ist stattdessen, ob *genealogische* Geschichte eine interne Zeit ersetzen könnte; das darf bei Minimalformationen ohne Initiator nicht stillschweigend vorausgesetzt werden.
 
 ### Vorläufige Definition und Warnung
 
@@ -191,7 +191,7 @@ Der Satz „Eine Welt ist das, was eine eigene Geschichte hervorbringt“ ist al
 
 - **Zeitlose, aber strukturierte Formation:** Konstante innere Beziehungen können existieren, ohne eine Ereignisfolge zu bilden. Geschichte ist nicht notwendig für innere Bestimmtheit.
 - **Zeitlose Valizedenz:** Kann eine generative Herkunft besitzen, ohne innere Zeit zu haben; philosophische Möglichkeit, kein physikalisch begründeter Entstehungsmechanismus.
-- **Elternlose, zeitlose Formation:** Weder innere Ereignisse noch genealogische Vergangenheit sind gegeben. Ihr Weltstatus lässt sich nicht über Geschichte begründen, sondern müsste durch ihre interne Bestimmtheit und eine begründete Abgrenzung gezeigt werden.
+- **Zeitlose Formation ohne Initiator:** Weder innere Ereignisse noch genealogische Vergangenheit sind gegeben. Ihr Weltstatus lässt sich nicht über Geschichte begründen, sondern müsste durch ihre interne Bestimmtheit und eine begründete Abgrenzung gezeigt werden.
 - **Vollkommen unterschiedslose Formation:** Für die relationale Prozessontologie ist unklar, wodurch sie als *eigene* Welt individuiert werden kann. Das ist eine Grenze unseres Erklärungsansatzes, kein Beweis ihrer logischen Unmöglichkeit.
 
 **Vorläufige Schlussfolgerung:** Nicht Geschichte allein, sondern die Bestimmbarkeit eines eigenständigen Zusammenhangs ist Kandidat für den Weltbegriff. Innere Geschichte, generative Herkunft und dynamische Autonomie sind mögliche, aber einzeln nicht notwendige Indizien. Die „Eigenständigkeit“ darf hierbei nicht schon vorausgesetzt werden: Offen ist, welches nichtzirkuläre Kriterium den eigenen Zusammenhang gegenüber einem Teilbereich, einer abstrakten Beschreibung oder einem simulierten System ausweist.
