@@ -79,6 +79,19 @@ const zugaenge = [
 
   <hr class="rule" />
 
+  <section class="section">
+    <figure class="wrap leitsatz">
+      <blockquote class="leitsatz__text">
+        <span class="leitsatz__lesen">Das Sein ist die Differenz zwischen <span class="leitsatz__wort">Lesen</span></span>
+        {' '}
+        <span class="leitsatz__verstehen">und <span class="leitsatz__wort">Verstehen.</span></span>
+      </blockquote>
+      <figcaption class="leitsatz__quelle">Aus „Echos des Ganzen“, Thomas Peter Küper</figcaption>
+    </figure>
+  </section>
+
+  <hr class="rule" />
+
   <section class="section artikel">
     <div class="column">
       <span class="eyebrow">Aktueller Denkstand · {standDatum}</span>
@@ -184,3 +197,37 @@ const zugaenge = [
     </div>
   </section>
 </Basis>
+
+<style>
+  /* Die Lücke zwischen „Lesen“ und „Verstehen“ ist das Bild. */
+  .leitsatz{ margin-block:0; }
+  .leitsatz__text{
+    margin:0;
+    padding:0;
+    border:0;
+    max-width:none;
+    font-family:var(--serif);
+    font-style:normal;
+    font-size:clamp(1.35rem, 2.4vw, 1.9rem);
+    line-height:1.25;
+    color:var(--ink);
+  }
+  .leitsatz__lesen,
+  .leitsatz__verstehen{ display:block; }
+  .leitsatz__verstehen{
+    margin-top:clamp(5rem, 13vw, 11rem);
+    text-align:right;
+  }
+  .leitsatz__wort{
+    display:block;
+    font-size:clamp(3.6rem, 11vw, 8.5rem);
+    line-height:1;
+    letter-spacing:-.02em;
+  }
+  .leitsatz__quelle{
+    margin-top:2.5rem;
+    font-family:var(--sans);
+    font-size:.92rem;
+    color:var(--ink-soft);
+  }
+</style>
