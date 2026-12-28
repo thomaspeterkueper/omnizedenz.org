@@ -1,46 +1,135 @@
 ---
-// Das Feldmodell nach Design-Fibel: Chrona, Reso, Avi, Lume.
+// Feldmodell in der Neufassung vom 28.12.2026, nach Abschnitt 14 des Kanonstands
+// vom 24.09.2026: Relationen, Rückkopplung, Geschichte und Möglichkeitsräume
+// statt konzentrischer Ebenen. Die frühere Fassung liegt im Archiv
+// (feldmodell-fruehere-fassung-2026-12-28.md).
 ---
-<svg class="feld" viewBox="0 0 400 400" role="img"
-     aria-label="Das Omnizedenz-Feldmodell: äußerer türkiser Ring (Chrona), goldener gestrichelter Ring (Reso), violetter pulsierender Kern (Avi), senkrechte Lichtachse (Lume).">
+<svg class="geflecht" viewBox="0 0 380 410" role="img"
+     aria-label="Feldmodell der Omnizedenz: ein Geflecht aus acht ungleichen Punkten ohne Mitte und ohne Rand. Türkise Spuren führen in die Punkte hinein, goldene Doppelbögen verbinden sie, violette gestrichelte Wege führen zu offenen Kreisen. Einer dieser Wege führt ins Geflecht zurück.">
   <defs>
-    <linearGradient id="lume" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity=".9" />
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    <linearGradient id="geflecht-quer">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0" />
+      <stop offset="13%" stop-color="#fff" />
+      <stop offset="87%" stop-color="#fff" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="kern">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity=".9" />
-      <stop offset="70%" stop-color="#8B5CF6" stop-opacity=".18" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
-    </radialGradient>
+    <linearGradient id="geflecht-hoch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0" />
+      <stop offset="9%" stop-color="#fff" />
+      <stop offset="89%" stop-color="#fff" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+    <mask id="geflecht-maske-quer" maskUnits="userSpaceOnUse" x="0" y="0" width="380" height="410">
+      <rect width="380" height="410" fill="url(#geflecht-quer)" />
+    </mask>
+    <mask id="geflecht-maske-hoch" maskUnits="userSpaceOnUse" x="0" y="0" width="380" height="410">
+      <rect width="380" height="410" fill="url(#geflecht-hoch)" />
+    </mask>
   </defs>
 
-  <rect class="achse-lume" x="196" y="10" width="8" height="380" fill="url(#lume)" />
+  <g mask="url(#geflecht-maske-quer)"><g mask="url(#geflecht-maske-hoch)">
+    <g class="geflecht__chrona">
+      <path d="M0 140C30 150 40 70 92 92" />
+      <path d="M170 0C180 30 240 20 214 62" />
+      <path d="M380 70C350 60 350 110 306 128" />
+      <path d="M0 205C50 160 90 236 122 212S130 170 150 186" />
+      <path d="M380 215C340 200 300 255 262 232" />
+      <path d="M0 320C30 325 40 280 70 262" />
+      <path d="M150 410C150 360 215 345 188 302" />
+      <path d="M380 380C350 370 350 330 316 318" />
+    </g>
 
-  <g class="ring-chrona">
-    <circle cx="200" cy="200" r="168" fill="none" stroke="#2DD4BF" stroke-width="2" />
-    <line x1="200" y1="24" x2="200" y2="42" stroke="#2DD4BF" stroke-width="2" />
-    <line x1="376" y1="200" x2="358" y2="200" stroke="#2DD4BF" stroke-width="2" />
-    <line x1="200" y1="376" x2="200" y2="358" stroke="#2DD4BF" stroke-width="2" />
-    <line x1="24" y1="200" x2="42" y2="200" stroke="#2DD4BF" stroke-width="2" />
-  </g>
+    <g class="geflecht__reso">
+      <path d="M92 92Q106 148 150 186M92 92Q136 130 150 186" />
+      <path d="M150 186Q197 132 214 62M150 186Q167 116 214 62" />
+      <path d="M214 62Q250 109 306 128M214 62Q270 81 306 128" />
+      <path d="M150 186Q199 227 262 232M150 186Q213 191 262 232" />
+      <path d="M306 128Q269 174 262 232M306 128Q299 186 262 232" />
+      <path d="M150 186Q97 211 70 262M150 186Q123 237 70 262" />
+      <path d="M70 262Q124 299 188 302M70 262Q134 265 188 302" />
+      <path d="M188 302Q237 279 262 232M188 302Q213 255 262 232" />
+      <path d="M262 232Q275 284 316 318M262 232Q303 266 316 318" />
+    </g>
 
-  <g class="ring-reso">
-    <circle cx="200" cy="200" r="118" fill="none" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="9 7" />
-    <circle cx="200" cy="200" r="92" fill="none" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3 9" opacity=".65" />
-  </g>
+    <g class="geflecht__avi-weg">
+      <path d="M92 92Q60 72 46 45" />
+      <path d="M46 35Q40 18 44 0" />
+      <path d="M214 62Q250 48 278 34" />
+      <path d="M289 29Q312 20 326 0" />
+      <path d="M306 128Q340 142 353 164" />
+      <path d="M70 262Q46 330 68 367" />
+      <path d="M72 377Q78 392 74 410" />
+      <path d="M150 186Q110 160 62 171" />
+      <path d="M188 302Q216 342 257 355" />
+      <path d="M271 355Q306 348 316 318" />
+    </g>
 
-  <g class="kern-avi">
-    <circle cx="200" cy="200" r="62" fill="url(#kern)" />
-    <path d="M200 148c22 8 40 20 44 44s-14 44-38 52-46-4-56-24 4-52 24-62 20-12 26-10z"
-          fill="none" stroke="#8B5CF6" stroke-width="1.6" />
-    <path d="M200 162c16 4 30 16 32 34s-12 34-30 38-34-6-40-20 2-38 20-46 14-8 18-6z"
-          fill="none" stroke="#8B5CF6" stroke-width="1" opacity=".6" />
-  </g>
+    <g class="geflecht__avi">
+      <circle cx="46" cy="40" r="5" />
+      <circle cx="284" cy="32" r="6" />
+      <circle cx="356" cy="168" r="5" />
+      <circle cx="70" cy="372" r="5" />
+      <circle cx="58" cy="172" r="4" />
+      <circle cx="264" cy="356" r="7" />
+    </g>
 
-  <text class="marke" x="200" y="14" text-anchor="middle">CHRONA</text>
-  <text class="marke" x="200" y="298" text-anchor="middle">RESO</text>
-  <text class="marke" x="200" y="205" text-anchor="middle" fill="#8B5CF6">AVI</text>
-  <text class="marke" x="200" y="396" text-anchor="middle">LUME</text>
+    <g class="geflecht__lume">
+      <circle class="geflecht__wird" cx="264" cy="356" r="7" />
+      <circle cx="92" cy="92" r="9" />
+      <circle cx="214" cy="62" r="6" />
+      <circle cx="306" cy="128" r="11" />
+      <circle cx="150" cy="186" r="13" />
+      <circle cx="262" cy="232" r="7" />
+      <circle cx="70" cy="262" r="7" />
+      <circle cx="188" cy="302" r="9" />
+      <circle cx="316" cy="318" r="8" />
+    </g>
+  </g></g>
 </svg>
+
+<ul class="legende">
+  <li><svg viewBox="0 0 28 12" aria-hidden="true"><path class="l-chrona" d="M1 9C9 9 14 3 27 5" /></svg><span><strong>Chrona</strong> Geschichte</span></li>
+  <li><svg viewBox="0 0 28 12" aria-hidden="true"><path class="l-reso" d="M1 6Q14 -2 27 6M1 6Q14 14 27 6" /></svg><span><strong>Reso</strong> Antwort</span></li>
+  <li><svg viewBox="0 0 28 12" aria-hidden="true"><path class="l-avi l-weg" d="M1 6H17" /><circle class="l-avi" cx="22" cy="6" r="4" /></svg><span><strong>Avi</strong> Offenes</span></li>
+  <li><svg viewBox="0 0 28 12" aria-hidden="true"><circle class="l-lume" cx="14" cy="6" r="5" /></svg><span><strong>Lume</strong> Gewordenes</span></li>
+</ul>
+
+<style>
+  .geflecht{ width:100%; max-width:520px; margin-inline:auto; }
+  .geflecht path{ fill:none; stroke-linecap:round; }
+  .geflecht__chrona{ stroke:var(--chrona); stroke-width:2; }
+  .geflecht__reso{ stroke:var(--reso); stroke-width:1.5; }
+  .geflecht__avi-weg{ stroke:var(--avi); stroke-width:1.5; stroke-dasharray:3 6; animation:geflecht-weg 9s linear infinite; }
+  .geflecht__avi{ fill:none; stroke:var(--avi); stroke-width:1.5; }
+  .geflecht__lume{ fill:var(--ink); }
+  .geflecht__wird{ opacity:0; animation:geflecht-wird 16s ease-in-out infinite; }
+
+  .legende{
+    list-style:none;
+    margin:1rem auto 0;
+    padding:0;
+    max-width:24rem;
+    display:grid;
+    grid-template-columns:repeat(2, auto);
+    justify-content:center;
+    gap:.35rem 1.4rem;
+    font-family:var(--sans);
+    font-size:.82rem;
+    line-height:1.5;
+    color:var(--ink-soft);
+  }
+  .legende li{ display:flex; align-items:center; gap:.6rem; margin:0; white-space:nowrap; }
+  .legende strong{ font-weight:500; color:var(--ink); }
+  .legende svg{ width:28px; height:12px; flex:none; fill:none; stroke-width:1.5; }
+  .l-chrona{ stroke:var(--chrona); stroke-width:2; }
+  .l-reso{ stroke:var(--reso); }
+  .l-avi{ stroke:var(--avi); }
+  .l-weg{ stroke-dasharray:3 4; }
+  .l-lume{ fill:var(--ink); }
+
+  @keyframes geflecht-weg{ to{ stroke-dashoffset:-36; } }
+  @keyframes geflecht-wird{ 0%, 25%{ opacity:0; } 60%, 85%{ opacity:1; } 100%{ opacity:0; } }
+  @media (prefers-reduced-motion:reduce){
+    .geflecht__avi-weg, .geflecht__wird{ animation:none; }
+  }
+</style>
