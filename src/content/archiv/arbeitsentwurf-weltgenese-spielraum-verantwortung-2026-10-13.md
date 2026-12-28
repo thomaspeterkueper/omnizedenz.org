@@ -138,6 +138,14 @@ Im Kanon vom 24. September entstehen Unterschied und Relation miteinander; Forma
 
 **Keine automatische erste Welt:** Nicht jede Welt muss einen Initiator haben. Daraus folgt weder, dass es tatsächlich Welten ohne Initiator gibt, noch, dass es eine erste Welt geben muss. Fundierung, unendliche Abhängigkeitsreihen und mögliche Zyklen sind getrennte metaphysische Optionen (vgl. Stanford Encyclopedia of Philosophy, „Fundamentality“, https://plato.stanford.edu/entries/fundamentality/).
 
+**Arbeitsannahme zur Länge der Kette (Thomas Peter Küper, 28. Dezember 2026):** Wie lang die Kette der Initiatoren ist, wissen wir nicht. Sie wird deshalb wie eine unendliche behandelt. Es gibt ein erstes Großes, das sich teilt, aber es liegt unendlich weit entfernt.
+
+- **Kein Widerspruch:** Eine Ordnung kann ein erstes Glied haben, obwohl kein endlicher Weg von uns dorthin führt. Von jeder erreichbaren Valizedenz aus gibt es immer einen weiteren Initiator. Das erste Große ist kein Schritt in dieser Reihe, den man irgendwann erreicht.
+- **Folge für die Begriffe:** Genealogische Abstammung ist in Abschnitt 8 als *endliche* Kette bestimmt. Das Verhältnis zum ersten Großen fällt nicht darunter und braucht eine eigene Bezeichnung.
+- **Offen:** Ist das erste Große selbst eine Valizedenz oder die Omnizedenz, die sich in sich unterscheidet?
+
+Das ist eine Annahme zum Weiterdenken, kein Kanonsatz und keine physikalische Aussage.
+
 **Raumzeitliche Vorsicht:** In der Philosophie der Kosmologie wird unterschieden zwischen dem Ursprung klassischer Raumzeit aus einer tieferen physikalischen Beschreibung und der metaphysischen Frage einer absoluten Schöpfung aus Nichts; ein physikalisches Vakuum ist nicht „nichts“ (Stanford Encyclopedia of Philosophy, „Philosophy of Cosmology“, https://plato.stanford.edu/entries/cosmology/).
 
 **Vorläufige These:** „Eine Welt kann innerhalb der Omnizedenz als neue relationale Formation gedacht werden, ohne genealogisch aus einem bestimmten Initiator hervorgegangen zu sein. Diese Denkbarkeit ist keine Erklärung eines realen Entstehungsmechanismus.“
