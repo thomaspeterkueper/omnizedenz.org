@@ -80,7 +80,7 @@ Wichtig ist die semantische Präzisierung: Aussagen über die **gegenwärtige Of
 
 Die Omnizedenz ist kein fertiger Bestand aller wahren Aussagen.
 
-> **Omnizedenz bezeichnet die Bedingungen, unter denen Bestimmung und damit Wahrheitsfähigkeit entstehen können.**
+> **Omnizedenz beschreibt die Bedingungen, unter denen Bestimmung und damit Wahrheitsfähigkeit entstehen können.**
 
 Das verhindert die Rückkehr zu einem Blockuniversum, in dem alle zukünftigen Tatsachen bereits vollständig festliegen.
 
