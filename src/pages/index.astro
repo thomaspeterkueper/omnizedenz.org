@@ -72,7 +72,7 @@ const zugaenge = [
       </div>
       <figure class="hero__figure">
         <Feld />
-        <figcaption class="hero__caption">Symbolisches Feldmodell — kein physikalischer oder ontologischer Bauplan</figcaption>
+        <figcaption class="hero__caption">Symbolisches Feldmodell – kein physikalischer oder ontologischer Bauplan</figcaption>
       </figure>
     </div>
   </section>
@@ -199,6 +199,13 @@ const zugaenge = [
 </Basis>
 
 <style>
+  /* Das Feldmodell steht neben der Überschrift, nicht in der Mitte des langen Textes. */
+  .hero__grid{ align-items:start; }
+  .hero__figure{ margin-block:0; }
+  @media (max-width:900px){
+    .hero__figure{ margin-inline:0; }
+  }
+
   /* Die Lücke zwischen „Lesen“ und „Verstehen“ ist das Bild. */
   .leitsatz{ margin-block:0; }
   .leitsatz__text{
