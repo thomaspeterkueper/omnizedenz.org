@@ -14,7 +14,7 @@ tags: ["entwurf", "omnizedenz", "weltgenese", "spielraum", "verantwortung", "beg
 
 **Omnizedenz** bezeichnet die eine, in sich differenzierte Wirklichkeit. Außerhalb des Ganzen liegt nach dieser ontologischen Setzung nichts. Daher ist die Rede von mehreren „Omnizedenzen“ oder „Mutter-/Tochteromnizedenzen“ im gegenwärtigen Kanon widersprüchlich.
 
-Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir vorläufig **Welt** beziehungsweise **Kosmos**. Eine **Tochterwelt** wäre aus einer anderen Welt hervorgegangen, ohne damit außerhalb der Omnizedenz zu stehen. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
+Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir den Begriff **Valizedenz** (Mehrzahl: Valizedenzen); **Welt** und **Kosmos** bleiben als allgemeinsprachliche Wörter möglich. Eine Valizedenz ist eine Welt mit eigenem Regelsatz, die sich innerhalb der einen Omnizedenz entfaltet. Das Wort verbindet ∇ Val, die Entfaltung, mit der Endung von „Omnizedenz“. Auch unsere Welt ist in diesem Sinn eine Valizedenz. Eine Valizedenz könnte aus einer anderen hervorgegangen sein, ohne damit außerhalb der Omnizedenz zu stehen. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
 
 Eine Welt ist keine absolut getrennte Substanz. Die Grenze kann wirklich sein, obwohl die absolute Getrenntheit es nicht ist.
 
@@ -83,6 +83,10 @@ Die problematische Gegenposition eines grundsätzlichen Einwands gegen das Hervo
 5. Welche Einwände ergeben sich aus antinatalistischer Ethik und Theodizee?
 6. Die in *Spielraum* 1.5 präzisierte Formulierung zum Leiden des Teils im Ganzen mit dem Kanonstand zur Nicht-Personifizierung des Ganzen abgleichen.
 
+## Begriffsvermerk (28. Dezember 2026)
+
+Thomas Peter Küper hat „Valizedenz“ als Begriff festgelegt. Er ersetzt die vorläufige Bezeichnung „Tochterwelt“ in den Abschnitten 1, 8 und 11. Der Status dieses Textes als Arbeitsentwurf bleibt unverändert; ob und wie Valizedenzen entstehen, ist weiterhin offen.
+
 ## Dokumentationsregel
 
 Die Kanonstände vom 15. und 24. September 2026 bleiben unverändert; der Essay *Spielraum* liegt inzwischen in Fassung 1.5 vor. Dieser Text ist eine nachgelagerte Interpretation und ein offener Diskussionsentwurf.
@@ -95,7 +99,7 @@ Die Kanonstände vom 15. und 24. September 2026 bleiben unverändert; der Essay 
 
 - **Existenzabhängigkeit:** B könnte ohne A nicht existieren. Allein daraus folgt noch kein Hervorbringungsakt. Gegenfaktische Abhängigkeit ist eine notwendige oder plausible Bedingung in manchen Deutungen, aber nicht automatisch hinreichend für Genealogie.
 - **Generative Herkunft:** B geht aus A hervor. Der Ausdruck verlangt eine zusätzlich zu begründende Herkunftsrelation, auch wenn zwischen ihren internen Zeitordnungen kein gemeinsames Früher/Später definiert ist.
-- **Fortdauernde Abhängigkeit:** B benötigt A in jeder Phase seines Bestehens. Diese starke Forderung ist für eigenständige Tochterwelten **nicht** Voraussetzung.
+- **Fortdauernde Abhängigkeit:** B benötigt A in jeder Phase seines Bestehens. Diese starke Forderung ist für eigenständige, aus einer anderen hervorgegangene Valizedenzen **nicht** Voraussetzung.
 
 **Kandidat einer Kernformulierung:** „Generative Herkunft bezeichnet die Beziehung, kraft derer eine Welt aus einer anderen hervorgeht, ohne dass beide eine gemeinsame Zeitordnung oder eine fortdauernde Wechselwirkung teilen müssen.“ Sie setzt die Möglichkeit einer solchen Relation voraus, erklärt aber noch nicht, worin ihre Realisierung besteht.
 
@@ -186,7 +190,7 @@ Der Satz „Eine Welt ist das, was eine eigene Geschichte hervorbringt“ ist al
 **Minimalfälle:**
 
 - **Zeitlose, aber strukturierte Formation:** Konstante innere Beziehungen können existieren, ohne eine Ereignisfolge zu bilden. Geschichte ist nicht notwendig für innere Bestimmtheit.
-- **Zeitlose Tochterwelt:** Kann eine generative Herkunft besitzen, ohne innere Zeit zu haben; philosophische Möglichkeit, kein physikalisch begründeter Entstehungsmechanismus.
+- **Zeitlose Valizedenz:** Kann eine generative Herkunft besitzen, ohne innere Zeit zu haben; philosophische Möglichkeit, kein physikalisch begründeter Entstehungsmechanismus.
 - **Elternlose, zeitlose Formation:** Weder innere Ereignisse noch genealogische Vergangenheit sind gegeben. Ihr Weltstatus lässt sich nicht über Geschichte begründen, sondern müsste durch ihre interne Bestimmtheit und eine begründete Abgrenzung gezeigt werden.
 - **Vollkommen unterschiedslose Formation:** Für die relationale Prozessontologie ist unklar, wodurch sie als *eigene* Welt individuiert werden kann. Das ist eine Grenze unseres Erklärungsansatzes, kein Beweis ihrer logischen Unmöglichkeit.
 
