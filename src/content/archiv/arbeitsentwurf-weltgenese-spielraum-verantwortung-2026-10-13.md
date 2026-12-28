@@ -12,9 +12,9 @@ tags: ["entwurf", "omnizedenz", "weltgenese", "spielraum", "verantwortung", "beg
 
 ## 1. Begriffsproblem: das Ganze und seine Welten
 
-**Omnizedenz** bezeichnet die eine, in sich differenzierte Wirklichkeit. Außerhalb des Ganzen liegt nach dieser ontologischen Setzung nichts. Daher ist die Rede von mehreren „Omnizedenzen“ oder „Mutter-/Tochteromnizedenzen“ im gegenwärtigen Kanon widersprüchlich.
+**Omnizedenz** heißt das Ganze und auch die Philosophie, die es zu denken versucht. In diesem Entwurf ist, wo nichts anderes steht, das Ganze gemeint: die eine, in sich differenzierte Wirklichkeit. Außerhalb des Ganzen liegt nach dieser ontologischen Setzung nichts. Daher ist die Rede von mehreren „Omnizedenzen“ oder „Mutter-/Tochteromnizedenzen“ im gegenwärtigen Kanon widersprüchlich.
 
-Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir den Begriff **Valizedenz** (Mehrzahl: Valizedenzen); **Welt** und **Kosmos** bleiben als allgemeinsprachliche Wörter möglich. Eine Valizedenz ist eine Welt mit eigenem Regelsatz, die sich innerhalb der einen Omnizedenz entfaltet. Das Wort verbindet ∇ Val, die Entfaltung, mit der Endung von „Omnizedenz“. Auch unsere Welt ist in diesem Sinn eine Valizedenz. Eine Valizedenz könnte aus einer anderen hervorgegangen sein, ohne damit außerhalb der Omnizedenz zu stehen. Diese übergeordnete Valizedenz heißt, aus Sicht der hervorgegangenen, ihr **Initiator**. Das Wort bezeichnet hier eine Herkunftsbeziehung: keine Person, keine Absicht und keinen ersten Anfang. Ein Initiator kann selbst einen Initiator haben. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
+Für unterscheidbare Bereiche mit möglicherweise eigenen Naturgesetzen verwenden wir den Begriff **Valizedenz** (Mehrzahl: Valizedenzen); **Welt** und **Kosmos** bleiben als allgemeinsprachliche Wörter möglich. Eine Valizedenz ist eine Welt mit eigenen, gewachsenen Gesetzmäßigkeiten, die sich innerhalb der einen Omnizedenz entfaltet. Das Wort verbindet ∇ Val, die Entfaltung, mit der Endung von „Omnizedenz“. Auch unsere Welt ist in diesem Sinn eine Valizedenz. Eine Valizedenz könnte aus einer anderen hervorgegangen sein, ohne damit außerhalb der Omnizedenz zu stehen. Diese vorausgehende Valizedenz heißt, aus Sicht der hervorgegangenen, ihr **Initiator**. Das Wort bezeichnet hier eine Herkunftsbeziehung: keine Person, keine Absicht, keinen Rang und keinen ersten Anfang. „Vorausgehend“ ist der Herkunft nach gemeint; eine gemeinsame Zeit beider Welten ist damit nicht behauptet (siehe Abschnitt 8). Ein Initiator kann selbst einen Initiator haben. Ob eine derartige Weltgenese physikalisch möglich ist, ist ungeklärt. Die Bezeichnungen sind Arbeitsbegriffe, nicht naturwissenschaftliche Kategorien.
 
 Eine Welt ist keine absolut getrennte Substanz. Die Grenze kann wirklich sein, obwohl die absolute Getrenntheit es nicht ist.
 
@@ -85,7 +85,7 @@ Die problematische Gegenposition eines grundsätzlichen Einwands gegen das Hervo
 
 ## Begriffsvermerk (28. Dezember 2026)
 
-Thomas Peter Küper hat „Valizedenz“ als Begriff festgelegt. Er ersetzt die vorläufige Bezeichnung „Tochterwelt“ in den Abschnitten 1, 8 und 11. Ebenfalls festgelegt ist „Initiator“ für die übergeordnete Valizedenz, aus der eine andere hervorgeht; der Begriff ist an die Sprache der Fraktale angelehnt und ersetzt „Elternwelt“. Der Status dieses Textes als Arbeitsentwurf bleibt unverändert; ob und wie Valizedenzen entstehen, ist weiterhin offen.
+Thomas Peter Küper hat „Valizedenz“ als Begriff festgelegt. Er ersetzt die vorläufige Bezeichnung „Tochterwelt“ in den Abschnitten 1, 8 und 11. Ebenfalls festgelegt ist „Initiator“ für die vorausgehende Valizedenz, aus der eine andere hervorgeht; der Begriff ist an die Sprache der Fraktale angelehnt und ersetzt „Elternwelt“. Nach einem Abgleich mit dem Kanonstand vom 24. September 2026 hat Thomas Peter Küper vier Präzisierungen zugestimmt: die doppelte Bedeutung von „Omnizedenz“ (Abschnitt 1), „immer schon in sich unterschieden“ statt „teilt sich“ (Abschnitt 9), „vorausgehend“ statt „übergeordnet“ und „gewachsene Gesetzmäßigkeiten“ statt „Regelsatz“ (beide Abschnitt 1). Der Status dieses Textes als Arbeitsentwurf bleibt unverändert; ob und wie Valizedenzen entstehen, ist weiterhin offen.
 
 ## Dokumentationsregel
 
@@ -138,11 +138,11 @@ Im Kanon vom 24. September entstehen Unterschied und Relation miteinander; Forma
 
 **Keine automatische erste Welt:** Nicht jede Welt muss einen Initiator haben. Daraus folgt weder, dass es tatsächlich Welten ohne Initiator gibt, noch, dass es eine erste Welt geben muss. Fundierung, unendliche Abhängigkeitsreihen und mögliche Zyklen sind getrennte metaphysische Optionen (vgl. Stanford Encyclopedia of Philosophy, „Fundamentality“, https://plato.stanford.edu/entries/fundamentality/).
 
-**Arbeitsannahme zur Länge der Kette (Thomas Peter Küper, 28. Dezember 2026):** Wie lang die Kette der Initiatoren ist, wissen wir nicht. Sie wird deshalb wie eine unendliche behandelt. Es gibt ein erstes Großes, das sich teilt, aber es liegt unendlich weit entfernt.
+**Arbeitsannahme zur Länge der Kette (Thomas Peter Küper, 28. Dezember 2026):** Wie lang die Kette der Initiatoren ist, wissen wir nicht. Sie wird deshalb wie eine unendliche behandelt. Es gibt ein erstes Großes, das immer schon in sich unterschieden ist. Wer die Kette zurückverfolgt, für den liegt es unendlich weit entfernt.
 
-- **Kein Widerspruch:** Eine Ordnung kann ein erstes Glied haben, obwohl kein endlicher Weg von uns dorthin führt. Von jeder erreichbaren Valizedenz aus gibt es immer einen weiteren Initiator. Das erste Große ist kein Schritt in dieser Reihe, den man irgendwann erreicht.
+- **Kein Widerspruch:** Von jeder erreichbaren Valizedenz aus gibt es einen weiteren Initiator, und kein endlicher Weg führt zum ersten Großen. Es ist kein Schritt in dieser Reihe, den man irgendwann erreicht.
 - **Folge für die Begriffe:** Genealogische Abstammung ist in Abschnitt 8 als *endliche* Kette bestimmt. Das Verhältnis zum ersten Großen fällt nicht darunter. Es ist keine Abstammung, sondern **Zugehörigkeit**: Von einem Initiator geht eine Valizedenz aus, zur Omnizedenz gehört sie.
-- **Was das erste Große ist (Thomas Peter Küper, 28. Dezember 2026):** Es ist die Omnizedenz selbst. Alles ist sie, und es gibt nichts anderes. „Teilen“ heißt deshalb nicht, dass sie in getrennte Stücke zerfällt: Sie unterscheidet sich in sich und bleibt das eine Ganze. Sie ist keine Valizedenz und kein Initiator, also auch kein Glied der Kette.
+- **Was das erste Große ist (Thomas Peter Küper, 28. Dezember 2026):** Es ist die Omnizedenz selbst. Alles ist sie, und es gibt nichts anderes. Sie war nicht erst ganz und dann geteilt: Unterschied und Beziehung entstehen miteinander, und sie bleibt darin das eine Ganze. Das Teilen gehört als Bild in die Schöpfungsgeschichte. Sie ist keine Valizedenz und kein Initiator, also auch kein Glied der Kette.
 
 Das ist eine Annahme zum Weiterdenken, kein Kanonsatz und keine physikalische Aussage.
 
