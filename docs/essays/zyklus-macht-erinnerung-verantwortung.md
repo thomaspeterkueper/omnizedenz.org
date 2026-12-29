@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 29.12.2026  
 Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.1 – Arbeitsregister, Titelvorschlag
+Fassung: 0.2 – Arbeitsregister, Titelvorschlag
 
 Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 20.12.2026 begannen. Die Nummerierung in dieser Tabelle ist die Reihenfolge des neuen Zyklus, keine Umbenennung der bereits vorhandenen Dateien.
 
@@ -16,9 +16,13 @@ Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 
 | 2 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.3 | Wer wird überliefert, wer gehört und wer übergangen? |
 | 3 | [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 | Bleibt unser Maßstab gleich, wenn unsere Aufmerksamkeit begrenzt ist? |
 | 4 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 | Wie verändern sich die Bedingungen, unter denen Unrecht hingenommen wird? |
-| 5 | [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) | Forschungsentwurf 0.4 | Was geschieht zwischen einer Bedrohung und der politischen Entscheidung zur Gewalt? |
+| 5 | [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) | Forschungsentwurf 0.5 | Was geschieht zwischen einer Bedrohung und der politischen Entscheidung zur Gewalt? |
 | 6 | [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) | 0.2 | Welche Möglichkeiten eröffnet oder verschließt historische Erinnerung? |
 | 7 | [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) | 0.1 | Wie bleiben Menschen unter prägenden Bedingungen eigenverantwortlich? |
+| 8 | [Kuba im Schatten der Macht](13-kuba-im-schatten-der-macht.md) | 0.1 – Autorenentwurf | Wie lässt sich Sicherheit kleiner Staaten gegenüber Großmächten denken? |
+| 9 | [Die Zukunft, die wir fürchten und selbst hervorbringen](entwuerfe/14-die-zukunft-die-wir-fuerchten.md) | 0.1 – Gliederung | Wie entsteht aus Sicherheitsstreben gegenseitige Bedrohung? |
+| 10 | [Die Macht, die sich selbst zum Maßstab macht](entwuerfe/15-die-macht-die-sich-selbst-zum-massstab-macht.md) | 0.1 – Gliederung | Was geschieht, wenn Macht sich wirksamer Verantwortung entzieht? |
+| 11 | [Die ersten Erfahrungen der Macht](entwuerfe/16-die-ersten-erfahrungen-der-macht.md) | 0.1 – Gliederung | Was lernen Menschen durch Macht und ihre Begrenzung? |
 
 ## Redaktionelle Leitlinien
 
@@ -30,4 +34,4 @@ Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 
 - Kurze Autorenfassungen verständlich und persönlich halten; Langfassungen und Quellenapparat in der Werkstatt bewahren. Keine Veröffentlichung ohne Freigabe.
 - Grundlagenreihe der Omnizedenz, Fluide Hermeneutik, Kontrakomologie und Resonanzethik als Anschluss, nicht als neue Fachdefinitionen.
 
-Die ursprüngliche Werkstattzählung und die bisherige Buchplanung bleiben erhalten. Die sieben Essays sind eine eigene redaktionelle Folge. Anregungen aus einem privaten Lesergespräch wurden anonymisiert in die jeweiligen Texte integriert; private Korrespondenz wird nicht gespeichert. Historische und empirische Vertiefungen sind weiterhin offen.
+Die ursprüngliche Werkstattzählung und die bisherige Buchplanung bleiben erhalten. Die elf Essays sind eine eigene redaktionelle Folge; acht sind als Text bzw. Forschungsentwurf ausgearbeitet, drei als Gliederungen vorgemerkt. Kuba ist der eigenständige achte Text, nicht bloß ein Ausgleich zum Israel-Essay. Anregungen aus einem privaten Lesergespräch wurden anonymisiert in die jeweiligen Texte integriert; private Korrespondenz wird nicht gespeichert. Historische und empirische Vertiefungen sind weiterhin offen.

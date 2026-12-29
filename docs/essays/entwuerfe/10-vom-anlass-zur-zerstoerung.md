@@ -6,7 +6,7 @@ Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.4 – Forschungsentwurf, nicht freigegeben
+Fassung: 0.5 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
@@ -55,6 +55,10 @@ Matthew J. Walton, [Buddhism, Cambridge History of Nationhood and Nationalism (2
 - Nicht aus früherem Unrecht ableiten, dass spätere Gewalt zwangsläufig oder gerechtfertigt ist. Ebenso wenig allein aus dem Ergebnis einer gescheiterten Verhandlung ableiten, welche Seite Frieden wollte.
 - Für die moderne Levante die Kriege seit 1948, Gewalt gegen israelische und palästinensische Zivilbevölkerungen, Friedensverträge, Oslo und die wechselseitigen politischen Entscheidungen entlang verifizierter Quellen erfassen. Gegenstimmen aus beiden Bevölkerungen sowie die Rolle externer Staaten und Organisationen einbeziehen. [UN – Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [US Office of the Historian – Oslo](https://history.state.gov/milestones/1993-2000/oslo). Keine pauschale Schuldchronik, keine neue Fallauswertung.
 - Individuelle Handlungsspielräume und Verantwortung für gesellschaftliche Bedingungen getrennt untersuchen. Angst, Propaganda, soziale Prägung und politische Unterstützung sind mögliche Einflussfaktoren, deren tatsächliche Bedeutung belegt werden muss; siehe [Verstehen ohne Rechtfertigung](12-verstehen-ohne-rechtfertigung.md).
+
+### Neuer Vergleichsanlass: Kuba, Dezember 2026
+
+[Eigenständiger Autorenentwurf zu Kuba](../13-kuba-im-schatten-der-macht.md). Die behauptete antizipierte Bedrohung ist von einer nachgewiesenen Auslösung zu unterscheiden. Neue Forschung: Kubakrise 1962 als Gegenfall zur militärischen Eskalation, Panama 1989 und Irak 2003 als unterschiedliche Fälle amerikanischer Intervention, internationale Reaktionen, Vergleich mit anderen Großmächten. Keine pauschale Aussage über amerikanische Politik oder Bevölkerungen; noch keine vollständige Fallanalyse.
 
 ### Methodik
 
