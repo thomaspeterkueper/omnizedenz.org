@@ -3,8 +3,8 @@
 Thomas Peter Küper
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.13 (Arbeitsregister)
+Letzte Überarbeitung: 30.12.2026  
+Fassung: 0.14 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -28,7 +28,7 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 - [Netanjahus öffentliche Kriegsbegründungen und biblische Bezugnahmen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) – Rechercheprotokoll 0.1, Quellenstatus und offene Originalprüfung.
 - [Hamas, Hisbollah – historische Erinnerung und politische Rechtfertigung](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) – Gegenrecherche 0.1; Selbstbeschreibungen, unabhängige Befunde, pluralistische Gegenstimmen.
-- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.5, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
+- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.6, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
 
 - [Die Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) – Recherche 0.2 von Frühgeschichte bis Gegenwart.
 - [Die Levante – Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md) – Recherche 0.2 zu staatlichen, regionalen und zivilgesellschaftlichen Perspektiven.
@@ -38,9 +38,11 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 ## Eigenständiger Essayzyklus
 
-[Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md): elf politische, historische und hermeneutische Essays ausgehend vom Israel-Essay. Der Grundlagenzyklus bleibt separat. Neue Ergänzungen vom 29.12.2026 sind in den sechs vorhandenen Texten eingearbeitet; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) ist als Autorenentwurf 0.1 neu hinzugekommen. Keine Freigabe und keine Veröffentlichung.
+[Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md): dreizehn politische, historische und hermeneutische Essays ausgehend vom Israel-Essay. Der Grundlagenzyklus bleibt separat. Neue Ergänzungen vom 29.12.2026 sind in den sechs vorhandenen Texten eingearbeitet; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) ist als Autorenentwurf 0.1 neu hinzugekommen. Keine Freigabe und keine Veröffentlichung.
 
 29.12.2026 (Nachtrag): [Kuba im Schatten der Macht](13-kuba-im-schatten-der-macht.md), Autorenentwurf 0.1, erweitert den Zyklus um eine eigenständige Anwendung derselben Maßstäbe außerhalb Israels. Drei weitere Gliederungen zu Bedrohungsspiralen, Selbstbegrenzung der Macht und ihren ersten Lernerfahrungen sind im Zyklusregister verlinkt. Keine Veröffentlichung.
+
+30.12.2026: Zwei Autorenentwürfe 0.1 erweitern die Reihe kulturübergreifend: [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md). [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) dokumentiert erste Quellen und offene Fragen. Keine Veröffentlichung.
 
 ## Kanonischer Anschluss
 

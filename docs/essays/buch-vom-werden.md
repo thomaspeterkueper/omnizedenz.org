@@ -5,8 +5,8 @@
 Thomas Peter Küper
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.13 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Letzte Überarbeitung: 30.12.2026  
+Fassung: 0.14 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -38,9 +38,11 @@ Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungs
 
 ## Eigenständige Anwendungsreihe
 
-Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst elf Essays (acht Texte bzw. Forschungsentwürfe und drei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
+Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst dreizehn Essays (zehn Texte bzw. Forschungsentwürfe und drei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
 
 Der [Kuba-Essay](13-kuba-im-schatten-der-macht.md) erweitert den politischen Anwendungsraum. Die drei neu vorgemerkten Essays zu Bedrohungsspiralen, institutioneller Macht und Lernerfahrungen bleiben eigenständige Gliederungen im Zyklusregister; keine neue Buchreihenfolge festgelegt.
+
+Die neuen Essays [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md) öffnen den Vergleich über die bisher dominierenden kulturellen Kontexte hinaus. Das [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) bleibt Arbeitsmaterial, keine zusätzliche Kapitelnummer.
 
 ## Drei redaktionelle Fassungen
 

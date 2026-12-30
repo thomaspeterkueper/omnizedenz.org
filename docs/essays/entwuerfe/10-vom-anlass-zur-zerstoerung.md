@@ -5,8 +5,8 @@
 Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
-Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.5 – Forschungsentwurf, nicht freigegeben
+Letzte Überarbeitung: 30.12.2026  
+Fassung: 0.6 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
@@ -59,6 +59,10 @@ Matthew J. Walton, [Buddhism, Cambridge History of Nationhood and Nationalism (2
 ### Neuer Vergleichsanlass: Kuba, Dezember 2026
 
 [Eigenständiger Autorenentwurf zu Kuba](../13-kuba-im-schatten-der-macht.md). Die behauptete antizipierte Bedrohung ist von einer nachgewiesenen Auslösung zu unterscheiden. Neue Forschung: Kubakrise 1962 als Gegenfall zur militärischen Eskalation, Panama 1989 und Irak 2003 als unterschiedliche Fälle amerikanischer Intervention, internationale Reaktionen, Vergleich mit anderen Großmächten. Keine pauschale Aussage über amerikanische Politik oder Bevölkerungen; noch keine vollständige Fallanalyse.
+
+### Kulturübergreifende Vergleichswerkstatt
+
+[Vergleichsdossier Macht, Religion und Frieden](kulturvergleich-macht-und-frieden.md): Myanmar, Sri Lanka und Gegenfälle; erste Quellen und ergebnisoffene Methodik. Vertiefung in [Wenn das Heilige der Macht dient](../17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](../18-die-anderen-wege-zum-frieden.md). Keine Rangordnung von Traditionen oder Schlussfolgerung aus bloßer Fallauswahl.
 
 ### Methodik
 
