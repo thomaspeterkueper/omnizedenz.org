@@ -1,6 +1,6 @@
 # OMNI-MGI-0001 – Generative Informationsvererbung zwischen Omnizedenzen
 
-Erstfassung: 2026-12-27 · letzte Überarbeitung: 2026-12-29 · Version: 0.1.2 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
+Erstfassung: 2026-12-27 · letzte Überarbeitung: 2026-12-30 · Version: 0.1.3 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
 
 ## 1. Ausgangsfrage (Thomas Peter Küper, 27.12.2026)
 
@@ -168,3 +168,12 @@ Die angegebenen Werte wurden durch vollständige Enumeration derselben ganzzahli
 **Nächste Gates:** (1) gemeinsame physikalische Parametersensitivitäten aus belastbaren Quellen mit Unsicherheiten beschaffen; (2) gleiche Referenzparameter und Epochenbedingungen definieren; (3) unabhängige und korrelierte Kandidaten einschließlich Nullmodellen mit explizitem Maß vergleichen; (4) die Kodierung, den Aufwand für die relationalen Regeln und die tatsächliche Vielfalt der erreichbaren Pfade erfassen, bevor MGI-Informationsersparnis beurteilt wird. Kein AVI-Trigger, keine NOXIA-/SSF-Freigabe, keine Kanonänderung. Bezug: [KG-Dossier](https://github.com/thomaspeterkueper/kueper-knowledge-graph/pull/523), Quellen S3–S11 bleiben unverändert.
 
 Revision 0.1.2: MGI-03 gesichert, synthetische Kontrollrechnung und negativer Befund dokumentiert; vollständige physikalische Replikation bleibt ausstehend.
+
+
+## Nachtrag v0.1.3 – G1-W: Radiative Breite und Übergangsrate (30.12.2026)
+
+Quellenprüfung am 30.12.2026, Abstract-/Metadatenebene: Kibédi et al. (27.10.2020), [DOI](https://doi.org/10.1103/PhysRevLett.125.182701), radiative Breite 5,1 ± 0,6 meV, Verzweigungsverhältnis 6,2 ± 0,6 × 10^-4; Rana et al. (12/2024), [DOI](https://doi.org/10.1016/j.physletb.2024.139083), 3,75 ± 0,40 meV, zwei Messmethoden mit 4,01 ± 0,30 bzw. 4,04 ± 0,30 × 10^-4; Rana et al. (08/2025), [DOI](https://doi.org/10.1016/j.nuclphysa.2025.123133), 4,03 ± 0,21 × 10^-4 und 3,75 ± 0,40 meV. Die beiden Rana-Publikationen sind wegen gemeinsamer Autorenschaft und möglicher Datenüberlappung nicht als unabhängige Replikationen zu zählen. Gemeinsame Hilfsgrößen bei Breitenableitung beachten; keine gewichtete Mittelung ohne Kovarianzprüfung. Messdiskrepanz offen; kein Nachweis variierender Naturkonstanten. Rechte: eigene Paraphrase und Rechnung, keine Fremdabbildungen oder Volltexte; Daten-/Supplementlizenzen ungeprüft.
+
+Im schmalen Resonanzmodell bei festem T und sonst gleichen Vorfaktoren, Gamma_alpha/Gamma ≈ 1, gilt R/R0 ≈ (Gamma_rad/Gamma_rad0) exp(-Delta E_R/(k_B T)). Der Wechsel von 3,75 auf 5,1 meV ergibt Faktor 1.36; gleichbleibende Rate erfordert Delta E_R = k_B T ln(5,1/3,75), also 2.650 keV bei 10^8 K und 5.299 keV bei 2×10^8 K. Reproduktion: k_B=8.617333262e-8 keV/K, natürliche Logarithmen. Negative Kontrolle: eine bei 10^8 K kompensierende Energieverschiebung ergibt bei 2×10^8 K einen Ratenfaktor sqrt(1,36) ≈ 1,166; keine temperaturübergreifende Invarianz. Dies ist eine analytische Sensitivitätsrechnung, keine Sternsimulation; die gemessenen Breiten sind alternative Schätzungen derselben Größe, keine physikalisch unabhängig variierbaren fundamentalen Parameter.
+
+MGI-03-Präzisierung (Hypothese): mögliche Pfade und ihre Realisierungsraten unterscheiden; lokale Kompensation ist nicht automatisch epochenübergreifend robust. Keine Aussage über Lebenswahrscheinlichkeit, Vererbungsmechanismus oder Kanon. G2 benötigt gemeinsame physikalische Sensitivitäten.
