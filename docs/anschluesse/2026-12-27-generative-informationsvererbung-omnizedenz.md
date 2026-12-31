@@ -1,6 +1,6 @@
 # OMNI-MGI-0001 – Generative Informationsvererbung zwischen Omnizedenzen
 
-Erstfassung: 2026-12-27 · letzte Überarbeitung: 2026-12-30 · Version: 0.1.3 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
+Erstfassung: 2026-12-27 · letzte Überarbeitung: 2026-12-31 · Version: 0.1.4 · Status: **offene Forschungsfrage / Arbeitsnotiz**, keine Kanonänderung, keine Publikationsfreigabe. Kennung ist ein vorläufiger lokaler Arbeitstitel, keine registrierte systemweite ID.
 
 ## 1. Ausgangsfrage (Thomas Peter Küper, 27.12.2026)
 
@@ -177,3 +177,14 @@ Quellenprüfung am 30.12.2026, Abstract-/Metadatenebene: Kibédi et al. (27.10.2
 Im schmalen Resonanzmodell bei festem T und sonst gleichen Vorfaktoren, Gamma_alpha/Gamma ≈ 1, gilt R/R0 ≈ (Gamma_rad/Gamma_rad0) exp(-Delta E_R/(k_B T)). Der Wechsel von 3,75 auf 5,1 meV ergibt Faktor 1.36; gleichbleibende Rate erfordert Delta E_R = k_B T ln(5,1/3,75), also 2.650 keV bei 10^8 K und 5.299 keV bei 2×10^8 K. Reproduktion: k_B=8.617333262e-8 keV/K, natürliche Logarithmen. Negative Kontrolle: eine bei 10^8 K kompensierende Energieverschiebung ergibt bei 2×10^8 K einen Ratenfaktor sqrt(1,36) ≈ 1,166; keine temperaturübergreifende Invarianz. Dies ist eine analytische Sensitivitätsrechnung, keine Sternsimulation; die gemessenen Breiten sind alternative Schätzungen derselben Größe, keine physikalisch unabhängig variierbaren fundamentalen Parameter.
 
 MGI-03-Präzisierung (Hypothese): mögliche Pfade und ihre Realisierungsraten unterscheiden; lokale Kompensation ist nicht automatisch epochenübergreifend robust. Keine Aussage über Lebenswahrscheinlichkeit, Vererbungsmechanismus oder Kanon. G2 benötigt gemeinsame physikalische Sensitivitäten.
+
+
+## Nachtrag v0.1.4 – QGI-Prüfpfad: Gesetzesstruktur und kausale Mehrdeutigkeit (31.12.2026)
+
+Die [QGI-Quellenprüfung](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/research/2026-12-31-qgi/docs/research/KG-QGI-QUANTENGRAVITATION-20261231.md) erweitert G0–G5 um eine **separate, noch nicht ausgeführte** Validierungsdimension QG. Das Experiment zeigt die relative Phase von gehaltenem und ballistischem Wellenpaket; ein klassisches äußeres Potential und gewöhnliche QM erklären sie. Die ideale geschlossene Bahn ergibt |Δφ|=mg²T³/(3ℏ), mit τ=2T. Der einzelne kubische Transformationsphasenterm ist mg²t³/(6ℏ); nicht verwechseln. Reale Pulse/Systematik sind zusätzliche Beiträge. Kein Nachweis quantisierter Gravitation, Kollaps, Emergenz oder Vererbung.
+
+**MGI-QG (offene Modellfrage, keine neue kanonische These):** Können gravitative Kopplung und kohärente Quantendynamik aus einer gemeinsamen relationalen Regelstruktur L entstehen, oder müssen sie unabhängig vorausgesetzt werden? Die MGI-Minimierung C_B(I) aus §4 gilt nur innerhalb deklarierter Beschreibungssprache, Zielklasse und Modellraum. Eine kürzere Beschreibung beweist keine physische Provenienz. Referenztreue: korrekte QGI-Phase und Sichtbarkeit, klassische Grenzfälle, lokale Symmetrien und unabhängige Gravitationstests. Funktionale Reichweite: Z0–Z5 bleiben eigenständige Ziele; QGI-Konsistenz allein impliziert weder langlebige Strukturen noch Leben.
+
+**Prüfplan QG-0–3:** (0) reproduziere ideale Phase und Nullfall g=0, dann vollständige Geometrie/Pulsmodell; (1) kontrastiere unitaren Referenzfall mit konkret spezifiziertem Diósi–Penrose-Kollapsmodell (Parameter und bestehende negative Strahlungstests); (2) untersuche BMV-Phasenkombination und Witness unter Lokalitäts-/Störannahmen; (3) prüfe eine klar definierte emergente Geometrie-Modellklasse auf Grenzfälle, dimensionslose beobachtbare Abweichungen und Konsistenz. Kein gemessener Residualeffekt behauptet. Keine AVI-Gleichungsänderung. Falls Alternativen dieselbe Phase liefern, bleibt das Experiment hinsichtlich dieser Alternativen nicht identifizierend. Kein Schluss auf physisch übergebene Information ohne unabhängig begründeten kausalen Übergang R.
+
+Philosophischer Anschluss: eine gemeinsame Regel kann verschiedene Formen des Werdens erlauben, ohne dass das Experiment die Ontologie bestätigt. Bezüge zu Hoyle, MGI-02/03 und ihrer Kompensationsproblematik erhalten; kein Ersatz der laufenden Nukleosynthese-Arbeit. Freigabestatus unverändert.
