@@ -5,8 +5,8 @@
 Thomas Peter Küper
 
 Entstanden: 29.12.2026  
-Letzte Überarbeitung: 30.12.2026  
-Fassung: 0.3 – Arbeitsregister, Titelvorschlag
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.4 – Arbeitsregister, Titelvorschlag
 
 Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 20.12.2026 begannen. Die Nummerierung in dieser Tabelle ist die Reihenfolge des neuen Zyklus, keine Umbenennung der bereits vorhandenen Dateien.
 
@@ -25,6 +25,7 @@ Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 
 | 11 | [Die ersten Erfahrungen der Macht](entwuerfe/16-die-ersten-erfahrungen-der-macht.md) | 0.1 – Gliederung | Was lernen Menschen durch Macht und ihre Begrenzung? |
 | 12 | [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) | 0.1 – Autorenentwurf | Wie unterscheiden sich Religion, ihre Auslegung und ihr politischer Gebrauch? |
 | 13 | [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md) | 0.1 – Autorenentwurf | Wie ermöglichen unterschiedliche Gesellschaften Selbstbegrenzung und Frieden? |
+| 14 | [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) | 0.1 – Autorenentwurf | Was lernen Großmächte aus der Überschreitung gemeinsamer Grenzen? |
 
 [Vergleichswerkstatt: Macht, Religion und Frieden](entwuerfe/kulturvergleich-macht-und-frieden.md) – erstes Forschungsdossier, keine zusätzliche Essayzählung.
 
@@ -38,4 +39,4 @@ Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 
 - Kurze Autorenfassungen verständlich und persönlich halten; Langfassungen und Quellenapparat in der Werkstatt bewahren. Keine Veröffentlichung ohne Freigabe.
 - Grundlagenreihe der Omnizedenz, Fluide Hermeneutik, Kontrakomologie und Resonanzethik als Anschluss, nicht als neue Fachdefinitionen.
 
-Die ursprüngliche Werkstattzählung und die bisherige Buchplanung bleiben erhalten. Die dreizehn Essays sind eine eigene redaktionelle Folge; zehn sind als Text bzw. Forschungsentwurf ausgearbeitet, drei als Gliederungen vorgemerkt. Kuba ist der eigenständige achte Text, nicht bloß ein Ausgleich zum Israel-Essay. Anregungen aus einem privaten Lesergespräch wurden anonymisiert in die jeweiligen Texte integriert; private Korrespondenz wird nicht gespeichert. Historische und empirische Vertiefungen sind weiterhin offen.
+Die ursprüngliche Werkstattzählung und die bisherige Buchplanung bleiben erhalten. Die vierzehn Essays sind eine eigene redaktionelle Folge; elf sind als Text bzw. Forschungsentwurf ausgearbeitet, drei als Gliederungen vorgemerkt. Kuba ist der eigenständige achte Text, nicht bloß ein Ausgleich zum Israel-Essay. Anregungen aus einem privaten Lesergespräch wurden anonymisiert in die jeweiligen Texte integriert; private Korrespondenz wird nicht gespeichert. Historische und empirische Vertiefungen sind weiterhin offen.
