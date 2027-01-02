@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.15 (Arbeitsregister)
+Fassung: 0.16 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -45,6 +45,8 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 30.12.2026: Zwei Autorenentwürfe 0.1 erweitern die Reihe kulturübergreifend: [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md). [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) dokumentiert erste Quellen und offene Fragen. Keine Veröffentlichung.
 
 02.01.2027: [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.1) untersucht mögliche Rückwirkungen zwischen Großmächten und die Normalisierung militärischer Gewalt. Beobachtungen und vermutete Absichten bleiben getrennt. Keine Freigabe.
+
+02.01.2027 (Nachtrag): [Die Zukunft, die wir fürchten und selbst hervorbringen](entwuerfe/14-die-zukunft-die-wir-fuerchten.md) ist als Autorenentwurf 0.2 ausgearbeitet; Essay XIV auf 0.2 ergänzt. [Rechercheprotokoll Nahost – Eskalation und Deeskalation](entwuerfe/nahost-eskalation-und-deeskalation-2027-01-02.md) hält Nachrichten, Gegenbewegungen und offene Prüfungen separat fest. Keine Veröffentlichung.
 
 ## Kanonischer Anschluss
 
