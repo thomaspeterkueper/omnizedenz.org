@@ -5,52 +5,26 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.5 – redaktionelle Arbeitsfassung (Querabgleich mit Essays I und II; Wortlaut- und Quellenabgleich offen)
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.6 – redaktioneller Entwurf, Autorfreigabe offen
 
-### 1. Was bleibt?
+### 1. Kann Vergangenes vollständig verschwinden?
 
-Ein Mensch stirbt. Ein Baum fällt. Eine Sprache verstummt. Eine Stadt verschwindet unter dem Sand.
+Ein Mensch stirbt. Ein Baum fällt. Eine Sprache verstummt. Eine Stadt verschwindet unter dem Sand. Kann etwas, das geworden ist, ganz aus der Wirklichkeit verschwinden?
 
-Was bleibt von ihnen?
+Es kann nicht aufhören, geschehen zu sein. Daraus folgt jedoch nicht, dass es als gegenwärtiger Gegenstand fortbestehen oder jederzeit wieder zugänglich sein muss.
 
-Auf den ersten Blick scheint die Antwort davon abzuhängen, welche materiellen Spuren sie hinterlassen haben. Erinnerungen, Gegenstände, Aufzeichnungen oder Veränderungen ihrer Umgebung können von ihrer einstigen Existenz zeugen.
+Ein Brief kann verbrannt sein. Dass er geschrieben wurde, bleibt eine Tatsache. Was sein Inhalt in anderen Menschen ausgelöst hat, kann weiterwirken. Ob wir seinen Wortlaut jemals wieder erfahren, ist eine dritte Frage.
 
-Doch etwas, das einmal geworden ist, hat nicht nur eine bestimmte Gestalt angenommen. Es hat während seiner Existenz auch die Bedingungen verändert, unter denen anderes werden konnte.
+Tatsache, Wirkung und Zugänglichkeit sind zu unterscheiden. Viktor Frankls Gedanke des Gewesenseins bietet hier eine menschliche Parallele: Vergangenes kann nicht dadurch zunichtegemacht werden, dass es vorbei ist. Das ist keine Behauptung eines kosmischen Archivs.
 
-Ein Baum verändert den Boden, auf dem er wächst. Ein Mensch verändert die Menschen, denen er begegnet. Eine Erkenntnis verändert die Entscheidungen derjenigen, die sie aufnehmen.
+Das Gewordene hat während seiner Existenz Bedingungen weiteren Werdens verändert. Ein Baum verändert den Boden, ein Mensch andere Menschen, eine Erkenntnis mögliche Entscheidungen.
 
-Auch wenn die ursprüngliche Gestalt verschwindet, können ihre Wirkungen fortbestehen.
+Was vergangen ist, kann noch wirksam sein, ohne noch gegenwärtig zu sein.
 
-Das Vergangene ist nicht notwendig abwesend, nur weil es nicht mehr gegenwärtig erscheint.
+### 2. Die Geschichte des Ganzen
 
-### 2. Die Omnizedenz – das Ganze im Werden
-
-Die Philosophie der Omnizedenz entstand aus einer zunächst theologischen Frage: Wie kann innerhalb einer allumfassenden Vollkommenheit überhaupt etwas Neues entstehen?
-
-Wenn Gott vollkommen und allmächtig ist, wenn außerhalb seiner nichts existiert, weshalb erschafft er dann? Weshalb liebt er seine Geschöpfe? Und welche Bedeutung besitzt deren eigenständige Entwicklung?
-
-Aus Gesprächen über diese Fragen entstand meine Schöpfungsgeschichte vom Großen und Kleinen, ein eigenständig entwickeltes Gedankenmodell.
-
-Darin differenziert sich das ursprünglich allumfassende Ganze in unterscheidbare Teile, ohne dass etwas außerhalb seiner entsteht. Aus einem werden zwei, aus zwei werden viele. Die Teile bleiben Bestandteil desselben Ganzen.
-
-Doch die bloße Differenzierung genügt noch nicht. Ein vollständig symmetrischer und unveränderlicher Zustand würde innerhalb dieses Modells wiederum keine Entwicklung hervorbringen.
-
-Erst Unterschiede und Gefälle eröffnen die Möglichkeit von Wechselwirkungen, Erfahrungen und neuen Entwicklungen.
-
-Was sich nicht entwickeln kann, vermag durch seine eigene Entwicklung auch keine neuen Erfahrungen hervorzubringen.
-
-Die biblische Erzählung vom Paradies erhält unter dieser Betrachtung eine zusätzliche Bedeutung. Mit der Erkenntnis von Gut und Böse und dem Verlassen des Gartens beginnt eine neue Qualität eigenständigen menschlichen Werdens.
-
-Zum Werden aber braucht es Raum.
-
-Die Omnizedenz bezeichnet den Gedanken eines allumfassenden Werdens. Der Begriff ist eine eigene philosophische Wortbildung.
-
-Die Informatik und das systemische Denken dienten bei ihrer Entwicklung als methodische Zugänge, nicht als Begründung einer Vorstellung vom Universum als Computer oder Simulation.
-
-Für die Frage nach dem Gedächtnis ergibt sich daraus eine besondere Konsequenz:
-
-Wenn die Teile innerhalb des Ganzen eigenständige Entwicklungen durchlaufen, stellt sich die Frage, in welcher Weise die Ergebnisse dieser Entwicklungen dem weiteren Werden des Ganzen erhalten bleiben.
+Die [Omnizedenz](00-omnizedenz-grundlagen.md) betrachtet Wirklichkeit als relationales Werden. Wenn Teile eigenständige Entwicklungen durchlaufen, stellt sich die Frage, in welcher Weise deren Ergebnisse für das weitere Werden wirksam bleiben können. Diese Frage setzt weder ein kosmisches Bewusstsein noch ewige Speicherung voraus.
 
 ### 3. Speicherung ohne Erinnerung
 
@@ -166,57 +140,7 @@ Die Überlieferung ist das Gedächtnis des Werdens.
 
 Das Verstehen ist seine Erneuerung.
 
-### 8. Vergessen und Loslassen
-
-Das Vergessen erscheint zunächst als Gegensatz zur Speicherung. Doch auch das Vergessen kann eine notwendige Funktion innerhalb des Werdens besitzen.
-
-Ein Mensch, der jede Einzelheit seines Lebens jederzeit mit gleicher Intensität gegenwärtig hätte, wäre möglicherweise kaum in der Lage, zwischen Wesentlichem und Unwesentlichem zu unterscheiden.
-
-Auswahl ermöglicht Orientierung.
-
-Es gibt jedoch noch eine andere Form, in der die Vergangenheit ihre bestimmende Kraft verlieren kann: das bewusste Loslassen.
-
-Ein Mensch kann sich an erlittenes Unrecht erinnern, ohne sämtliche zukünftigen Entscheidungen durch dieses Unrecht bestimmen zu lassen. Er kann vergeben, ohne das Geschehene zu leugnen.
-
-Vergebung bedeutet weder, dass die Vergangenheit ungeschehen gemacht wird, noch dass Verantwortung aufgehoben oder Versöhnung erzwungen werden darf.
-
-Sie kann aber dazu beitragen, einen Möglichkeitsraum wieder zu öffnen, der durch vergangene Erfahrungen eingeschränkt worden ist.
-
-Damit unterscheidet sich das Loslassen vom Verlust der Erinnerung. Die Erkenntnis bleibt erhalten, während sich ihre Wirkung auf das weitere Werden verändert.
-
-Die Vergangenheit gehört weiterhin zum Menschen. Aber sie muss nicht sämtliche Möglichkeiten seiner Zukunft bestimmen.
-
-Nicht alles Vergangene muss vergessen werden, damit Neues entstehen kann.
-
-### 9. Das digitale Gedächtnis der Menschheit
-
-Mit digitalen Technologien hat die Menschheit ihre kulturelle Speicherung in einem bisher nicht gekannten Umfang erweitert.
-
-Informationen können zwischen unterschiedlichen materiellen Trägern übertragen, vervielfältigt und miteinander verbunden werden. Sie bleiben zwar an physikalische Voraussetzungen gebunden, sind aber nicht mehr in gleicher Weise von einem bestimmten ursprünglichen Träger abhängig.
-
-Dadurch entstehen neue Möglichkeiten und neue Abhängigkeiten.
-
-Eine jahrtausendealte Inschrift kann unter günstigen Bedingungen noch immer gelesen werden, während eine wenige Jahrzehnte alte digitale Datei unzugänglich werden kann, weil ihr Dateiformat, ihr Datenträger oder die erforderliche Software nicht mehr unterstützt werden.
-
-Die technische Erweiterung des Gedächtnisses ist keine Garantie für seine Dauerhaftigkeit.
-
-Zugleich verändert sich die Natur seiner Filter.
-
-Suchmaschinen, Empfehlungssysteme und künstliche Intelligenz beeinflussen zunehmend, welche Informationen Menschen finden, welche Zusammenhänge sichtbar werden und welche Teile des gespeicherten Wissens unbeachtet bleiben.
-
-Damit entsteht eine neue Form der Verantwortung.
-
-Wer die Filter eines gemeinsamen Gedächtnisses gestaltet, beeinflusst auch die Erkenntnis- und Entwicklungsmöglichkeiten derjenigen, die auf dieses Gedächtnis angewiesen sind.
-
-Ein digitales Gedächtnis kann vielfältige Erkenntnisse miteinander verbinden. Es kann aber auch vergangene Irrtümer, einseitige Perspektiven und bestehende Machtverhältnisse in zukünftige Entscheidungen übertragen.
-
-Sein Wert hängt deshalb nicht ausschließlich davon ab, wie viel es speichert, sondern auch davon, ob es Kritik, Überprüfung und die Entdeckung bislang übersehener Zusammenhänge ermöglicht.
-
-Eine Menschheit, die nahezu alles aufzeichnet, muss deshalb nicht notwendig mehr verstehen.
-
-Die Qualität eines gemeinsamen Gedächtnisses bemisst sich nicht allein an seinem Umfang, sondern auch an seiner Verlässlichkeit, Zugänglichkeit, Überprüfbarkeit und Vielfalt.
-
-### 10. Die Wiederkehr des Überwundenen
+### 8. Die Wiederkehr des Überwundenen
 
 Menschliche Entwicklung wird häufig als Fortschritt verstanden. Doch die Geschichte zeigt, dass bereits gewonnene Erkenntnisse nicht notwendig dauerhaft wirksam bleiben.
 
@@ -248,7 +172,7 @@ Entwicklung besteht deshalb nicht ausschließlich darin, neue Möglichkeiten her
 
 Auch die gegenwärtige Gewöhnung an einen Umgang mit anderen Menschen kann beeinflussen, welche Vergangenheit einer Gemeinschaft bedeutsam erscheint. Nicht nur das Vergessen von Ereignissen, sondern auch die Veränderung der Maßstäbe ihrer Beurteilung kann früher erkannte Gefahren wieder unsichtbar machen. Vgl. [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
-### 11. Das Gedächtnis des Ganzen
+### 9. Das Gedächtnis des Ganzen
 
 An dieser Stelle führt uns die Frage nach der Speicherung über ihre unmittelbar beobachtbaren Formen hinaus.
 
@@ -264,11 +188,7 @@ Dass vergangene Ereignisse gegenwärtige Bedingungen beeinflussen können, ist v
 
 Dass sämtliche vergangenen Ereignisse vollständig rekonstruierbar bleiben, folgt daraus jedoch nicht.
 
-Auch in der Physik begegnet uns eine verwandte Unterscheidung. In der gewöhnlichen quantenmechanischen Beschreibung ist die unitäre Entwicklung eines geschlossenen Systems grundsätzlich umkehrbar. Die Entwicklung eines betrachteten Teilsystems kann sich dagegen anders darstellen, wenn dessen Wechselwirkungen mit seiner Umgebung berücksichtigt werden müssen.
-
-Für unsere Fragestellung ist dies allein insofern relevant, als es verdeutlicht, dass die prinzipielle Erhaltung von Information und ihre praktische Zugänglichkeit unterschiedliche Sachverhalte sind.
-
-Daraus folgt weder die Existenz eines umfassenden metaphysischen Gedächtnisses noch eine bestimmte Aussage über das Bewusstsein des Universums.
+Die drei Ebenen aus Abschnitt 1 sind auch hier entscheidend: Dass ein Ereignis geschehen ist, belegt weder seine fortdauernde Speicherung noch seine heutige Zugänglichkeit.
 
 Ein grundlegender Gedanke der Omnizedenz lautet:
 
@@ -280,23 +200,13 @@ Das Gedächtnis des Ganzen darf nicht vorausgesetzt werden, nur weil es sich phi
 
 Es ist eine Frage, die aus der Philosophie des Werdens selbst hervorgeht.
 
-### 12. Zeit und die Zugänglichkeit des Gewordenen
+### 10. Zeit und die Zugänglichkeit des Gewordenen
 
-Die Frage nach dem Gedächtnis des Ganzen ist untrennbar mit der Frage nach der Zeit verbunden.
+Ob Ereignisse weiterhin existieren, ist eine andere Frage als die nach ihren erhaltenen Wirkungen. In einer eternalistischen Deutung der Raumzeit sind vergangene Ereignisse ebenso real wie zukünftige. In einer Ontologie offenen Werdens muss eigens geklärt werden, was vom Gewordenen fortbesteht. Beide Denkwege werden in [Die Zeit des Werdens](04-die-zeit-des-werdens.md) ausführlicher geprüft.
 
-Wenn Vergangenheit, Gegenwart und Zukunft gleichermaßen Bestandteile einer vierdimensionalen Wirklichkeit wären, müsste Vergangenheit möglicherweise nicht im herkömmlichen Sinne gespeichert werden. Sie wäre innerhalb dieser Wirklichkeit weiterhin vorhanden, auch wenn sie unserer gegenwärtigen Erfahrung nicht zugänglich ist.
+Eine allumfassende Wirklichkeit muss nicht begrifflich schon abgeschlossen sein. Ob eine solche nicht abgeschlossene Ganzheit physikalisch und philosophisch widerspruchsfrei gedacht werden kann, bleibt offen.
 
-Wenn Wirklichkeit hingegen tatsächlich in einem offenen Prozess entsteht, stellt sich die Frage anders. Dann wäre zu untersuchen, in welcher Weise das bereits Gewordene innerhalb des weiteren Werdens erhalten bleibt.
-
-Eine mögliche Zwischenposition findet sich in der philosophischen Vorstellung eines wachsenden Blockuniversums, wie sie bereits C. D. Broad entwickelt hat. Danach besitzen vergangene Ereignisse weiterhin Wirklichkeit, während die Zukunft noch nicht Bestandteil der verwirklichten Geschichte ist.
-
-Auch Whiteheads Vorstellung der objektiven Unsterblichkeit vergangener Ereignisse bietet einen philosophischen Gesprächspunkt. Beide Ansätze sind nicht mit der Omnizedenz gleichzusetzen.
-
-Eine allumfassende Wirklichkeit muss nicht allein deshalb bereits alle ihre möglichen Entwicklungen verwirklicht haben. Ob diese Vorstellung widerspruchsfrei mit physikalischen Zeitkonzepten zusammengebracht werden kann, bleibt offen.
-
-Ist Zeit die Voraussetzung jeder Veränderung, oder entsteht das, was wir Zeit nennen, erst durch die Veränderungen innerhalb des Ganzen? Die Frage nach dem Gedächtnis führt uns an die Schwelle einer Philosophie der Zeit.
-
-### 13. Die Verantwortung der Generationen
+### 11. Die Verantwortung der Generationen
 
 Wenn das Gewordene die Möglichkeiten des weiteren Werdens beeinflusst, verändert sich unser Verständnis von Verantwortung.
 
@@ -318,7 +228,7 @@ Unter dieser Voraussetzung lässt sich ein ethischer Grundsatz formulieren:
 
 **Handle so, dass die Voraussetzungen eines vielfältigen, selbstbestimmten und fortdauernden Werdens erhalten und erweitert werden.**
 
-### 14. Schlussbetrachtung – Was wir dem Werden hinterlassen
+### 12. Schlussbetrachtung – Was wir dem Werden hinterlassen
 
 Menschen können Erkenntnisse anderer aufnehmen, Fehler vergangener Generationen verstehen und Möglichkeiten bewahren, deren Verwirklichung sie selbst niemals erleben werden.
 
@@ -328,22 +238,7 @@ Das Gedächtnis des Werdens ist deshalb nicht allein eine Frage danach, was von 
 
 Wenn wir das eigenständige Werden anderer als Wert anerkennen, dann verändert sich auch der Maßstab, an dem wir unsere eigene Entwicklung messen.
 
-**Unsere Verantwortung gegenüber dem Ganzen besteht nicht allein darin, selbst möglichst viel geworden zu sein, sondern darin, dem weiteren Werden möglichst viel zu ermöglichen.**
+**Unsere Verantwortung gegenüber dem Ganzen besteht nicht allein darin, was wir selbst geworden sind, sondern darin, anderen eigenständiges Werden zu ermöglichen.**
 
-### Systematische Ergebnisse
 
-| Ebene | Prinzip | Kernaussage |
-|---|---|---|
-| Ontologie | Geschichtlichkeit | Der Möglichkeitsraum verändert sich mit seiner Geschichte. |
-| Ontologie | Speicherung | Gewordenes kann in weiteren Entwicklungen wirksam bleiben. |
-| Ontologie | Selektion | Aktualisierung und Bewahrung unterliegen unterschiedlichen, aufeinander wirkenden Filtern. |
-| Erkenntnistheorie | Aneignung | Gespeicherte Information ist noch keine lebendige Erkenntnis. |
-| Ethik | Generationenverantwortung | Eine Generation hinterlässt einen Möglichkeitsraum. |
-| Ethik | Möglichkeitsethik | Eigenständiges Werden anderer ist als normativer Wert gesetzt. |
-| Metaphysische Hypothese | Gedächtnis des Ganzen | Eine umfassendere Speicherung ist denkbar, nicht nachgewiesen. |
-
-### Philosophische Einordnung und Literatur (Arbeitsapparat)
-
-Odling-Smee, Laland, Feldman: Niche Construction (2003); Aleida Assmann: Erinnerungsräume und Arbeiten zum Speicher- und Funktionsgedächtnis; Heinz von Foerster: Wissen und Gewissen (1993), ferner Ethics and Second-Order Cybernetics; Hans Jonas: Das Prinzip Verantwortung (1979); C. D. Broad: Scientific Thought (1923); Alfred North Whitehead: Process and Reality (1929).
-
-Primärquellen und genaue Seitenangaben sind noch zu prüfen. Die metaphysische Hypothese umfassender Speicherung ist nicht mit der beobachtbaren Speicherung gleichzusetzen. Der nächste Essay untersucht die Zeit des Werdens.
+[Quellen und Redaktionsapparat](entwuerfe/03-gedaechtnis-redaktionsapparat.md) · Vertiefungen: [Vergessen und Loslassen](entwuerfe/gedaechtnis-vergebung-und-loslassen.md), [Digitales Gedächtnis](entwuerfe/gedaechtnis-digitales-gedaechtnis.md).
