@@ -6,14 +6,14 @@ Thomas Peter Küper
 
 Entstanden: 29.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.6 – Arbeitsregister, Titelvorschlag
+Fassung: 0.7 – Arbeitsregister, Titelvorschlag
 
 Eigenständige Anwendungsreihe aus den Gesprächen, die mit dem Israel-Essay am 20.12.2026 begannen. Die Nummerierung in dieser Tabelle ist die Reihenfolge des neuen Zyklus, keine Umbenennung der bereits vorhandenen Dateien.
 
 | Nr. | Essay | Stand | Leitfrage |
 |---|---|---|---|
-| 1 | [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | Langfassung 0.7; [kurzer Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) | Macht, Sicherheit, Selbstkritik und Verantwortung |
-| 2 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.3 | Wer wird überliefert, wer gehört und wer übergangen? |
+| 1 | [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | Langfassung 0.8; [kurzer Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) | Macht, Sicherheit, Selbstkritik und Verantwortung |
+| 2 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.4 | Wer wird überliefert, wer gehört und wer übergangen? |
 | 3 | [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 | Bleibt unser Maßstab gleich, wenn unsere Aufmerksamkeit begrenzt ist? |
 | 4 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 | Wie verändern sich die Bedingungen, unter denen Unrecht hingenommen wird? |
 | 5 | [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) | Forschungsentwurf 0.6 | Was geschieht zwischen einer Bedrohung und der politischen Entscheidung zur Gewalt? |
