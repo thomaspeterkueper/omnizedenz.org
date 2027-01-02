@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.18 (Arbeitsregister)
+Fassung: 0.19 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -19,7 +19,7 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.4 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
-| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 – Autorenentwurf; Macht, Gedächtnis und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
+| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.6 – Autorenentwurf; Beirut, Sudan und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
 
 22.12.2026: Essay I um den belegten Samuel-Bezug der Rede vom 19.12.2026 ergänzt; Essays I–III, VII und VIII durch gezielte Querverweise auf Essay IX verbunden. Die genaue erinnerte Formulierung ist weiter offen. Keine Veröffentlichung.
