@@ -1,81 +1,72 @@
 # Vom Anlass zur Zerstörung
 
-## Wie aus einem Ereignis eine Rechtfertigung für einen Krieg wird
+## Wie aus einem Ereignis Krieg oder Massengewalt werden kann
 
 Thomas Peter Küper – Forschungsskizze und vorgemerkter Essay
 
 Entstanden: 22.12.2026  
-Letzte Überarbeitung: 30.12.2026  
-Fassung: 0.6 – Forschungsentwurf, nicht freigegeben
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.7 – Forschungsentwurf, nicht freigegeben
 
 ### Ausgangspunkt
 
-Ein begrenztes Ereignis kann weitreichende politische Folgen haben. Aber es erklärt nicht schon aus sich selbst, warum diese Folgen eingetreten sind. Zwischen dem Anlass und der Zerstörung stehen Entscheidungen.
+Ein einzelnes Ereignis, wie schwer auch immer, erklärt nicht aus sich selbst die Reichweite seiner politischen Folgen.
 
-Diese Frage ergibt sich aus dem Essay über Israel und der [Rede-Recherche](netanjahu-kriegsbegruendungen-recherche.md), soll jedoch ausdrücklich außerhalb dieses Beispiels eigenständig untersucht werden. Den Hamas-Überfall nicht als geringfügig bezeichnen. Die Beziehung zwischen Anlass und Folgen wird hier untersucht, nicht der Wert von Menschenleben gemessen.
+Schon Thukydides unterscheidet im ersten Buch seines Peloponnesischen Krieges (1,23) die öffentlich genannten Streitgründe von der tiefer liegenden Dynamik, die er im wachsenden Einfluss Athens und der dadurch ausgelösten Furcht Spartas erkennt. Das ist eine historische Deutung, kein allgemeines Gesetz.
 
-Die [Gegenrecherche zu Hamas und Hisbollah](hamas-hisbollah-kriegsbegruendungen-recherche.md) ergänzt die israelische Regierungsrhetorik um eigenständige politische Selbstdarstellungen, historische Deutungen (u. a. Kreuzzüge, Karbala) und unabhängige Befunde. Die zivilen Bevölkerungen werden nicht mit den bewaffneten Organisationen oder Regierungen gleichgesetzt. Gleiche Prüfmaßstäbe, keine falsche Äquivalenz.
+**Zwischen dem Anlass und der Zerstörung stehen Entscheidungen.**
 
-Die ergänzenden Rechercheprotokolle [Levante – historischer Längsschnitt](levante-historischer-laengsschnitt.md) und [Nachbarperspektiven](levante-nachbarperspektiven.md) erweitern den Ausgangsfall räumlich und zeitlich. Friedensverträge Ägypten–Israel 1979 und Jordanien–Israel 1994 sind zusätzliche Gegenfälle zur Vorstellung zwangsläufiger Eskalation; ihre Vorgeschichte und Bedingungen werden noch separat geprüft.
+Die Frage entstand bei der Arbeit am [Israel-Essay](../01-israel-im-spiegel-seiner-propheten.md), wird hier aber unabhängig von diesem Konflikt untersucht. Sie betrifft nicht die Bewertung der Schwere eines Ausgangsereignisses, sondern die Bedingungen unterschiedlicher Folgen.
 
-### Begriffliche Trennung
+### Was zu unterscheiden ist
 
-- **Anlass:** das öffentlich benannte Ereignis, genuine Bedrohung, vermeintlicher Vorfall oder diplomatischer Konflikt.
-- **Vorgeschichte:** länger bestehende Spannungen, Machtinteressen, Bündnisse, Entmenschlichung, institutionelle Bedingungen.
-- **Vorwand:** eine zur Legitimation benutzte Behauptung, deren Wahrheitsgehalt und tatsächliche Entscheidungsrelevanz geprüft werden müssen. Nicht jedes legitime Schutzanliegen ist ein Vorwand.
-- **Rechtfertigung:** welche Ziele und moralischen, religiösen oder weltanschaulichen Gründe politisch angeführt werden.
-- **Eskalation:** Entscheidungen, die Gewalt ausweiten; mögliche Alternativen, Zuständigkeiten und Grenzen.
-- **Folgen:** nicht nur Menschenleben und Gebäude, sondern auch Lebensgrundlagen, Wissen, Beziehungen, kulturelle Kontinuität und künftige Spielräume.
-- **Gegenstimmen:** Personen und Institutionen, die sich einer Ausweitung von Gewalt widersetzen oder deren Leid im politischen Narrativ nicht vorkommt; keine erfundenen Stimmen.
+- Anlass und öffentlich vorgetragene Begründung.
+- Vorgeschichte, Interessen, Bedrohungswahrnehmung und tatsächliche Entscheidungsbedingungen.
+- Wahrheitsgehalt eines behaupteten Anlasses; nicht jedes Sicherheitsanliegen ist ein Vorwand.
+- Politische Rechtfertigung und moralische Bewertung: auch bei einem legitimen Anliegen bleiben die Mittel eigenständig zu beurteilen.
+- Entscheidungen, Alternativen, Folgen und Gegenstimmen.
 
-### Erste Vergleichsfälle
+Die philosophische Tradition des gerechten Krieges bietet dafür unter anderem die Fragen nach Notwendigkeit, letztem Mittel und Verhältnismäßigkeit. Diese dienen als analytische und ethische Fragen, nicht als rückwirkende Anwendung heutiger Rechtsnormen auf historische Fälle. Die Rechtfertigung eines Kriegsbeginns ist von der Bewertung einzelner Handlungen im Krieg zu unterscheiden.
 
-| Fall | Fragestellung | Quellenbasis (erste Sichtung) |
+### Vergleichsdesign
+
+| Eskalation | Kontrastfall | Vergleichsgrenze |
 |---|---|---|
-| Preußen/Frankreich, 1870 | Wie wurde ein diplomatischer Konflikt durch die redigierte Emser Depesche zur öffentlichen Ehrverletzung und zum Kriegsanlass? Vorgeschichte und Entscheidungen beider Regierungen getrennt erfassen. | [German History in Documents and Images: Original und redigierte Fassung](https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870.pdf). |
-| Europa, 1914 | Warum führte das Attentat von Sarajevo innerhalb eines bereits bestehenden Konfliktsystems zu einem europäischen und globalen Krieg? Keine zwangsläufige Kausalkette unterstellen. | [Hsi-Huey Liang, Cambridge UP](https://www.cambridge.org/core/books/abs/rise-of-modern-police-and-the-european-state-system-from-metternich-to-the-second-world-war/war-and-revolution-19141922/F73DF15B3FB39F802D166D25136C2DA7); [Oxford UP: historischer Kontext](https://blog.oup.com/2022/06/the-sarajevo-assassination-in-historical-context/). |
-| Japan/China, 1931 | Inszenierter Mukden-Zwischenfall und Expansion in der Mandschurei trotz gegenteiliger japanischer Kabinettspolitik. Institutionelle Konflikte und Imperialismus untersuchen; Japan nicht als rein buddhistische Gesellschaft behandeln. | [Japanische Parlamentsbibliothek, Archiv](https://www.ndl.go.jp/modern/e/cha4/description01.html); [US Office of the Historian](https://history.state.gov/milestones/1921-1936/mukden-incident). |
-| USA/Vietnam, 1964 | Der behauptete zweite Vorfall im Golf von Tonkin wird in der späteren NSA-eigenen historischen Untersuchung verneint. Verhältnis von Information, parlamentarischer Ermächtigung und bereits bestehendem Krieg prüfen. | [NSA, historische Quellen und Auswertung](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/gulf-of-tonkin/articles/release-2/rel2_thoughts_intelligence.pdf). |
-| Sri Lanka, 1983 | Nach einem Angriff der LTTE eskalierten Übergriffe auf die tamilische Bevölkerung; Black July als häufig verwendete Zäsur eines länger bestehenden Konflikts. Nationalistische, sprachliche, staatliche und religiöse Bedingungen gesondert untersuchen. | [Tides of Violence, Konfliktdokumentation](https://www.prgsrilanka.org/wp-content/uploads/2021/02/Tides-of-violence-mapping-the-Sri-Lankan-conflict-from-1983-to-2009.pdf); [Neil DeVotta, Cambridge UP](https://www.cambridge.org/core/books/abs/when-politics-are-sacralized/genesis-consolidation-and-consequences-of-sinhalese-buddhist-nationalism/D4627144C3A7090A32F13E1DC4288E63). |
-| Myanmar, 2017 | Angriffe einer bewaffneten Rohingya-Gruppe als Auslöser einer massiven militärischen Gewalt- und Vertreibungswelle; langjährige Diskriminierung und schon vorher bestehende militärische Vorbereitung laut UN-Untersuchung beachten. | [UN Fact-Finding Mission, A/HRC/39/64](https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf); [Cambridge Companion: Myanmar, Theravāda-Kontext](https://www.cambridge.org/core/books/abs/cambridge-companion-to-religion-and-war/nationalism-violence-and-war-in-myanmars-theravada-buddhist-context/CBA76EEE37648521AA4A8D33A392E65F). |
-| Großbritannien/Russland, 1904 (Gegenfall) | Doggerbank-Zwischenfall: tödliche Fehleinschätzung führte nicht zu einem britisch-russischen Krieg; internationale Untersuchung und Entschädigung. Welche Bedingungen ermöglichten die Nichteskalation? | [Ständiger Schiedshof, Fall und Untersuchung](https://pca-cpa.org/en/cases/317/). |
+| Emser Depesche 1870 – französisch-preußischer Krieg | Luxemburgkrise 1867 – diplomatische Lösung | Ähnliche zentrale Rivalen, verschiedene Streitobjekte und internationale Konstellationen |
+| Sarajevo 1914 – europäischer und globaler Krieg | Balkankriege 1912/13 – kein gleichzeitiger allgemeiner Großmächtekrieg | Keine friedliche Nichteskalation; Vergleich der räumlichen Ausweitung |
+| Tonkin 1964 – Ausweitung des US-Krieges in Vietnam | USS Pueblo 1968 – keine neue direkte US-nordkoreanische Kriegseskalation | Unterschiedliche Gegner und parallele Belastung durch Vietnam |
+| – | Doggerbank 1904 – internationale Untersuchung und Streitbeilegung | Eigenständiger Gegenfall, nicht als kausal kontrolliertes Paar |
 
-Weitere Vergleichsdimension: religiöse Legitimation auch ohne einzelnen begrenzten Auslöser. Clermont 1095, Erster Kreuzzug: [Fordham, verschiedene Überlieferungen der Urban-Rede](https://sourcebooks.fordham.edu/source/urban2-5vers.asp); [Ralph-Johannes Lilie, Oxford UP](https://academic.oup.com/book/2146/chapter-abstract/142103336). Osmanisches Reich 1914: [International Encyclopedia of the First World War, Making Sense of the War](https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959943/pdf/1914-1918-Online-making_sense_of_the_war_ottoman_empiremiddle_east-2019-02-27.pdf). Hier dient die religiöse Sprache auch der Mobilisierung in einem Bündnissystem. Diese Fälle sind nicht mit Sarajevo oder Myanmar gleichzusetzen.
+Zunächst wird ausschließlich das erste Paar vertieft: [Luxemburgkrise 1867 und Emser Depesche 1870 – Pilotstudie](10-vergleich-1867-1870.md).
 
-### Vergleich von Traditionen ohne kulturelle Pauschalisierung
+### Acht gleichbleibende Fragen
 
-Abrahamitische und buddhistische Traditionen sind keine geographisch trennscharfen Blöcke; in jeder existieren Gewaltlegitimation, Gewaltbegrenzung und interne Gegenstimmen. Unterschieden werden müssen religiöse Lehre, historische Auslegung, Staat und Institutionen, Identität, Nationalismus, Imperium, Kolonialgeschichte, säkulare Rechtfertigung und individuelle Verantwortung.
+1. Was geschah nachweislich?
+2. Was wurde öffentlich behauptet oder zur Begründung herangezogen?
+3. Welche Vorgeschichte, Interessen und Handlungsalternativen bestanden?
+4. Wer entschied, welche institutionellen Grenzen wirkten?
+5. Wie wurden Gegner und Gewalt dargestellt?
+6. Welche Gegenstimmen und Vermittlungsversuche sind belegt?
+7. Welche Folgen entstanden oder wurden verhindert? Welche Möglichkeiten blieben oder gingen verloren?
+8. Welche Unsicherheiten und Unterschiede begrenzen den Vergleich?
 
-Matthew J. Walton, [Buddhism, Cambridge History of Nationhood and Nationalism (2023), S. 437–458](https://doi.org/10.1017/9781108551458.021), beschreibt buddhistischen Nationalismus als kontextabhängige politische Verknüpfung religiöser und nationaler Zugehörigkeit, nicht als einheitliches Phänomen. Dieser Forschungsansatz ist geeignet, buddhistische Fälle ohne Wesenszuschreibung zu untersuchen. Weitere Kontexte: hinduistische, konfuzianische, indigene, antike und säkulare Traditionen. Diese sind Forschungsaufträge, noch keine ausgewerteten Fälle.
+Die Fragen werden anhand des ersten Paares getestet. Eine Untersuchung der Fälle mit späterer Auswahl zusätzlicher Belege muss auch mögliche Gegenargumente und Alternativerklärungen erfassen. Sie darf nicht nur Fälle auswählen, die die eigene These bestätigen.
 
-### Weitere Prüffragen: Verantwortung und Friedensversuche
+### Abgrenzung
 
-- Schutzbedürfnis nicht als bloßen Vorwand behandeln. Reale Bedrohung, politische Zielsetzung, konkret gewählte Mittel und mögliche Alternativen sind getrennte Fragen.
-- Keine kollektive Täterschaft aus Nationalität oder Religion ableiten. Individuelle Beteiligung, organisierte Gewalt, staatliche Entscheidungen, Zustimmung und bloße Anwesenheit gesondert prüfen.
-- Nicht aus früherem Unrecht ableiten, dass spätere Gewalt zwangsläufig oder gerechtfertigt ist. Ebenso wenig allein aus dem Ergebnis einer gescheiterten Verhandlung ableiten, welche Seite Frieden wollte.
-- Für die moderne Levante die Kriege seit 1948, Gewalt gegen israelische und palästinensische Zivilbevölkerungen, Friedensverträge, Oslo und die wechselseitigen politischen Entscheidungen entlang verifizierter Quellen erfassen. Gegenstimmen aus beiden Bevölkerungen sowie die Rolle externer Staaten und Organisationen einbeziehen. [UN – Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [US Office of the Historian – Oslo](https://history.state.gov/milestones/1993-2000/oslo). Keine pauschale Schuldchronik, keine neue Fallauswertung.
-- Individuelle Handlungsspielräume und Verantwortung für gesellschaftliche Bedingungen getrennt untersuchen. Angst, Propaganda, soziale Prägung und politische Unterstützung sind mögliche Einflussfaktoren, deren tatsächliche Bedeutung belegt werden muss; siehe [Verstehen ohne Rechtfertigung](12-verstehen-ohne-rechtfertigung.md).
+Religiöse Sprache ist hier eine von mehreren möglichen Rechtfertigungsformen. Ein systematischer Vergleich religiöser und säkularer Traditionen gehört in die eigenständige [Vergleichswerkstatt](kulturvergleich-macht-und-frieden.md) und die Essays [XVII](../17-wenn-das-heilige-der-macht-dient.md) und [XVIII](../18-die-anderen-wege-zum-frieden.md). Massengewalt gegen Bevölkerungsgruppen (etwa Sri Lanka und Myanmar) bleibt als spätere eigene Fallgruppe vorgemerkt, nicht mit zwischenstaatlichen Kriegen gleichgesetzt.
 
-### Neuer Vergleichsanlass: Kuba, Dezember 2026
+Die laufende politische Lage um Kuba wird im [Kuba-Essay](../13-kuba-im-schatten-der-macht.md) behandelt, nicht als abgeschlossener historischer Fall.
 
-[Eigenständiger Autorenentwurf zu Kuba](../13-kuba-im-schatten-der-macht.md). Die behauptete antizipierte Bedrohung ist von einer nachgewiesenen Auslösung zu unterscheiden. Neue Forschung: Kubakrise 1962 als Gegenfall zur militärischen Eskalation, Panama 1989 und Irak 2003 als unterschiedliche Fälle amerikanischer Intervention, internationale Reaktionen, Vergleich mit anderen Großmächten. Keine pauschale Aussage über amerikanische Politik oder Bevölkerungen; noch keine vollständige Fallanalyse.
+### Grundlegende Quellen
 
-### Kulturübergreifende Vergleichswerkstatt
+- [Thukydides, Geschichte des Peloponnesischen Krieges 1,23](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0003.tlg001.perseus-eng6/chapter:1.23/).
+- [Stanford Encyclopedia of Philosophy: War](https://plato.stanford.edu/entries/war/), insbesondere Verhältnismäßigkeit und letztes Mittel.
+- Christopher Clark: [The Sleepwalkers (2012)](https://www.penguin.co.uk/books/55884/the-sleepwalkers-by-clark-christopher/9780718192952) (für die spätere Untersuchung von 1914 vorgemerkt, noch nicht vollständig ausgewertet).
+- [William Mulligan: The Balkan Wars, 1912–1913](https://doi.org/10.1017/9781009602358.008).
+- [US Office of the Historian: FRUS, Korea](https://1997-2001.state.gov/about_state/history/vol_xxix/summary.html).
+- [Permanent Court of Arbitration: Dogger Bank](https://pca-cpa.org/en/cases/317/).
 
-[Vergleichsdossier Macht, Religion und Frieden](kulturvergleich-macht-und-frieden.md): Myanmar, Sri Lanka und Gegenfälle; erste Quellen und ergebnisoffene Methodik. Vertiefung in [Wenn das Heilige der Macht dient](../17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](../18-die-anderen-wege-zum-frieden.md). Keine Rangordnung von Traditionen oder Schlussfolgerung aus bloßer Fallauswahl.
+[Separater Forschungs- und Redaktionsapparat](10-vom-anlass-zur-zerstoerung-redaktionsapparat.md).
 
-### Methodik
-
-Für jeden Fall dieselben Fragen mit unterschiedlichen historischen Antworten: 1) Was geschah nachweislich? 2) Was wurde politisch behauptet? 3) Welche Vorgeschichte, Interessen und Handlungsalternativen bestanden? 4) Wer entschied und welche Grenzen wurden behauptet oder durchgesetzt? 5) Wie wurden Gewalt und Gegner dargestellt? 6) Welche religiösen oder säkularen Gegenstimmen waren vorhanden? 7) Welche Folgen entstanden und welche Möglichkeiten gingen verloren? 8) Welche Unsicherheiten bleiben?
-
-Kontrastfälle mit nicht eskalierten Krisen und gescheiterten Mobilisierungen sind zwingend. Für Aussagen zu systematischen Unterschieden zwischen Religionen wären eine begründete Fallauswahl, Operationalisierung, Vergleichskontrollen (Epoche, Staatlichkeit, Konfliktart, Macht, Kolonialgeschichte), Quellenkritik und unabhängige Datengrundlage erforderlich. Die vorliegende Auswahl erlaubt keine Rangfolge von Religionen, keine Aussagen über relative Friedfertigkeit oder monokausale Erklärung.
-
-### Anschluss an die Philosophie des Werdens
-
-Mündigkeit zeigt sich auch darin, dass Menschen die Erkenntnis des erlittenen Unrechts nicht automatisch in die Festlegung einer anderen Gemeinschaft auf eine Schuld verwandeln. Das gilt auch für die Bewertung des eigenen Handelns. Politische und religiöse Narrative können Erinnerung bewahren, zugleich aber den relationalen Möglichkeitsraum anderer begrenzen.
-
-Anschluss: [Israel](../01-israel-im-spiegel-seiner-propheten.md), [Prophetie](../02-prophetie-die-zukunft-die-nicht-eintreten-muss.md), [Gedächtnis](../03-das-gedaechtnis-des-werdens.md), [fehlende Stimmen](../07-die-stimmen-die-fehlen.md), [selektive Empörung](../08-die-versuchung-der-selektiven-empoerung.md), [Gewöhnung an Unrecht](../09-wie-unrecht-selbstverstaendlich-wird.md). Bei Vertiefung erneut OMNI-Kanon, Fluide Hermeneutik, Kontrakomologie und Resonanzethik abgleichen. Keine Kanonänderung.
-
-**Ein Ereignis bestimmt nicht allein, was aus ihm werden muss. Die Verantwortung beginnt auch dort, wo Menschen entscheiden, was sie aus diesem Ereignis werden lassen.**
-
-Arbeitshypothese und Entwurf, noch keine autorisierte Autorenfassung. Vollständige Quellenlektüre, Primärquellenprüfung, wissenschaftliche Gegenpositionen und eigenständige historische Fallstudien folgen.
+Keine fertige Autorenfassung. Erst die Auswertung des Vergleichs soll zeigen, ob und wie diese Frage philosophisch weiterführt.
