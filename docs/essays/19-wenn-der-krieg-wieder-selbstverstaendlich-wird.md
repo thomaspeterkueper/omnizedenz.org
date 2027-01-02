@@ -6,7 +6,7 @@
 
 Entstanden: 02.01.2027  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.1 – redaktioneller Autorenentwurf, nicht freigegeben
+Fassung: 0.2 – redaktioneller Autorenentwurf, nicht freigegeben
 
 ### Was die Mächtigen voneinander lernen
 
@@ -50,6 +50,12 @@ Dabei entgehen uns womöglich gerade diejenigen, deren Leben durch die Entscheid
 
 Sie sind keine bloßen Bestandteile der Interessen anderer Staaten. Und ihre Möglichkeiten, über ihr eigenes Leben zu entscheiden, dürfen im Denken über Sicherheit nicht verschwinden.
 
+### Was wir noch verhindern können
+
+Wer nur auf militärische Entscheidungen schaut, kann auch die Bemühungen übersehen, die Gewalt zu begrenzen. Vor den erneuten Angriffen auf Iran waren regionale Vermittlungsgespräche angekündigt worden. Ob sie noch stattfinden können, bleibt offen.
+
+Das ist eine weitere Frage an das lernende System: Lernen wir nur aus der Durchsetzung von Macht, oder auch aus den Fällen, in denen Menschen auf ihre Ausübung verzichten und gemeinsame Sicherheit ermöglichen?
+
 ### Was wir selbstverständlich werden lassen
 
 Die größte Gefahr liegt für mich nicht allein im nächsten Krieg. Sie liegt auch in der Möglichkeit, dass wir uns an den Krieg als gewöhnliches Mittel politischer Auseinandersetzung gewöhnen.
@@ -69,5 +75,7 @@ Eine internationale Ordnung lebt nicht allein von den Regeln, die sie formuliert
 - [Reuters, erneute US-israelische Angriffe auf Iran, 01./02.01.2027](https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/): aktueller Nachrichtenanlass; keine abschließende rechtliche Bewertung.
 - [Reuters, Xis Neujahrsansprache und Taiwan, 31.12.2026](https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/): vergleichsweise versöhnlicher Ton bei fortbestehendem Anspruch auf Vereinigung; keine Belege für eine konkrete Angriffsentscheidung.
 - [UN-Charta, Art. 2](https://www.un.org/en/about-us/un-charter/chapter-1), [Art. 27](https://legal.un.org/repertory/art27.shtml), [Kapitel VII, Art. 51](https://www.un.org/en/about-us/un-charter/chapter-7): allgemeiner Rechtsrahmen; konkrete Einzelfälle gesondert prüfen.
+
+- [Rechercheprotokoll vom 02.01.2027: Eskalation und Wege der Deeskalation](entwuerfe/nahost-eskalation-und-deeskalation-2027-01-02.md): aktuelle Quellen und offene Fragen; weitere Behandlung in Essay IX.
 
 Anschluss: [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md), [Kuba im Schatten der Macht](13-kuba-im-schatten-der-macht.md), [Die Macht, die sich selbst zum Maßstab macht](entwuerfe/15-die-macht-die-sich-selbst-zum-massstab-macht.md), [Die Zukunft, die wir fürchten](entwuerfe/14-die-zukunft-die-wir-fuerchten.md), [Die ersten Erfahrungen der Macht](entwuerfe/16-die-ersten-erfahrungen-der-macht.md). Eigenständige Anwendung von Omnizedenz, Fluidem Lesen und Möglichkeitsethik, keine Kanonänderung. Offene Forschung: historische Gegenfälle, Mechanismen der Normerosion, Sicherheitsdilemma, Stimmen kleinerer Staaten und Nachweise tatsächlicher Lernprozesse zwischen Regierungen. Quellen überprüft am 02.01.2027; Rechtsbewertung und vertiefter fachlicher Querabgleich stehen aus. Keine Veröffentlichung ohne Freigabe.
