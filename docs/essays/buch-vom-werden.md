@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.16 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.17 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -15,7 +15,7 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 | Teil | Kapitel | Manuskript |
 |---|---|---|
 | I – Ursprung | Warum Gott erschuf – die Schöpfungsgeschichte vom Großen und Kleinen | [Gliederung 0.1](entwuerfe/06-schoepfung-und-liebe.md) |
-| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.6](01-israel-im-spiegel-seiner-propheten.md) |
+| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.7](01-israel-im-spiegel-seiner-propheten.md) |
 | III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.5](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
 | IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.5](03-das-gedaechtnis-des-werdens.md) |
 | V – Zeit | Die Zeit des Werdens | [Essayentwurf 0.1](04-die-zeit-des-werdens.md) |
@@ -45,6 +45,8 @@ Der [Kuba-Essay](13-kuba-im-schatten-der-macht.md) erweitert den politischen Anw
 Die neuen Essays [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md) öffnen den Vergleich über die bisher dominierenden kulturellen Kontexte hinaus. Das [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) bleibt Arbeitsmaterial, keine zusätzliche Kapitelnummer.
 
 [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.2) erweitert die Anwendungsreihe um die mögliche gegenseitige Beeinflussung von Großmächten und die Erosion gemeinsamer Regeln. Keine neue verbindliche Kapitelreihenfolge.
+
+Die überarbeitete Israel-Vertiefung 0.7 trennt die Lesefassung vom [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md). Die Frage nach Gottes Reue (1 Sam 15) ist für eine spätere Vertiefung des Prophetie-Essays vorgemerkt. Die kurze Autorenfassung 0.7 bleibt bis zum gesonderten Abgleich unverändert.
 
 ## Drei redaktionelle Fassungen
 
