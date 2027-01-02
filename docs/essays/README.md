@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.16 (Arbeitsregister)
+Fassung: 0.17 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -12,7 +12,7 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 | Text | Arbeitsstand |
 |---|---|
-| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.6 – neue Vertiefung; Sichem, fehlende Stimmen, Macht, Gewaltverzicht und Spielraum |
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.7 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
 | [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.5 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
 | [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.5 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
 | [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
@@ -47,6 +47,8 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 02.01.2027: [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.1) untersucht mögliche Rückwirkungen zwischen Großmächten und die Normalisierung militärischer Gewalt. Beobachtungen und vermutete Absichten bleiben getrennt. Keine Freigabe.
 
 02.01.2027 (Nachtrag): [Die Zukunft, die wir fürchten und selbst hervorbringen](entwuerfe/14-die-zukunft-die-wir-fuerchten.md) ist als Autorenentwurf 0.2 ausgearbeitet; Essay XIV auf 0.2 ergänzt. [Rechercheprotokoll Nahost – Eskalation und Deeskalation](entwuerfe/nahost-eskalation-und-deeskalation-2027-01-02.md) hält Nachrichten, Gegenbewegungen und offene Prüfungen separat fest. Keine Veröffentlichung.
+
+02.01.2027 (Nachtrag): Israel-Vertiefungsfassung 0.7 nach Leserrückmeldung überarbeitet; Quellen und redaktionelle Notizen getrennt. Die kurze Autorenfassung bleibt vorerst unverändert; vor Freigabe mit der Vertiefungsfassung abgleichen.
 
 ## Kanonischer Anschluss
 
