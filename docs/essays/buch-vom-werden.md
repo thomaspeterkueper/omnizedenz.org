@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.15 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.16 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -38,13 +38,13 @@ Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungs
 
 ## Eigenständige Anwendungsreihe
 
-Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst vierzehn Essays (elf Texte bzw. Forschungsentwürfe und drei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
+Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst vierzehn Essays (zwölf Texte bzw. Forschungsentwürfe und zwei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
 
-Der [Kuba-Essay](13-kuba-im-schatten-der-macht.md) erweitert den politischen Anwendungsraum. Die drei neu vorgemerkten Essays zu Bedrohungsspiralen, institutioneller Macht und Lernerfahrungen bleiben eigenständige Gliederungen im Zyklusregister; keine neue Buchreihenfolge festgelegt.
+Der [Kuba-Essay](13-kuba-im-schatten-der-macht.md) erweitert den politischen Anwendungsraum. Die Essays zu institutioneller Macht und Lernerfahrungen bleiben eigenständige Gliederungen im Zyklusregister; [Die Zukunft, die wir fürchten und selbst hervorbringen](entwuerfe/14-die-zukunft-die-wir-fuerchten.md) ist als Autorenentwurf 0.2 ausgearbeitet; keine neue Buchreihenfolge festgelegt.
 
 Die neuen Essays [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md) öffnen den Vergleich über die bisher dominierenden kulturellen Kontexte hinaus. Das [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) bleibt Arbeitsmaterial, keine zusätzliche Kapitelnummer.
 
-[Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.1) erweitert die Anwendungsreihe um die mögliche gegenseitige Beeinflussung von Großmächten und die Erosion gemeinsamer Regeln. Keine neue verbindliche Kapitelreihenfolge.
+[Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.2) erweitert die Anwendungsreihe um die mögliche gegenseitige Beeinflussung von Großmächten und die Erosion gemeinsamer Regeln. Keine neue verbindliche Kapitelreihenfolge.
 
 ## Drei redaktionelle Fassungen
 
