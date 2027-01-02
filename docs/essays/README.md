@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.20 (Arbeitsregister)
+Fassung: 0.21 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -12,15 +12,15 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 | Text | Arbeitsstand |
 |---|---|
-| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.8 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.9 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
 | [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.5 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
 | [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.5 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
 | [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
-| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.4 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
-| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.7 – Autorenentwurf; Beirut, Sudan und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
-| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.3 – Autorenentwurf; Gewöhnung, pluralistische Ignoranz und Merkmale |
+| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.5 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
+| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.8 – Autorenentwurf; Sudan und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
+| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.4 – Autorenentwurf; Gewöhnung, pluralistische Ignoranz und Merkmale |
 
 22.12.2026: Essay I um den belegten Samuel-Bezug der Rede vom 19.12.2026 ergänzt; Essays I–III, VII und VIII durch gezielte Querverweise auf Essay IX verbunden. Die genaue erinnerte Formulierung ist weiter offen. Keine Veröffentlichung.
 
@@ -78,3 +78,5 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen in OMNI, die Manuskripte in [Fluide Hermeneutik](https://github.com/thomaspeterkueper/fluide-hermeneutics.org) und die [Kontrakomologie-Grundlagen auf der Autorenseite](https://github.com/thomaspeterkueper/thomas-kueper.de/tree/main/src/content/kontrakomologie) lesen; bei Ethik zusätzlich Resonanzethik. Die eigenständige [Contracomology-Webfassade](https://github.com/thomaspeterkueper/contracomology) ist inzwischen identifiziert; sie verweist auf den KG als fachliche Quelle. Abgeglichen wurden deshalb zusätzlich [KG-0017](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/docs/KG-0017-CONTRACOMOLOGY-CANON.md), das KG-Kernmodell und die Lesegrundlagen der Autorenseite. Abgleich dokumentieren, ältere Fassungen nicht rückwirkend umdeuten. Bei Widersprüchen aktuelle Position und offene Hypothese trennen; Cross-Repo-Änderungswünsche über External Tasks. Die Gliederungen bleiben als historische Entwurfsstände erhalten. Insbesondere die alte Notwendigkeitsformel im Zeit-Gliederungsentwurf ist durch den Kanonstand 24.09.2026 überholt.
 
 02.01.2027: Essay IX 0.3, X 0.7 plus Fallstudie 0.1, XI 0.3 und XII 0.2 überarbeitet; VIII 0.7 mit Verweis auf XII. Quellen- und Redaktionsapparate ausgelagert. XI bleibt bis zur persönlichen Bearbeitung durch den Autor ein redaktioneller Entwurf. Keine Freigabe.
+
+02.01.2027: [Arbeitsplan Doppelungen und Aufgaben](arbeitsplan-doppelungen-2027-01-02.md): sieben Texte abgeglichen, I 0.9, VII 0.5, VIII 0.8, IX 0.4. XII 0.2 und X 0.7 bleiben erhalten, XI 0.3 wartet auf Autorbearbeitung. Kurzfassung I, Quellenprüfung und Freigabe offen.
