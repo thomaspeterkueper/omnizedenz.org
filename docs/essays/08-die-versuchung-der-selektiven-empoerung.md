@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.7 – Autorenentwurf, nicht freigegeben
+Fassung: 0.8 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade Israel?
 
@@ -22,19 +22,7 @@ Die Arbeitsdefinition der International Holocaust Remembrance Alliance (IHRA) ne
 
 Mich interessiert an dieser unterschiedlichen Akzentsetzung eine Frage, die auch ich mir stellen muss: Beurteile ich tatsächlich eine konkrete Handlung, oder beeinflusst die Zugehörigkeit des Handelnden bereits mein Urteil? Die Konzentration auf einen Konflikt beweist für sich allein noch keine Judenfeindschaft. Sie entbindet mich aber auch nicht von dieser Prüfung.
 
-### Beirut – meine erste Erklärung
-
-Am 20. Dezember 2026 wurde von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bestrebungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
-
-Als ich darauf aufmerksam gemacht wurde, erschien mir die Nachricht erschreckend. Ich vermutete sehr schnell äußere Einflüsse, obwohl ich die Beweggründe der Demonstrierenden nicht kannte. Den Anlass und die Frage nach der individuellen Verantwortung beschreibe ich ausführlicher in [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
-
-Ich hatte die Verantwortung möglicher äußerer Einflüsse in den Vordergrund gerückt, bevor ich die Verantwortung der Handelnden selbst untersuchte.
-
-Hier trifft mich meine eigene Frage. Wenn mir jemand angesichts der Zerstörung in Gaza zunächst nur die Angst der israelischen Bevölkerung als Erklärung für das Handeln ihrer Regierung anbietet, frage ich nach deren Entscheidungen und nach ihrer Verantwortung. Warum hatte ich in Beirut so schnell den Blick auf die Politik anderer gelenkt, statt ebenso nach den Entscheidungen derjenigen zu fragen, die eine bewaffnete Organisation unterstützen?
-
-Die Angst vor Angriffen kann real sein. Das macht eine Unterstützung von Gewalt nicht automatisch gerechtfertigt. Und auch die Entscheidung der libanesischen Regierung, bewaffnete Gruppen staatlicher Kontrolle unterstellen zu wollen, muss als eigenständige politische Position wahrgenommen werden. In Libanon leben Menschen mit unterschiedlichen Interessen und Vorstellungen von Sicherheit; die Demonstration spricht nicht für sie alle.
-
-Ich hätte mit einer Frage beginnen sollen, nicht mit einer Erklärung.
+Auch mein Gespräch über eine Demonstration in Beirut hat mir gezeigt, dass ich bei der Suche nach Erklärungen nicht immer mit demselben Maßstab begonnen habe. Wie ich dabei auf den Einwand meines Gesprächspartners reagierte, erzähle ich in [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 ### Sudan – warum habe ich nicht darüber geschrieben?
 
@@ -51,6 +39,8 @@ Bei Israel kann ich den Anlass meines Schreibens benennen. Bilder aus Gaza und e
 Das Vertraute hat mich zum Nachdenken gebracht. Ob mir das weniger Vertraute deshalb ferner geblieben ist, muss ich mich fragen.
 
 Im Sudan organisieren Menschen zugleich selbst Hilfe. In den sogenannten Emergency Response Rooms versorgen Freiwillige andere mit Nahrung und medizinischer Hilfe, betreiben Gemeinschaftsküchen und unterstützen Betroffene des Krieges. Diese Menschen sind nicht allein Opfer, über deren Schicksal ich aus der Ferne nachdenken kann. Sie handeln unter Bedingungen, über die ich viel zu wenig weiß.
+
+An dieser Stelle kann ich meinen Maßstab konkret prüfen: Würde ich die Zerstörung eines Wohnhauses im Sudan anders beurteilen, wenn die Menschen, die dort leben, Israelis oder Palästinenser wären? Ich müsste in beiden Fällen nach den Umständen, den Verantwortlichen und den Folgen fragen. Die Zugehörigkeit der Bewohner dürfte mein Urteil nicht bestimmen.
 
 Wenn ich den Sudan nur erwähne, um zu zeigen, dass mir auch anderes Unrecht wichtig ist, habe ich noch nicht viel verändert. Ich muss bereit sein, etwas über das Land und seine Menschen zu erfahren, auch ohne einen Bezug zu meinen bisherigen Gedanken zu finden.
 
