@@ -3,8 +3,8 @@
 **Thomas Peter Küper – redaktioneller Arbeitsapparat**
 
 Entstanden: 21.12.2026  
-Letzte Überarbeitung: 21.12.2026  
-Fassung: 0.1 – zur Autorenfassung 0.3
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.2 – zur Autorenfassung 0.6
 
 [Zum Essay](08-die-versuchung-der-selektiven-empoerung.md)
 
@@ -21,3 +21,12 @@ Fassung: 0.1 – zur Autorenfassung 0.3
 - Psychologische Vertiefung: [Paul Slovic, Psychic numbing and genocide (2007)](https://dlab.sauder.ubc.ca/sjdm/journal/7303a/jdm7303a.htm), Judgment and Decision Making 2(2), S. 79–95. Die individuelle Wahrnehmbarkeit von Leid und die mögliche Abnahme affektiver Reaktion bei zunehmender Zahl Betroffener sind ein empirischer Gesprächspunkt, keine Erklärung sämtlicher politischer Empörung. Bachtins Polyphonie und der Begriff Whataboutism bleiben mögliche Themen einer späteren Vertiefung, nicht Voraussetzungen der Autorenfassung.
 
 Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Autorfreigabe und Entscheidung über eine eigene Vertiefungsfassung. Die Nachrichten- und Hintergrundbezüge sowie die neuen Diskussionstexte wurden am 21.12.2026 geprüft. Die Beziehungen zwischen Aufmerksamkeit, Erinnerung und Macht sind essayistische Deutungen und keine neu behaupteten empirischen Gesetzmäßigkeiten. Die philosophischen Begriffe bleiben für die allgemein verständliche Autorenfassung im Arbeitsapparat; die Argumentation selbst ist erhalten. Keine Änderung des bestehenden Kanons.
+
+
+## Ergänzung vom 02.01.2027 – Selbstprüfung und Quellen
+
+- [IHRA-Arbeitsdefinition](https://holocaustremembrance.com/resources/arbeitsdefinition-antisemitismus) (2016): kontextabhängiges Beispiel der doppelten Standards gegenüber Israel. [Jerusalemer Erklärung](https://jerusalemdeclaration.org/) (2021), Leitlinie 15: auch unverhältnismäßige Kritik oder wahrgenommene doppelte Maßstäbe sind nicht für sich genommen antisemitisch. Keine Gleichsetzung der Definitionen; keine Festlegung auf eine davon.
+- [RIAS-Jahresbericht 2025](https://www.report-antisemitism.de/bundesverband-rias/pressrelease/jahresbericht-2025/): Beleg für dokumentierten israelbezogenen Antisemitismus, nicht für dessen Anteil an der öffentlichen Aufmerksamkeit oder das Motiv einer konkreten Person.
+- Beirut: Die Selbstprüfung beruht auf dem vom Autor bereitgestellten Gesprächsverlauf. Der private Wortlaut und personenbezogene Daten werden nicht in die Ablage übernommen. Die erste Erklärung war eine Vermutung, keine nachgewiesene Ursache. Keine Teilnehmerzahl in der Lesefassung.
+- Sudan: [IOM/UNHCR, 06.11.2026](https://iom.int/news/iom-and-unhcr-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs-out?form=yemen); [UN-Untersuchungsmission, Oktober 2026](https://wapsphp.test.ohchr.un-icc.cloud/en/press-releases/2026/10/sudan-expanding-drone-warfare-and-severe-repression-el-obeid-put-civilians); [EUAA, Sudan Security Situation, Oktober 2026](https://www.ecoi.net/en/file/local/2146164/2026_10_EUAA_COI_Report_Sudan_Security_Situation.pdf), relevante Passage zu Emergency Response Rooms; [Emergency Response Rooms](https://emergencyresponserooms.org/en/), Selbstdarstellung. Keine erfundene Einzelgeschichte. Die Quellen stützen die Lage und lokale Selbsthilfe, nicht die persönlichen Gründe für die Themenauswahl des Autors.
+- Redaktionell: Dina und Fuge bleiben in Essay VII; VIII konzentriert sich auf Beirut und Sudan. Die vorgeschlagenen Ich-Aussagen zur Selbstprüfung sind vor Freigabe vom Autor zu prüfen. Kein neuer Kanon, keine Website-Veröffentlichung.
