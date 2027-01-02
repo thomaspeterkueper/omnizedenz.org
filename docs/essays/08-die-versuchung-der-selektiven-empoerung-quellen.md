@@ -4,7 +4,7 @@
 
 Entstanden: 21.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.3 – zur Autorenfassung 0.7
+Fassung: 0.4 – zur Autorenfassung 0.8
 
 [Zum Essay](08-die-versuchung-der-selektiven-empoerung.md)
 
@@ -33,3 +33,6 @@ Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Aut
 
 
 02.01.2027, redaktioneller Abgleich: Vollständige anonymisierte Schilderung des Gesprächsanlasses nun in Essay XII. VIII behält seine eigenständige Selbstprüfung und Sudan-Perspektive. Keine Änderung der zugrunde liegenden Gesprächsfakten; keine private Korrespondenz abgelegt.
+
+
+02.01.2027: Beirut ist nun nur noch ein Kurzverweis; die ausführliche Darstellung bleibt in XII und in Git in VIII 0.7. Die Sudan-Passage trägt die Selbstprüfung und enthält eine hypothetische Maßstabsprobe, keine Behauptung über konkrete Täter oder das Innenleben des Autors. Die Ich-Form ist vor Freigabe vom Autor zu prüfen.
