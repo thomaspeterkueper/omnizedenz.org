@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.18 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.19 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -24,7 +24,7 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 
 Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Spielräume, die Nichtverwirklichung einer möglichen Zukunft und die Erinnerung an die Bedingungen ihres Ausbleibens. Die Anwendung von Fluider Hermeneutik und kontrakomologischem Lesen in Kapitel II verweist auf die eigenständige methodische Vertiefung in Kapitel VI. Die bisherige Autorenfassung 0.6 bleibt separat; der [überarbeitete kurze Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) wartet auf Freigabe und ersetzt die veröffentlichte Fassung nicht.
 
-Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.5; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
+Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.6; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
 
 Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.2). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
 
