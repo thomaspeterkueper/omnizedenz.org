@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.20 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.21 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -15,18 +15,18 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 | Teil | Kapitel | Manuskript |
 |---|---|---|
 | I – Ursprung | Warum Gott erschuf – die Schöpfungsgeschichte vom Großen und Kleinen | [Gliederung 0.1](entwuerfe/06-schoepfung-und-liebe.md) |
-| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.8](01-israel-im-spiegel-seiner-propheten.md) |
+| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.9](01-israel-im-spiegel-seiner-propheten.md) |
 | III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.5](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
 | IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.5](03-das-gedaechtnis-des-werdens.md) |
 | V – Zeit | Die Zeit des Werdens | [Essayentwurf 0.1](04-die-zeit-des-werdens.md) |
-| VI – Verstehen | Die Stimmen, die fehlen | [Essayentwurf 0.4](07-die-stimmen-die-fehlen.md) |
+| VI – Verstehen | Die Stimmen, die fehlen | [Essayentwurf 0.5](07-die-stimmen-die-fehlen.md) |
 | VII – Ethik | Die Ethik des Werdens | [Gliederung 0.1](entwuerfe/05-die-ethik-des-werdens.md) |
 
 Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Spielräume, die Nichtverwirklichung einer möglichen Zukunft und die Erinnerung an die Bedingungen ihres Ausbleibens. Die Anwendung von Fluider Hermeneutik und kontrakomologischem Lesen in Kapitel II verweist auf die eigenständige methodische Vertiefung in Kapitel VI. Die bisherige Autorenfassung 0.6 bleibt separat; der [überarbeitete kurze Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) wartet auf Freigabe und ersetzt die veröffentlichte Fassung nicht.
 
-Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.7; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
+Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.8; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
 
-Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.3). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
+Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.4). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
 
 Der vergleichende Entwurf [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) (Forschungsentwurf 0.7; [Pilot 1867/1870](entwuerfe/10-vergleich-1867-1870.md)) ist als eigenständige Forschung für Verantwortung/Ethik vorgemerkt. Das [Rechercheprotokoll zu Netanjahus Kriegsbegründungen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) ist getrennt davon Quellenarbeit zum Israel-Essay. Die ergänzende [Recherche zu Hamas und Hisbollah](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) erfasst historische und religiöse Bezugnahmen, unabhängige Befunde und fehlende Stimmen. Ergebnisse noch nicht in die bestehende Autorenfassung übernommen.
 
@@ -74,3 +74,5 @@ Die Website-Anbindung ist noch nicht umgesetzt. Vor ihr stehen Wortlautabgleich 
 ## Datierung und Erkenntnissicherung
 
 Autor, Entstehungsdatum, letzte inhaltliche Überarbeitung und Fassung im Kopf jedes Textes; Erstfassung erhalten. Für noch nicht fertig ausgearbeitete Teile bleibt der Status Gliederungsentwurf. Unterschiede zwischen empirischem Befund, ontologischer These, offener metaphysischer Hypothese und ethischer Wertsetzung bleiben ausdrücklich sichtbar.
+
+[Redaktioneller Arbeitsplan vom 02.01.2027](arbeitsplan-doppelungen-2027-01-02.md): Arbeitsteilung, Versionsstand und Freigabekriterien der sieben abgeglichenen Essays. Keine Änderung der Buchreihenfolge.
