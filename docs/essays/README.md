@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.17 (Arbeitsregister)
+Fassung: 0.18 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -12,13 +12,13 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 | Text | Arbeitsstand |
 |---|---|
-| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.7 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
+| [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.8 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
 | [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.5 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
 | [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.5 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
 | [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
-| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.3 – ausgearbeiteter methodischer Essayentwurf |
+| [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.4 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
 | [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.5 – Autorenentwurf; Macht, Gedächtnis und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
 | [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
 
@@ -50,6 +50,8 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 02.01.2027 (Nachtrag): Israel-Vertiefungsfassung 0.7 nach Leserrückmeldung überarbeitet; Quellen und redaktionelle Notizen getrennt. Die kurze Autorenfassung bleibt vorerst unverändert; vor Freigabe mit der Vertiefungsfassung abgleichen.
 
+02.01.2027: Essay VII 0.4 textnah vertieft, methodischer Apparat separat; Israel-Langfassung 0.8 auf knappen methodischen Verweis abgestimmt. Keine Freigabe und keine Kanonänderung.
+
 ## Kanonischer Anschluss
 
 - [Kanonstand Werden, Spielraum und fluide Hermeneutik](../../src/content/archiv/kanonstand-werden-spielraum-hermeneutik-2026-09-15.md)
@@ -61,7 +63,7 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 
 - Vollständigen Originalwortlaut abgleichen und Autor freigeben lassen.
 - Bibelstellen, historische und aktuelle Angaben sowie Literaturbezüge inklusive Ausgaben/Seiten prüfen.
-- Sichem gehört ausschließlich zu Essay I; die methodische Weiterführung in Essay VII ist separat.
+- Sichem als politisch-ethische Anwendung gehört zu Essay I; die eigenständige textnahe methodische Lektüre von Genesis 34 und Tamar zu Essay VII.
 - Für Essay III ergänzend prüfen: Das Schöpfungsmodell erklärt im Denkrahmen, wie Neues ohne ein Außen des Ganzen entstehen könnte, beweist jedoch nicht den Ursprung der Wirklichkeit.
 - Den Unterschied zwischen empirischem Befund, ontologischer Grundannahme, metaphysischer Hypothese und ethischer Wertsetzung erhalten.
 - Neue Einsicht des Autors zur Suche nach fehlenden Stimmen als Entstehungsmotiv der Fluiden Hermeneutik und des kontrakomologischen Lesens bewahren und anhand bestehender Manuskripte weiterentwickeln.
