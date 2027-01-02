@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.21 (Arbeitsregister)
+Fassung: 0.22 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -12,10 +12,11 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 | Text | Arbeitsstand |
 |---|---|
+| [Omnizedenz – Das Ganze im Werden](00-omnizedenz-grundlagen.md) | 0.1 – gemeinsamer Grundlagenentwurf |
 | [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md) | 0.9 – Vertiefung: Gottes Reue, NILI, Sichem, Verantwortung und Quellenpräzisierung; [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md) |
-| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.5 – Querabgleich: Warnung, bewusster Verzicht und offene Zukunft |
-| [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.5 – Querabgleich: Erinnerung an Nichtgeschehen und Regenerierbarkeit |
-| [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.1 – ausgearbeiteter Essayentwurf |
+| [Prophetie – Die Zukunft, die nicht eintreten muss](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | 0.6 – bedingte Warnung auch bei Determinismus, Keïla/Molina, Gottes Reue |
+| [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md) | 0.6 – Tatsache, Wirkung, Zugänglichkeit; ausgelagerte Vertiefungen |
+| [Die Zeit des Werdens](04-die-zeit-des-werdens.md) | 0.2 – Gegenargument Rietdijk/Putnam, Bach |
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.5 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
@@ -80,3 +81,5 @@ Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen 
 02.01.2027: Essay IX 0.3, X 0.7 plus Fallstudie 0.1, XI 0.3 und XII 0.2 überarbeitet; VIII 0.7 mit Verweis auf XII. Quellen- und Redaktionsapparate ausgelagert. XI bleibt bis zur persönlichen Bearbeitung durch den Autor ein redaktioneller Entwurf. Keine Freigabe.
 
 02.01.2027: [Arbeitsplan Doppelungen und Aufgaben](arbeitsplan-doppelungen-2027-01-02.md): sieben Texte abgeglichen, I 0.9, VII 0.5, VIII 0.8, IX 0.4. XII 0.2 und X 0.7 bleiben erhalten, XI 0.3 wartet auf Autorbearbeitung. Kurzfassung I, Quellenprüfung und Freigabe offen.
+
+02.01.2027: Gemeinsamer Grundlagentext 0.1; II 0.6, III 0.6, IV 0.2. Apparate separat, keine Kanonänderung. Neue Skizzen [Vergessen und Loslassen](entwuerfe/gedaechtnis-vergebung-und-loslassen.md), [Digitales Gedächtnis](entwuerfe/gedaechtnis-digitales-gedaechtnis.md), [Raum lassen – und dennoch da sein](entwuerfe/raum-lassen-gegenueber-sein.md), [Einer Stimme Raum geben](entwuerfe/einer-stimme-raum-geben.md). Persönliche Ausarbeitung und Freigabe offen.
