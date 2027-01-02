@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.19 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.20 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -24,21 +24,21 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 
 Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Spielräume, die Nichtverwirklichung einer möglichen Zukunft und die Erinnerung an die Bedingungen ihres Ausbleibens. Die Anwendung von Fluider Hermeneutik und kontrakomologischem Lesen in Kapitel II verweist auf die eigenständige methodische Vertiefung in Kapitel VI. Die bisherige Autorenfassung 0.6 bleibt separat; der [überarbeitete kurze Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) wartet auf Freigabe und ersetzt die veröffentlichte Fassung nicht.
 
-Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.6; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
+Als möglicher weiterer Essay für den Teil Verstehen oder Ethik ist [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) (Autorenentwurf 0.7; [Quellenapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md)) vorgemerkt. Einordnung und spätere Vertiefung sind offen; keine Änderung der bisherigen Kapitelreihenfolge.
 
-Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.2). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
+Ein weiterer eigenständiger Autorenentwurf für Verstehen oder Ethik ist [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) (0.3). Er führt die Frage nach den gesellschaftlichen Bedingungen von Erkenntnis und Widerspruch weiter. Die aktuelle Rede-Recherche ergänzt Kapitel II; eine endgültige Einordnung der beiden Folgeessays in die Bucharchitektur bleibt offen.
 
-Der vergleichende Entwurf [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) ist als eigenständige Forschung für Verantwortung/Ethik vorgemerkt. Das [Rechercheprotokoll zu Netanjahus Kriegsbegründungen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) ist getrennt davon Quellenarbeit zum Israel-Essay. Die ergänzende [Recherche zu Hamas und Hisbollah](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) erfasst historische und religiöse Bezugnahmen, unabhängige Befunde und fehlende Stimmen. Ergebnisse noch nicht in die bestehende Autorenfassung übernommen.
+Der vergleichende Entwurf [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) (Forschungsentwurf 0.7; [Pilot 1867/1870](entwuerfe/10-vergleich-1867-1870.md)) ist als eigenständige Forschung für Verantwortung/Ethik vorgemerkt. Das [Rechercheprotokoll zu Netanjahus Kriegsbegründungen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) ist getrennt davon Quellenarbeit zum Israel-Essay. Die ergänzende [Recherche zu Hamas und Hisbollah](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) erfasst historische und religiöse Bezugnahmen, unabhängige Befunde und fehlende Stimmen. Ergebnisse noch nicht in die bestehende Autorenfassung übernommen.
 
 Ergänzende Materialsammlungen zur historischen und geografischen Erweiterung: [Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) und [Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md). Sie dienen der späteren Essayarbeit, noch keine neuen Buchkapitel.
 
-[Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) (Entwurf 0.2) ist eine mögliche weitere Anwendung im Teil Verstehen oder Verantwortung. Der historische Quellenapparat und die Buchreihenfolge bleiben getrennt.
+[Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) (redaktioneller Entwurf 0.3; persönliche Heimatperspektive offen) ist eine mögliche weitere Anwendung im Teil Verstehen oder Verantwortung. Der historische Quellenapparat und die Buchreihenfolge bleiben getrennt.
 
 Die Kapitelreihenfolge des Buches unterscheidet sich bewusst von der Entstehungsreihenfolge der Essays. Der Ursprung bildet den Einstieg, danach folgen Verantwortung, Zukunft, Vergangenheit, Zeit, Verstehen und Ethik. Reihenfolge und Titel bleiben ein Vorschlag.
 
 ## Eigenständige Anwendungsreihe
 
-Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst vierzehn Essays (zwölf Texte bzw. Forschungsentwürfe und zwei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
+Der aus dem Israel-Essay hervorgegangene Zyklus [Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md) umfasst vierzehn Essays (zwölf Texte bzw. Forschungsentwürfe und zwei Gliederungen), einschließlich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) (0.2). Er besitzt ein eigenes Manuskriptregister mit Verweisen auf die bestehenden Dateien, ohne die systematische Grundlagenreihe zu ersetzen oder Texte zu duplizieren. Überschneidungen sind beabsichtigte Querverbindungen; die endgültige Bucharchitektur bleibt offen.
 
 Der [Kuba-Essay](13-kuba-im-schatten-der-macht.md) erweitert den politischen Anwendungsraum. Die Essays zu institutioneller Macht und Lernerfahrungen bleiben eigenständige Gliederungen im Zyklusregister; [Die Zukunft, die wir fürchten und selbst hervorbringen](entwuerfe/14-die-zukunft-die-wir-fuerchten.md) ist als Autorenentwurf 0.2 ausgearbeitet; keine neue Buchreihenfolge festgelegt.
 
