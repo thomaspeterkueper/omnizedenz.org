@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.7 – Vertiefungsfassung, nicht freigegeben
+Fassung: 0.8 – Vertiefungsfassung, nicht freigegeben
 
 ### Einleitung – Der Spiegel
 
@@ -100,7 +100,7 @@ Nicht jede Berufung auf Gott ist bereits Erkenntnis Gottes.
 
 ### 5. Die Grenzen der Vergeltung – Sichem
 
-Im vierunddreißigsten Kapitel der Genesis wird erzählt, wie Sichem, ein Sohn des örtlichen Herrschers, Dina, der Tochter Jakobs, sexuelle Gewalt antut. Auch die Stadt trägt in der Erzählung den Namen Sichem. Ihre Brüder Simeon und Levi üben daraufhin Vergeltung an den Männern der Stadt; auch Frauen und Kinder werden gefangen genommen und Besitz wird geplündert.
+Im vierunddreißigsten Kapitel der Genesis wird erzählt, wie Sichem, ein Sohn des örtlichen Herrschers, Dina, der Tochter Leas und Jakobs, sexuelle Gewalt antut. Auch die Stadt trägt in der Erzählung den Namen Sichem. Ihre Brüder Simeon und Levi üben daraufhin Vergeltung an den Männern der Stadt; auch Frauen und Kinder werden gefangen genommen und Besitz wird geplündert.
 
 Die Geschichte enthält noch eine weitere, für mich besonders unbequeme Dimension. Die Söhne Jakobs machen die Beschneidung zur Bedingung für die Verbindung der beiden Gemeinschaften. Der Erzähler bezeichnet ihre Antwort als Täuschung (Genesis 34,13–17). Im Zusammenhang der Genesis ist die Beschneidung das Zeichen des Bundes Gottes mit Abraham und seinen Nachkommen (Genesis 17,10–11). Gerade dieses Zeichen wird in der Erzählung zum Mittel der Täuschung und Vergeltung. Religiöse Zugehörigkeit, die eine Beziehung bezeichnen soll, gerät so in den Dienst von Gewalt.
 
@@ -118,7 +118,7 @@ Die Gewalt an ihr wird erzählt; die Auseinandersetzung um die Vergeltung wird v
 
 ### 5.1 Die Stimmen, die fehlen
 
-Beim Lesen versuche ich, die unterschiedlichen Stimmen der Erzählung nebeneinander wahrzunehmen: Jakobs Sorge, die Rechtfertigung der Brüder und die Menschen der Stadt, über deren Schicksal berichtet wird. Dinas eigene Stimme aber fehlt. Auch die Erfahrungen der gefangenen Frauen und Kinder bleiben unerzählt. Mein Erschrecken über Dina ist wirklich, aber es ist nicht ihr überliefertes Erleben. Eine fehlende Stimme wahrzunehmen bedeutet nicht, an ihrer Stelle sprechen zu dürfen. Jakobs spätere Verurteilung verändert unsere Lektüre des früheren Geschehens, ohne die offenen Fragen aufzuheben. Die Suche nach solchen Leerstellen gehört zu den Ausgangspunkten meiner Beschäftigung mit dem Verstehen; ihr widmet sich der eigenständige Essay [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
+Dinas eigene Worte sind nicht überliefert, und auch ihre Mutter Lea kommt im Kapitel nicht zu Wort. Erst in Vers 26 wird ausdrücklich erzählt, dass Dina aus Sichems Haus fortgebracht wird; ihre Haltung zu all dem erfahren wir nicht. Welche Stimmen eine Erzählung trägt, was sich aus ihrer Struktur erschließen lässt und was unserem Wissen entzogen bleibt, untersuche ich im eigenständigen Essay [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
 
 ### 6. Sicherheit, Angst und Gerechtigkeit
 
