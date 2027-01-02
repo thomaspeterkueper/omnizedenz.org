@@ -5,123 +5,88 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 29.12.2026  
-Fassung: 0.5 – Autorenentwurf, nicht freigegeben
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.6 – Autorenentwurf, nicht freigegeben
 
-### Warum gerade dieses Unrecht?
+### Warum gerade Israel?
 
 Nachdem ich meinen Essay *Israel im Spiegel seiner eigenen Propheten* geschrieben hatte, erreichte mich eine Rückfrage: Warum empören sich so viele Menschen gerade über das Handeln Israels?
 
-Am 20. Dezember 2026 wurde auch von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bemühungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
+Die Frage ist berechtigt. Auch wenn sie mich zunächst vor allem an die Entstehung meines Textes denken ließ, verdient sie eine weitergehende Antwort.
 
-Auch diese Nachricht löst Fragen nach Macht, Angst und Verantwortung aus. Die Hisbollah beruft sich auf den Schutz vor Israel, während die libanesische Regierung die bewaffneten Kräfte im Land staatlicher Kontrolle unterstellen will. Was für die einen Schutz bedeutet, können andere als Bedrohung erleben. Welche Verantwortung ergibt sich daraus für die Handelnden?
+In Deutschland gibt es viele Gründe dafür, dass Israel besondere Aufmerksamkeit erhält. Die Geschichte der Schoah, unsere politischen Beziehungen zu Israel, die Unterstützung durch westliche Staaten, die Bilder aus dem Gazastreifen und die Frage nach der Verantwortung unserer eigenen Regierung gehören dazu.
 
-In meiner ersten Reaktion auf die Nachricht vermutete ich zu schnell, dass die Politik Israels und der USA Angst geschürt haben könnte. Ich wusste aber nicht, was die Demonstrierenden bewogen hatte oder welche Informationen sie erhalten hatten. Damit hätte ich eine mögliche Erklärung beinahe an die Stelle einer Untersuchung gesetzt. Dass Menschen sich bedroht fühlen können, macht die Unterstützung von Gewalt nicht gerechtfertigt. Und auch wer unter dem Einfluss einer Organisation steht, bleibt als einzelner Mensch ernst zu nehmen, statt lediglich als Produkt äußerer Einflüsse betrachtet zu werden.
+Aber auch Antisemitismus kann ein Grund dafür sein, weshalb Menschen ausgerechnet Israel in den Mittelpunkt ihrer Empörung stellen. Judenfeindschaft muss nicht erst aus einer ursprünglich berechtigten Kritik entstehen. Sie kann bereits beeinflussen, welches Unrecht jemand wahrnimmt, wem er Verantwortung zuschreibt und welche Maßstäbe er anlegt. Dass israelbezogener Antisemitismus in Deutschland tatsächlich vorkommt, dokumentiert unter anderem der Bundesverband RIAS in seinem Jahresbericht für 2025.
 
-Die Rückfrage brachte mich jedoch noch auf einen anderen Gedanken.
+Die Arbeitsdefinition der International Holocaust Remembrance Alliance (IHRA) nennt unter ihren kontextabhängigen Beispielen auch die Anwendung von Maßstäben auf Israel, die von anderen demokratischen Staaten nicht verlangt werden. Die Jerusalemer Erklärung zum Antisemitismus (2021) betont dagegen, dass übermäßige oder als ungleich wahrgenommene Kritik nicht schon für sich genommen antisemitisch ist.
 
-Warum nehmen wir bestimmtes Unrecht wahr, während anderes weitgehend außerhalb unserer Aufmerksamkeit bleibt?
+Mich interessiert an dieser unterschiedlichen Akzentsetzung eine Frage, die auch ich mir stellen muss: Beurteile ich tatsächlich eine konkrete Handlung, oder beeinflusst die Zugehörigkeit des Handelnden bereits mein Urteil? Die Konzentration auf einen Konflikt beweist für sich allein noch keine Judenfeindschaft. Sie entbindet mich aber auch nicht von dieser Prüfung.
 
-### Die Grenzen der Aufmerksamkeit
+### Beirut – meine erste Erklärung
 
-Kein Mensch kann das gesamte Leid der Welt gleichzeitig wahrnehmen. Was uns erreicht, hängt unter anderem davon ab, wo wir leben, welche Nachrichten wir sehen, welche Sprachen wir verstehen, welche Menschen uns nahestehen und welche Erfahrungen wir selbst gemacht haben.
+Am 20. Dezember 2026 wurde von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bestrebungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
 
-Auch mein vorheriger Essay hat eine solche Vorgeschichte. Ich sah Bilder aus dem Gazastreifen und las eine Meldung über die politische Auseinandersetzung in Israel. Beide erinnerten mich an Erzählungen aus der Bibel. Daraus entstand ein Text.
+Als ich darauf aufmerksam gemacht wurde, erschien mir die Nachricht erschreckend. Zugleich hatte ich schnell eine mögliche Erklärung zur Hand: Die Politik Israels und der USA könnte dazu beigetragen haben, die Angst der Demonstrierenden zu verstärken.
 
-Dass ich über Israel schrieb, bedeutet nicht, dass andere Konflikte weniger bedeutsam wären.
+Ich wusste jedoch nicht, was den Menschen dort gesagt worden war, wie sie die Lage einzeln einschätzten und warum sie sich an der Kundgebung beteiligten. Ich hatte die Verantwortung möglicher äußerer Einflüsse in den Vordergrund gerückt, bevor ich die Verantwortung der Handelnden selbst untersuchte.
 
-Doch warum findet gerade Israel in Deutschland so viel Aufmerksamkeit? Dafür gibt es verschiedene mögliche Gründe. Unsere Geschichte, insbesondere die Verantwortung Deutschlands für die Schoah, verbindet uns auf besondere Weise mit Israel. Hinzu kommen die politischen Beziehungen, die Unterstützung durch westliche Staaten, die Bilder vom Leid der Zivilbevölkerung und die unterschiedliche Zugänglichkeit von Konflikten für die Medien. Auch die Frage, welche Verantwortung aus Entscheidungen der eigenen Regierung entsteht, kann bestimmen, welches Geschehen uns besonders beschäftigt.
+Hier trifft mich meine eigene Frage. Wenn mir jemand angesichts der Zerstörung in Gaza zunächst nur die Angst der israelischen Bevölkerung als Erklärung für das Handeln ihrer Regierung anbietet, frage ich nach deren Entscheidungen und nach ihrer Verantwortung. Warum hatte ich in Beirut so schnell den Blick auf die Politik anderer gelenkt, statt ebenso nach den Entscheidungen derjenigen zu fragen, die eine bewaffnete Organisation unterstützen?
 
-Das erklärt nicht jede Form der Empörung und lässt sich nicht auf alle Menschen verallgemeinern. Die Frage nach der Auswahl eines Themas kann berechtigterweise auf einen blinden Fleck aufmerksam machen. Sie kann aber auch dazu dienen, einer konkreten Frage nach Unrecht auszuweichen. Der Hinweis auf ein anderes Unrecht beantwortet noch nicht die Frage, ob das gerade benannte Unrecht besteht.
+Die Angst vor Angriffen kann real sein. Das macht eine Unterstützung von Gewalt nicht automatisch gerechtfertigt. Und auch die Entscheidung der libanesischen Regierung, bewaffnete Gruppen staatlicher Kontrolle unterstellen zu wollen, muss als eigenständige politische Position wahrgenommen werden. In Libanon leben Menschen mit unterschiedlichen Interessen und Vorstellungen von Sicherheit; die Demonstration spricht nicht für sie alle.
 
-Wie begrenzt unsere Aufmerksamkeit ist, wird schon beim Blick auf andere Konflikte derselben Zeit deutlich.
+Ich hätte mit einer Frage beginnen sollen, nicht mit einer Erklärung.
 
-Im Sudan kehren Familien nach ihrer Flucht in ihre Herkunftsorte zurück und finden dort zerstörte Häuser vor. Am 6. November 2026 warnten das UN-Flüchtlingshilfswerk UNHCR und die Internationale Organisation für Migration (IOM) davor, dass Menschen infolge des Krieges und fehlender Hilfsgelder ihre Notunterkünfte verlieren könnten. Was bedeutet es für eine Familie, nach Hause zurückkehren zu können und doch kein Zuhause mehr vorzufinden?
+### Sudan – warum habe ich nicht darüber geschrieben?
 
-Diese Frage hat für mich nicht weniger Bedeutung als die Frage nach den Menschen, deren Häuser im Gazastreifen zerstört wurden. Die Konflikte sind verschieden. Das Bedürfnis nach einem Ort, an dem Menschen wieder leben können, ist ihnen gemeinsam.
+Seit April 2023 wird im Sudan Krieg geführt, insbesondere zwischen den sudanesischen Streitkräften und den Rapid Support Forces. Die unabhängige UN-Untersuchungsmission dokumentierte im Jahr 2026 erneut schwere Gefahren für die Zivilbevölkerung, die von den Kriegsparteien und von Repression ausgehen.
 
-Wir dürfen von einem Menschen, der auf ein bestimmtes Unrecht aufmerksam macht, nicht verlangen, dass er zugleich über jedes andere Unrecht der Welt spricht. Wer einer leidenden Person hilft, handelt nicht schon deshalb ungerecht, weil er nicht allen anderen helfen kann.
+Am 6. November 2026 warnten UNHCR und IOM vor einem Mangel an Notunterkünften. Auch Familien, die in ihre Herkunftsorte zurückkehren, finden dort zerstörte Häuser und Gemeinschaften vor.
 
-Die Begrenztheit unserer Aufmerksamkeit ist zunächst eine menschliche Bedingung.
+Einen entsprechenden Essay über den Sudan habe ich damals nicht geschrieben.
 
-Problematisch wird sie dort, wo wir aus der Begrenztheit unserer Wahrnehmung eine Begrenztheit unserer moralischen Maßstäbe machen.
+Warum nicht?
+
+Bei Israel kann ich den Anlass meines Schreibens benennen. Bilder aus Gaza und eine Nachricht über den politischen Machtwechsel erinnerten mich an Geschichten aus der Bibel. Beim Sudan kann ich keinen vergleichbaren Ausgangspunkt benennen. Ich weiß nicht, welche Nachrichten an mir vorbeigegangen sind oder welche ich zwar wahrgenommen, aber nicht weiterverfolgt habe.
+
+Das Vertraute hat mich zum Nachdenken gebracht. Ob mir das weniger Vertraute deshalb ferner geblieben ist, muss ich mich fragen.
+
+Im Sudan organisieren Menschen zugleich selbst Hilfe. In den sogenannten Emergency Response Rooms versorgen Freiwillige andere mit Nahrung und medizinischer Hilfe, betreiben Gemeinschaftsküchen und unterstützen Betroffene des Krieges. Diese Menschen sind nicht allein Opfer, über deren Schicksal ich aus der Ferne nachdenken kann. Sie handeln unter Bedingungen, über die ich viel zu wenig weiß.
+
+Wenn ich den Sudan nur erwähne, um zu zeigen, dass mir auch anderes Unrecht wichtig ist, habe ich noch nicht viel verändert. Ich muss bereit sein, etwas über das Land und seine Menschen zu erfahren, auch ohne einen Bezug zu meinen bisherigen Gedanken zu finden.
 
 ### Derselbe Maßstab, verschiedene Urteile
 
-Ob wir eine Handlung für richtig oder falsch halten, sollte nicht allein davon abhängen, wer sie begeht.
+Kein Mensch kann das gesamte Leid der Welt gleichzeitig wahrnehmen. Dass ich über ein Unrecht schreibe, verpflichtet mich nicht, zugleich über jedes andere zu schreiben. Der Verweis auf anderes Unrecht beantwortet auch nicht die Frage, ob das gerade benannte Unrecht besteht.
 
-Doch wie reagieren wir, wenn ein Mensch, dessen politische Überzeugung wir teilen, etwas tut, das wir bei seinem Gegner verurteilen würden?
+Problematisch wird die Begrenzung unserer Aufmerksamkeit dort, wo sie zur Begrenzung unserer moralischen Maßstäbe führt.
 
-Suchen wir plötzlich nach Erklärungen, die wir dem anderen nicht zugestehen?
+Für mich bedeutet das, die absichtliche Gewalt gegen Unbeteiligte unabhängig davon zu verurteilen, ob sie durch Angehörige einer bewaffneten Gruppe oder durch staatliche Kräfte ausgeübt wird. Die Verantwortung für konkrete Taten und Entscheidungen bleibt dabei verschieden. Sie hängt unter anderem von Wissen, Macht, Entscheidungsbefugnissen und tatsächlichen Handlungsmöglichkeiten ab. Gleiche menschliche Würde setzt einen gemeinsamen Maßstab, nicht identische Verantwortlichkeiten.
 
-Oder erkennen wir eine reale Bedrohung nur dann als solche an, wenn sie diejenigen trifft, denen wir uns verbunden fühlen?
+Jüdinnen und Juden dürfen nicht kollektiv für das Handeln der israelischen Regierung verantwortlich gemacht werden. Palästinenser, Libanesen und Muslime ebenso wenig für das Handeln der Hamas oder der Hisbollah. Und aus der Neugier auf die Ursachen eines Handelns folgt keine Rechtfertigung.
 
-Die Kritik an Entscheidungen einer israelischen Regierung ist nicht an sich antisemitisch. Sie kann jedoch in antisemitische Denkmuster übergehen, wenn Juden kollektiv verantwortlich gemacht oder ihnen Rechte abgesprochen werden, die wir anderen zugestehen. Ebenso wenig darf die Kritik an der Hamas oder der Hisbollah dazu führen, Palästinenser, Libanesen oder Muslime kollektiv unter Verdacht zu stellen.
-
-Ein gleicher moralischer Maßstab verlangt aber keine Gleichsetzung aller Beteiligten. Geschichte und Machtverhältnisse bleiben verschieden. Wer weitreichende Entscheidungen treffen kann, trägt eine andere Verantwortung als jemand, dessen Möglichkeiten durch Gewalt, Abhängigkeit oder Zwang eingeschränkt sind. Gleiche menschliche Würde bedeutet nicht gleiche Verantwortung.
-
-Derselbe Maßstab kann deshalb zu unterschiedlichen Urteilen führen. Er verlangt zugleich, auch die Gewalt und die Friedensbemühungen jener wahrzunehmen, deren Geschichte nicht im Mittelpunkt meiner ursprünglichen Frage stand. Wer Israel kritisiert, muss sich der Frage nach Antisemitismus stellen können; wer auf Antisemitismus aufmerksam macht, sollte daraus nicht ohne Prüfung ein Urteil über die Motive eines konkreten Menschen ableiten. Dasselbe gilt für pauschale Urteile über Amerikaner oder über Menschen anderer Herkunft.
-
-### Das Leid der anderen
-
-In meinem Essay über Israel hatte mich besonders die Geschichte Dinas beschäftigt (1. Mose 34). Das an ihr begangene Unrecht wird benannt, doch die Erzählung wendet sich vor allem den Verhandlungen und der Vergeltung der Männer zu. Andere sprechen über Dina und handeln in ihrem Namen. Was sie selbst erlebt und gewollt hat, erfahren wir nicht aus ihrem Mund.
-
-Auch unsere gegenwärtigen Auseinandersetzungen lassen mich an diese Leerstelle denken.
-
-Ein israelischer Mensch, der einen Angehörigen verloren hat, ist nicht allein durch die Politik seiner Regierung zu verstehen. Ein palästinensischer Mensch, der seine Heimat verloren hat, ist nicht allein durch die Handlungen der Hamas zu verstehen. Und ein Mensch, der im Libanon lebt, ist nicht notwendig durch seine Haltung zur Hisbollah zu beschreiben.
-
-Sie alle besitzen eine eigene Geschichte, die über ihre Zugehörigkeit hinausgeht.
-
-Das Leid eines Menschen wird nicht geringer, wenn es dem politischen Weltbild eines anderen widerspricht.
-
-Auch mein Mitleid ist nicht bereits der Beweis dafür, dass ich den Menschen verstanden habe, mit dem ich mitleide. Auch im Mitleid muss ich prüfen, was ich zu erkennen glaube.
-
-### Das Hören der Gegenstimme
-
-Als Musiker weiß ich, dass ich beim Hören einer vielstimmigen Komposition meine Aufmerksamkeit einer einzelnen Stimme zuwenden kann. Was ich dann höre, ist wirklich Bestandteil des Werkes. Doch es ist nicht das ganze Werk.
-
-Eine Gesellschaft ist allerdings keine komponierte Fuge. Ihre Stimmen besitzen weder gleich viel Macht noch lassen sich ihre Konflikte notwendigerweise harmonisch auflösen.
-
-Mich interessiert auch beim Lesen das Nebeneinander von Geschichten, die sich nicht vollständig auseinander erklären lassen. Was ich gerade wahrnehme, steht neben anderem Geschehen, das möglicherweise zu wenig von meiner Aufmerksamkeit erhält.
-
-Wer gehört wird, hängt auch von Macht ab. Es genügt deshalb nicht, mich auf das zu beschränken, was mir ohnehin begegnet. Manchmal muss ich nach den Erfahrungen derjenigen fragen, die kaum die Möglichkeit haben, sich Gehör zu verschaffen. Je stärker meine Entscheidungen das Leben anderer Menschen beeinflussen, desto größer ist auch meine Verantwortung, mich um dieses Verstehen zu bemühen.
-
-Deshalb gehört zum Verstehen für mich auch die Bereitschaft, das eigene Nichtwissen anzunehmen. Ich darf wahrnehmen, was mich berührt, und zugleich offenlassen, was ich noch nicht verstanden habe. Die Gegenstimme muss meine Überzeugung nicht widerlegen. Aber sie kann sichtbar machen, wo diese Überzeugung zu wenig von der Wirklichkeit erfasst. Wenn ich eine Gesellschaft immer nur dort wahrnehme, wo sie versagt, kann mir auch entgehen, wie Menschen innerhalb dieser Gesellschaft um Veränderung ringen.
-
-Das bedeutet nicht, dass jede Behauptung gleichermaßen wahr wäre oder jedes Handeln gleichermaßen gerechtfertigt werden müsste.
-
-Verstehen ist nicht dasselbe wie Zustimmung. Eine mögliche Erklärung ist auch noch kein Beleg dafür, warum ein konkreter Mensch gehandelt hat. Diesem Unterschied gehe ich in [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) weiter nach.
+Auch mein Mitleid ist nicht bereits der Beweis dafür, dass ich den Menschen verstanden habe, mit dem ich mitleide.
 
 ### Wenn Empörung den Spielraum verengt
 
-Die Empörung über Unrecht kann Menschen dazu bewegen, hinzusehen und zu handeln. Sie hält auch die Erinnerung an Geschehenes wach. Doch sie kann auswählen, an welches Unrecht wir uns erinnern und wessen Erfahrungen in unserem gemeinsamen Gedächtnis kaum vorkommen. Wird diese Auswahl zum Zeichen unserer Zugehörigkeit, kann Empörung vor allem dazu dienen, uns zu versichern, auf der richtigen Seite zu stehen.
+Empörung kann uns zum Handeln bewegen und die Erinnerung an Unrecht wachhalten. Sie kann aber auch zum Zeichen werden, mit dem wir uns unserer Zugehörigkeit versichern.
 
-Mich interessiert deshalb nicht allein die gute Absicht, sondern auch, welche Möglichkeiten das eigene Handeln anderen Menschen eröffnet oder nimmt.
-
-Wenn meine Empörung dazu führt, dass ich andere nur noch als Angehörige einer gegnerischen Gruppe wahrnehme, kann sie deren Möglichkeiten einschränken. Wenn sie mich dagegen dazu bewegt, konkretes Unrecht zu benennen und die Würde der Betroffenen zu achten, kann sie zur Wiedergewinnung von Spielraum beitragen.
-
-Auch wer gegen Unrecht eintritt, kann in seinem eigenen Handeln neues Unrecht hervorbringen.
-
-Die Frage nach der Gerechtigkeit richtet sich daher nicht nur an diejenigen, über die ich mich empöre. Sie richtet sich ebenso an mich.
-
-Nicht allein unsere Empörung, auch ihr Ausbleiben verdient Aufmerksamkeit. Dabei darf ich fehlende Empörung nicht mit Zustimmung verwechseln. Doch wenn sich durch Gewöhnung oder Zugehörigkeit nicht mehr nur meine Aufmerksamkeit, sondern auch mein Urteil über ein Unrecht verändert, stellt sich eine weitere Frage. Ihr gehe ich in [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) nach.
+Wenn ich einen Menschen nur noch als Angehörigen einer gegnerischen Gruppe wahrnehme, kann ich selbst zu einer Entwicklung beitragen, die seine Möglichkeiten einschränkt. Entscheidend ist deshalb nicht allein meine Absicht, sondern auch, welche Folgen mein eigenes Reden und Handeln für andere Menschen haben.
 
 ### Was mich der Einwand lehrt
 
-Ich muss nicht jedes Unrecht gleichzeitig benennen, um eines benennen zu dürfen. Ich muss aber bereit sein, denselben Maßstab auch dort anzulegen, wo er meinen eigenen Überzeugungen widerspricht.
+Ich muss nicht jedes Unrecht gleichzeitig benennen, um eines benennen zu dürfen. Ich muss aber bereit sein, meinen Maßstab auch dort anzulegen, wo er den eigenen Überzeugungen widerspricht.
 
 Darin liegt für mich eine besondere Form der Mündigkeit: nicht der Verzicht auf moralisches Urteil, sondern die Bereitschaft, sich selbst nicht von ihm auszunehmen.
 
-**Gerechtigkeit beginnt nicht damit, dass wir uns über alles gleichermaßen empören. Sie beginnt damit, dass die Zugehörigkeit eines Menschen nicht darüber entscheidet, ob wir das Unrecht anerkennen, das ihm widerfahren ist.**
-
+**Gerechtigkeit beginnt nicht damit, dass wir uns über alles gleichermaßen empören. Sie beginnt damit, dass wir Unrecht anerkennen, unabhängig davon, wer es erleidet und wer es begeht.**
 
 ---
 
 ### Quellen und verwandte Texte
 
-- [Deutschlandfunk: Kundgebung in Beirut, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html)
-- [Auswärtiges Amt: Deutschland und Israel, 18.03.2026](https://www.auswaertiges-amt.de/de/service/laender/israel-node/bilateral-203806)
-- [UNHCR/IOM: Sudan, 06.11.2026](https://www.unhcr.org/uk/news/press-releases/unhcr-and-iom-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs)
-- [Genesis 34](https://www.bibleserver.com/LUT/1.Mose34) und [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md)
+- [IHRA: Arbeitsdefinition von Antisemitismus (2016)](https://holocaustremembrance.com/resources/arbeitsdefinition-antisemitismus); [Jerusalemer Erklärung zum Antisemitismus (2021), insbesondere Leitlinie 15](https://jerusalemdeclaration.org/); [RIAS, Jahresbericht 2025](https://www.report-antisemitism.de/bundesverband-rias/pressrelease/jahresbericht-2025/).
+- [Associated Press: Kundgebung in Beirut, 20.12.2026](https://apnews.com/article/1a1f0f8a5976e4c25bc5ad5976f13bb8); [Deutschlandfunk, 20.12.2026](https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html).
+- [IOM und UNHCR: Sudan, 06.11.2026](https://iom.int/news/iom-and-unhcr-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs-out?form=yemen); [UN-Untersuchungsmission Sudan, 28.10.2026](https://wapsphp.test.ohchr.un-icc.cloud/en/press-releases/2026/10/sudan-expanding-drone-warfare-and-severe-repression-el-obeid-put-civilians); [EUAA, Sudan Security Situation, Oktober 2026](https://www.ecoi.net/en/file/local/2146164/2026_10_EUAA_COI_Report_Sudan_Security_Situation.pdf), Abschnitt über die Emergency Response Rooms; [Emergency Response Rooms – eigene Darstellung](https://emergencyresponserooms.org/en/).
+- [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md), [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md), [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md).
 
-*Redaktioneller [Arbeitsapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md) separat; nicht Bestandteil der späteren Website-Fassung.*
+*Redaktioneller [Arbeitsapparat](08-die-versuchung-der-selektiven-empoerung-quellen.md) separat.*
