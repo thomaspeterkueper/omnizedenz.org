@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 20.12.2026  
-Fassung: 0.1 – ausgearbeiteter Essayentwurf, nicht freigegeben
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.2 – redaktioneller Entwurf, Autorfreigabe offen
 
 ### 1. Die Uhr und das Werden
 
@@ -22,15 +22,9 @@ Dass wir Zeit durch Prozesse messen, beweist noch nicht, dass die Prozesse die Z
 
 ### 2. Das Ganze besitzt kein Außen
 
-Mein Ausgangspunkt ist die Schöpfungsgeschichte vom Großen und Kleinen. In diesem Gedankenmodell ist das Ganze allumfassend. Seine Differenzierung bringt nichts hervor, das außerhalb seiner liegt; sie verändert seine eigene Gestalt.
+Die [gemeinsamen Grundlagen](00-omnizedenz-grundlagen.md) verstehen Unterschied und Beziehung als gleichursprünglich und Werden als ontologische Setzung. Eine erste Differenz lässt sich daraus nicht herleiten.
 
-Die ursprüngliche Vorstellung einer Einheit ohne Unterschiede ist ein gedanklicher Grenzfall, kein empirisch erschlossener Anfangszustand des Universums. Wenn sich in einem vollkommen unveränderlichen Zustand nichts unterscheidet, gibt es in ihm auch keine beobachtbare Folge von Veränderungen. Doch weder folgt daraus logisch, dass er sich differenzieren muss, noch, wie eine erste Differenz entstehen sollte.
-
-In der gegenwärtigen Omnizedenz entstehen Unterschied und Beziehung miteinander. Teile sind nicht zuerst isoliert und treten erst später in Beziehung. Sie sind unterscheidbare Positionen innerhalb eines relationalen Zusammenhangs.
-
-Das Ganze ist vollständig, aber nicht fertig. Vollständigkeit bezeichnet hier seine Reichweite, nicht die bereits abgeschlossene Verwirklichung aller Möglichkeiten. Prozessualität ist eine ontologische Setzung, keine aus Vollkommenheit bewiesene Notwendigkeit.
-
-Wenn ich von der Differenzierung des Ganzen spreche, benutze ich bereits eine zeitliche Sprache. Die Rede von einem ersten Geschehen darf daher nicht unbesehen ein zeitliches Vorher außerhalb der Wirklichkeit voraussetzen.
+Wenn von der Differenzierung des Ganzen die Rede ist, wird bereits zeitliche Sprache verwendet. Die Vorstellung eines ersten Geschehens darf daher nicht unbesehen ein zeitliches Vorher außerhalb der Wirklichkeit voraussetzen.
 
 ### 3. Drei Fragen nach der Zeit
 
@@ -74,6 +68,10 @@ Das Bild einer äußeren Uhr, nach der das Ganze wächst, wäre innerhalb meines
 
 In der eternalistischen Deutung der Raumzeit sind vergangene, gegenwärtige und zukünftige Ereignisse gleichermaßen wirklich. Veränderungen gibt es als Unterschiede entlang zeitlicher Relationen; es gibt nicht notwendig ein zusätzliches kosmisches Geschehen, in dem immer neue Ereignisse zur Wirklichkeit hinzukommen.
 
+C. W. Rietdijk und Hilary Putnam haben aus der Relativität der Gleichzeitigkeit ein starkes Argument für eine vierdimensionale Wirklichkeit formuliert. Wenn für einen Beobachter gleichzeitige Ereignisse gleichermaßen real sind, wenn diese Realität nicht vom Bezugssystem abhängt und wenn sich die so hergestellte Koexistenz transitiv verknüpfen lässt, können auch Ereignisse, die für einen anderen Beobachter zukünftig sind, als bereits real gelten. Ein universeller beweglicher Gegenwartsrand wäre dann nicht ohne zusätzliche Struktur zu begründen.
+
+Die Schlussfolgerung hängt allerdings an solchen ontologischen Zusatzannahmen: Gleichzeitigkeit ist nicht von sich aus ein Kriterium für Existenz. Howard Stein hat als Alternative eine lokale, an die kausale Ordnung gebundene Vorstellung des Gewordenseins diskutiert. Sie eröffnet keinen gemeinsamen Gegenwartsrand für räumlich getrennte Orte. Damit ist das Blockuniversum weder widerlegt noch seine Gegenposition bewiesen. Auch muss die Gleichwirklichkeit aller Ereignisse von der Frage unterschieden werden, ob Naturgesetze einen späteren Zustand aus früheren eindeutig bestimmen.
+
 Das wachsende Blockuniversum, mit dem C. D. Broad verbunden wird, nimmt dagegen an, dass Vergangenheit und Gegenwart bestehen, die Zukunft noch nicht. Es lässt sich als philosophischer Gesprächspartner für eine offene Zeit betrachten, begegnet aber insbesondere der Frage nach einem relativitätsverträglichen Begriff der Gegenwart.
 
 Beide Positionen sind ernst zu nehmen. Aus der Tatsache, dass Menschen durch Warnungen Katastrophen verhindern können, folgt allein keine der beiden Ontologien. Auch in einer deterministischen Beschreibung kann die Warnung eine Ursache des veränderten Handelns sein.
@@ -96,7 +94,9 @@ Das ist keine Behauptung, dass jede Erfahrung vollständig gespeichert oder reko
 
 In der Kontrakomologie habe ich die Frage nach der Zeit aus einem anderen Zugang entwickelt: aus dem Hören.
 
-Eine Fuge lässt mehrere Stimmen gleichzeitig erscheinen. Beim improvisatorischen Musizieren kann eine gemeinhin nicht vorab festgelegte Fortsetzung aus dem Zusammenspiel entstehen. In der Pause gehört der Nachklang zum musikalischen Geschehen. Eine Wendung am Ende lässt uns den Anfang anders verstehen.
+Ein konkretes Beispiel ist Bachs *Kunst der Fuge*, die in der Kontrakomologie als strukturelle Gleichzeitigkeit untersucht wird. Beim ersten Hören kann ich einer Linie folgen, beim nächsten einer anderen. Die Linien existieren nicht nacheinander, nur weil ich sie nacheinander wahrnehme. Das Gehörte verändert sich mit meiner Aufmerksamkeit; die Komposition wird dadurch nicht rückwirkend verändert.
+
+Beim improvisatorischen Musizieren kann eine gemeinhin nicht vorab festgelegte Fortsetzung aus dem Zusammenspiel entstehen. In der Pause gehört der Nachklang zum musikalischen Geschehen. Eine Wendung am Ende lässt uns den Anfang anders verstehen.
 
 Die Kontrakomologie beschreibt diese Formen unter anderem als strukturelle Gleichzeitigkeit, emergente Offenzeit, Resonanzzeit und retrospektive Zeitrichtung.
 
@@ -122,7 +122,7 @@ Beziehungen können Möglichkeiten entstehen lassen, die kein Mensch allein besi
 
 Auch dort muss nicht alles auf einen früheren Zustand zurückgesetzt werden, damit Neues möglich wird. Die Omnizedenz unterscheidet deshalb Regenerierbarkeit von Umkehrbarkeit.
 
-Zeit ist dabei auch eine Frage der Verantwortung. Eine Möglichkeit, die heute besteht, muss morgen nicht mehr bestehen. Wir können Bedingungen erhalten, unter denen diejenigen, die nach uns kommen, ihre eigene Zukunft gestalten.
+Wenn wir eigenständiges Werden anderer als Wert anerkennen, wird Zeit dabei auch eine Frage der Verantwortung. Eine Möglichkeit, die heute besteht, muss morgen nicht mehr bestehen. Wir können Bedingungen erhalten, unter denen diejenigen, die nach uns kommen, ihre eigene Zukunft gestalten.
 
 ### 11. Schluss
 
@@ -140,12 +140,5 @@ Was ich jedoch als philosophischen Ausgangspunkt festhalten möchte:
 
 ---
 
-### Quellen und Status
 
-- Omnizedenz: [Kanonstand 24.09.2026](../../src/content/archiv/kanonstand-relationale-prozessontologie-2026-09-24.md), [Abgleich 15.11.2026](../abgleich-2026-11-15-stand-und-offene-werkstatt.md), [Weltgenese 13.10.2026](../../src/content/archiv/arbeitsentwurf-weltgenese-spielraum-verantwortung-2026-10-13.md). Die älteren Kapitel zur Zeit sind historischer Ausgangspunkt, nicht abschließender Kanon.
-- [Kontrakomologische Zeitformen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/zeitformen.md), [Kontrakomologisches Lesen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/kontrakomologisch-lesen.md).
-- [Fluide Hermeneutik, Leitfaden 1.1](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/blob/main/manuskript/fluide-hermeneutik-leitfaden-v1-lektoriert.md).
-- Max-Planck-Institut für Gravitationsphysik, Einstein Online: [The relativity of space and time](https://www.einstein-online.info/en/relativity_space_time/).
-- Stanford Encyclopedia of Philosophy: [Time](https://plato.stanford.edu/entries/time/), [Being and Becoming in Modern Physics](https://plato.stanford.edu/entries/spacetime-bebecome/), [Thermodynamic Asymmetry in Time](https://plato.stanford.edu/entries/time-thermo/). Überblicksquellen am 20.12.2026 konsultiert; Primärliteratur und exakte Fundstellen für die Buchfassung noch prüfen.
-
-Die relationale Prozessontologie ist Ausgangssetzung, keine physikalische Theorie. Der Essay klärt verschiedene Begriffe von Zeitlosigkeit und Offenheit, entscheidet aber weder die Zeitontologie noch die Frage nach einer ersten Differenz. Keine Metazeit, kosmische Notwendigkeit oder physikalische Gültigkeit musikalischer Zeitformen vorausgesetzt.
+[Quellen und Redaktionsapparat](entwuerfe/04-zeit-redaktionsapparat.md)
