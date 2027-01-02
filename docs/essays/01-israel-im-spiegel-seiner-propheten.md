@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.8 – Vertiefungsfassung, nicht freigegeben
+Fassung: 0.9 – Vertiefungsfassung, nicht freigegeben
 
 ### Einleitung – Der Spiegel
 
@@ -108,17 +108,9 @@ Ein erlittenes Unrecht wird zum Ausgangspunkt neuen Unrechts, das Menschen triff
 
 Bemerkenswert ist, dass die Überlieferung die Spannung nicht durch eine einfache moralische Entscheidung auflöst. Jakob äußert zunächst Sorge um die Sicherheit seiner Familie; die Brüder rechtfertigen ihr Handeln mit dem Verweis auf Dina. Später verurteilt Jakob den Zorn und die Gewalttätigkeit Simeons und Levis (Genesis 49,5–7).
 
-Die abschließende Gegenfrage der Brüder in Genesis 34,31, ob ihre Schwester auf diese Weise behandelt werden dürfe, bleibt im Kapitel unbeantwortet. Das Unrecht an Dina wird im Text benannt; die moralische Auseinandersetzung über die Reaktion erhält jedoch mehr Raum als ihr eigenes Erleben.
+Die Gegenfrage der Brüder am Ende des Kapitels bleibt unbeantwortet (Genesis 34,31). Das Unrecht an ihrer Schwester wird zur Begründung der Vergeltung, doch die Erzählung selbst bewahrt keine Worte Dinas.
 
-Dina selbst erhält in Genesis 34 keine direkte Rede. Wir erfahren nicht, wie sie das Geschehen erlebt, wie sie über die Vergeltung denkt oder welche Zukunft sie sich wünschte. Das bedeutet nicht, dass sie keine eigene Haltung hatte. Es bedeutet, dass die Überlieferung sie uns nicht mitteilt.
-
-Eine mögliche Erklärung für diese Leerstelle liegt in patriarchalen Ordnungen, in denen männliche Verwandte die Ehre und Interessen einer Familie vertraten. Doch aus dem Text allein folgt weder, dass Dinas Gedanken allen gleichgültig waren, noch dass Frauen in sämtlichen damaligen Gesellschaften keine Stimme besaßen. Die Überlieferung selbst kennt auch Frauen, die sprechen und widersprechen. Vergleichbare Fragen stellen sich heute überall dort, wo Gewalt mit vermeintlicher Familienehre begründet wird. Das ist keine Eigenschaft einer bestimmten Religion; die jeweiligen sozialen und historischen Verhältnisse sind gesondert zu untersuchen.
-
-Die Gewalt an ihr wird erzählt; die Auseinandersetzung um die Vergeltung wird von anderen geführt. Das Leid eines Menschen darf jedoch nicht zum Besitz derjenigen werden, die in seinem Namen handeln.
-
-### 5.1 Die Stimmen, die fehlen
-
-Dinas eigene Worte sind nicht überliefert, und auch ihre Mutter Lea kommt im Kapitel nicht zu Wort. Erst in Vers 26 wird ausdrücklich erzählt, dass Dina aus Sichems Haus fortgebracht wird; ihre Haltung zu all dem erfahren wir nicht. Welche Stimmen eine Erzählung trägt, was sich aus ihrer Struktur erschließen lässt und was unserem Wissen entzogen bleibt, untersuche ich im eigenständigen Essay [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
+Die Gewalt an ihr wird erzählt; die Auseinandersetzung um die Vergeltung führen andere. Die methodische Frage, wie wir eine solche Leerstelle wahrnehmen können, ohne sie durch eigene Vorstellungen zu füllen, untersuche ich in [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md).
 
 ### 6. Sicherheit, Angst und Gerechtigkeit
 
@@ -136,15 +128,15 @@ Was mich an die Geschichte Sichems erinnerte, war die Frage nach den Grenzen ein
 
 Diese Erfahrungen sind historisch unterschiedlich. Sie dürfen weder miteinander verrechnet noch gegeneinander aufgehoben werden.
 
-Auch in diesem Essay sprechen weder Israelis noch Palästinenser selbst. Ich spreche über sie, nicht für sie. Ihre unterschiedlichen Stimmen, Erfahrungen und politischen Positionen lassen sich nicht durch meine Lektüre ersetzen.
-
 Deuteronomium 10,17–19 verbindet Gottes Zuwendung zu Schutzbedürftigen mit der Erinnerung Israels an das eigene Fremdsein in Ägypten. Die Erinnerung an erlittenes Leid kann folglich zur Grundlage einer Verantwortung für andere werden. Sie muss den Horizont nicht auf die eigene Gemeinschaft verengen.
 
 Auch die alten Propheten kannten die Suche nach politischer und militärischer Sicherheit. Jesaja setzt sich kritisch mit dem Vertrauen auf militärische Stärke und Bündnisse auseinander (Jesaja 30–31). Seine Worte lassen sich nicht unmittelbar in moderne Sicherheitspolitik übersetzen.
 
 Eine Gemeinschaft muss sich schützen dürfen. Doch auch notwendiger Schutz bleibt an moralische Grenzen gebunden. Unter realer Bedrohung sind Entscheidungen schwer; Verantwortung richtet sich auch nach Handlungsmöglichkeiten, Wissen und Macht. Die absichtliche Tötung Unbeteiligter, Entmenschlichung und die Vorstellung kollektiver Schuld werden durch die eigene Angst nicht gerechtfertigt.
 
-Wer Gewalt ausübt, unterstützt oder dazu aufruft, muss nach seinem eigenen Handeln beurteilt werden. Das gilt auch für Menschen außerhalb bewaffneter Organisationen, sofern ihre Beteiligung tatsächlich belegt ist. Weder Herkunft noch Religion beweisen eine Beteiligung. Zugleich kann das Handeln von Regierungen, Organisationen und öffentlichen Personen die Bedingungen verändern, unter denen andere Menschen entscheiden. Die Untersuchung solcher Wirkungen hebt die Verantwortung des Einzelnen nicht auf. Ebenso wenig macht die Eigenverantwortung die politischen Bedingungen bedeutungslos.
+Verantwortung für Gewalt richtet sich nach dem nachweisbaren Handeln der Beteiligten, nicht nach ihrer Herkunft oder Religion; für beide Seiten gilt derselbe Maßstab (vgl. [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md)).
+
+Auch Menschen, die die Bedingungen einer Entscheidung mitgestalten, können dafür Verantwortung tragen. Wie diese Verantwortung mit der Eigenverantwortung der Handelnden zusammenhängt, untersucht der Essay [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 Die moralische Verantwortung des Menschen beginnt nicht erst dort, wo seine Angst endet.
 
@@ -208,7 +200,7 @@ Das hebräische Verb schuv bezeichnet Umkehren und Zurückkehren; die jüdische 
 
 Hier begegnen sich Freiheit und Gnade. Gnade wäre dann nicht die Aufhebung der Mündigkeit, sondern eine ihrer Voraussetzungen.
 
-Die prophetische Überlieferung endet auch nicht bei der Anklage. Im Jesajabuch eröffnet der Aufruf zum Trost (Jesaja 40,1) einen anderen Horizont. Das Gewordene lässt sich nicht ungeschehen machen; dennoch kann nach der Erfahrung des Gerichts wieder Zukunft entstehen. Im Vokabular der Omnizedenz geht es nicht notwendig um die Wiederherstellung des früheren Zustands, sondern um die Regeneration eigenen Spielraums.
+Die prophetische Überlieferung endet auch nicht bei der Anklage. Im Jesajabuch eröffnet der Aufruf zum Trost (Jesaja 40,1) einen anderen Horizont. Das Gewordene lässt sich nicht ungeschehen machen; dennoch kann nach der Erfahrung des Gerichts wieder Zukunft entstehen. Es geht nicht notwendig um die Wiederherstellung des früheren Zustands, sondern darum, wieder eigenständig leben und handeln zu können.
 
 ### 10. Der Mensch vor dem Spiegel
 
@@ -218,7 +210,7 @@ Es gilt auch für diejenigen, die sich im Namen der Gerechtigkeit gegen das Hand
 
 Die entscheidende Frage lautet für mich deshalb nicht, ob sich einzelne Erzählungen des biblischen Israel in der Gegenwart wiederholen. Sie lautet, ob wir als Leserinnen und Leser, als Menschen in politischen Gemeinschaften und auch ich als Autor bereit sind, aus den darin dargestellten Konflikten zwischen Macht und Verantwortung, Angst und Gerechtigkeit, erlittenem Unrecht und Vergeltung zu lernen.
 
-Ich denke dabei auch an die Bilder vom Anfang und daran, was es mit uns macht, dass wir sie sehen und weiter zusehen. Die Frage nach den Stimmen, die fehlen, richtet sich deshalb auch an meine eigene Wahrnehmung.
+Ich denke dabei auch an die Bilder vom Anfang und daran, was es mit uns macht, dass wir sie sehen und weiter zusehen. Auch mein eigener Blick gehört in diesen Spiegel.
 
 Erwählung ist kein Freispruch. Sie ist ein Auftrag.
 
@@ -237,3 +229,5 @@ Genesis 17; 34; 49,5–7; Deuteronomium 7; 10; 17; 18; 20; 25; 1. Samuel 8; 15; 
 - [UN-Untersuchungskommission A/HRC/56/26](https://digitallibrary.un.org/record/4051243), [Zusammenfassung vom 12.06.2024](https://www.un.org/unispal/en/document/coi-war-crimes-isreal-hamas-gaza-12jun24); [Reuters, israelische Zurückweisung](https://www.reuters.com/world/middle-east/immense-scale-gaza-killings-amount-crime-against-humanity-un-inquiry-says-2024-06-12/).
 - [UNOSAT, Schadensanalyse 31.10.2025](https://www.un.org/unispal/en/document/unosat-gaza-strip-damage-assessment-31oct25).
 - [UN: Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [USHMM: Antisemitismus](https://encyclopedia.ushmm.org/content/en/article/antisemitism?series=121).
+
+[Redaktioneller Prüfapparat](entwuerfe/01-israel-redaktionsapparat.md).
