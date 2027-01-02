@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.4 – Essayentwurf, nicht freigegeben
+Fassung: 0.5 – Essayentwurf, nicht freigegeben
 
 ### 1. Dina und Lea
 
@@ -14,7 +14,7 @@ In einer Geschichte kann ein Mensch im Mittelpunkt stehen, ohne dass seine eigen
 
 Das vierunddreißigste Kapitel der Genesis beginnt mit einer Bewegung Dinas. Sie geht hinaus, um die Frauen des Landes zu sehen. Dabei wird sie zuerst als Tochter Leas vorgestellt, die diese Jakob geboren hat (Genesis 34,1).
 
-Noch bevor die Männer über sie sprechen und in ihrem Namen handeln, tut Dina etwas aus eigener Initiative. Sie sucht offenbar die Begegnung mit anderen Frauen. Was sie von ihnen erfahren wollte, wissen wir nicht. Doch es ist die einzige in diesem Kapitel ausdrücklich erzählte Handlung, in der Dina selbst als Handelnde auftritt.
+Noch bevor die Männer über sie sprechen und in ihrem Namen handeln, tut Dina etwas aus eigener Initiative. Ihr Hinausgehen richtet sich auf die Begegnung mit den Frauen des Landes. Was sie von ihnen erfahren wollte, wissen wir nicht. Doch es ist die einzige in diesem Kapitel ausdrücklich erzählte Handlung, in der Dina selbst als Handelnde auftritt.
 
 Dann erzählt die Schrift von der sexuellen Gewalt, die ihr Sichem antut. Wir erfahren, was Sichem seinem Vater sagt, was Jakob erfährt, wie seine Söhne verhandeln und wie sie ihre Vergeltung rechtfertigen.
 
@@ -112,7 +112,7 @@ Tamar erinnert mich daran, dass selbst eine erhaltene Stimme nicht schon deshalb
 
 Vielleicht ist eine Geschichte nicht schon deshalb verstanden, weil wir wissen, wie sie ausgegangen ist.
 
-Wenn eine Erzählung mit dem selbstbestimmten Hinausgehen einer Frau beginnt und später fast nur noch die Entscheidungen anderer über diese Frau überliefert, dann lässt sich etwas von der Grenze unseres Wissens erkennen.
+Wenn eine Erzählung mit dem Hinausgehen einer Frau aus eigener Initiative beginnt und später fast nur noch die Entscheidungen anderer über diese Frau überliefert, dann lässt sich etwas von der Grenze unseres Wissens erkennen.
 
 Vielleicht müssen wir auch fragen, wessen Geschichte wir kennen und wessen Geschichte sich darin nicht mehr finden lässt.
 
@@ -134,3 +134,5 @@ Aber wir können lernen, in der Gegenwart anders zuzuhören.
 - [Reuters, Gisèle Pelicots Entscheidung für die Öffentlichkeit, 19.12.2024](https://www.reuters.com/world/europe/verdict-due-gisele-pelicot-rape-case-that-horrified-world-2024-12-19/).
 - [Kontrakomologisch lesen](https://github.com/thomaspeterkueper/thomas-kueper.de/blob/main/src/content/kontrakomologie/kontrakomologisch-lesen.md), [Fluide Hermeneutik – Praxisleitfaden 2.1](https://github.com/thomaspeterkueper/fluide-hermeneutics.org/blob/main/manuskript/fluide-hermeneutik-praxisleitfaden-v2-lektoriert.md).
 - [Israel im Spiegel seiner eigenen Propheten](01-israel-im-spiegel-seiner-propheten.md), [Das Gedächtnis des Werdens](03-das-gedaechtnis-des-werdens.md).
+
+[Redaktioneller Prüfapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md).
