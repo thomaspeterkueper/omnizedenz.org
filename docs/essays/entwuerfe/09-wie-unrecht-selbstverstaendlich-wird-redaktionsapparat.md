@@ -4,7 +4,7 @@ Thomas Peter Küper – Arbeitsapparat
 
 Entstanden: 02.01.2027  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.1 – zur Autorenfassung 0.3
+Fassung: 0.2 – zur Autorenfassung 0.4
 
 [Lesefassung](../09-wie-unrecht-selbstverstaendlich-wird.md)
 
@@ -29,3 +29,6 @@ Abgleich 22.12.2026: [OMNI-Kanonstand, §§ 6–9](../../src/content/archiv/kano
 ## Abgleich 02.01.2027
 
 OMNI-Kanon §§ 6–9, Praxisleitfaden Fluide Hermeneutik, Kontrakomologie-Lesegrundlagen und KG-0017 sowie Resonanzethik Mitleid/Spielraum erneut abgerufen. Wahrnehmung vor Zuschreibung, Wirkung statt bloßer Absicht, abgestufte Verantwortungsfähigkeit und Schutz gemeinsamer Spielräume bleiben erhalten. Keine Aussage über private Einstellungen allein aus beobachtetem Schweigen.
+
+
+02.01.2027: Vertiefung der Verantwortungsfrage nach XII verlagert; IX behält zwei Sätze sowie Alis eigenständige Beobachtung zur Abwertung der Zugehörigkeit und die drei Bedingungen der Veränderung. Frühere Fassung 0.3 bleibt über Git erhalten.
