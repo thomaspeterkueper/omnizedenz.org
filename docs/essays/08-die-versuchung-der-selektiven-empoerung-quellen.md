@@ -4,7 +4,7 @@
 
 Entstanden: 21.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.2 – zur Autorenfassung 0.6
+Fassung: 0.3 – zur Autorenfassung 0.7
 
 [Zum Essay](08-die-versuchung-der-selektiven-empoerung.md)
 
@@ -30,3 +30,6 @@ Privater Gesprächsanlass bewusst anonymisiert. Vor einer Veröffentlichung: Aut
 - Beirut: Die Selbstprüfung beruht auf dem vom Autor bereitgestellten Gesprächsverlauf. Der private Wortlaut und personenbezogene Daten werden nicht in die Ablage übernommen. Die erste Erklärung war eine Vermutung, keine nachgewiesene Ursache. Keine Teilnehmerzahl in der Lesefassung.
 - Sudan: [IOM/UNHCR, 06.11.2026](https://iom.int/news/iom-and-unhcr-warn-millions-sudan-risk-losing-emergency-shelter-funding-runs-out?form=yemen); [UN-Untersuchungsmission, Oktober 2026](https://wapsphp.test.ohchr.un-icc.cloud/en/press-releases/2026/10/sudan-expanding-drone-warfare-and-severe-repression-el-obeid-put-civilians); [EUAA, Sudan Security Situation, Oktober 2026](https://www.ecoi.net/en/file/local/2146164/2026_10_EUAA_COI_Report_Sudan_Security_Situation.pdf), relevante Passage zu Emergency Response Rooms; [Emergency Response Rooms](https://emergencyresponserooms.org/en/), Selbstdarstellung. Keine erfundene Einzelgeschichte. Die Quellen stützen die Lage und lokale Selbsthilfe, nicht die persönlichen Gründe für die Themenauswahl des Autors.
 - Redaktionell: Dina und Fuge bleiben in Essay VII; VIII konzentriert sich auf Beirut und Sudan. Die vorgeschlagenen Ich-Aussagen zur Selbstprüfung sind vor Freigabe vom Autor zu prüfen. Kein neuer Kanon, keine Website-Veröffentlichung.
+
+
+02.01.2027, redaktioneller Abgleich: Vollständige anonymisierte Schilderung des Gesprächsanlasses nun in Essay XII. VIII behält seine eigenständige Selbstprüfung und Sudan-Perspektive. Keine Änderung der zugrunde liegenden Gesprächsfakten; keine private Korrespondenz abgelegt.
