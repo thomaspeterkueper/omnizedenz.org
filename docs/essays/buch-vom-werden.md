@@ -6,7 +6,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.17 – Buchkonzept und Manuskriptregister (Arbeitstitel)
+Fassung: 0.18 – Buchkonzept und Manuskriptregister (Arbeitstitel)
 
 Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängende Buchfassung. Dieses Register führt die bestehenden Kapiteltexte zusammen, ohne sie zu duplizieren oder ihren derzeitigen Bearbeitungsstand als Druckfassung auszugeben.
 
@@ -15,11 +15,11 @@ Die ausführlichen Essays bilden die Arbeitsgrundlage für eine zusammenhängend
 | Teil | Kapitel | Manuskript |
 |---|---|---|
 | I – Ursprung | Warum Gott erschuf – die Schöpfungsgeschichte vom Großen und Kleinen | [Gliederung 0.1](entwuerfe/06-schoepfung-und-liebe.md) |
-| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.7](01-israel-im-spiegel-seiner-propheten.md) |
+| II – Verantwortung | Israel im Spiegel seiner eigenen Propheten | [Arbeitsfassung 0.8](01-israel-im-spiegel-seiner-propheten.md) |
 | III – Zukunft | Prophetie – Die Zukunft, die nicht eintreten muss | [Arbeitsfassung 0.5](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) |
 | IV – Vergangenheit | Das Gedächtnis des Werdens | [Arbeitsfassung 0.5](03-das-gedaechtnis-des-werdens.md) |
 | V – Zeit | Die Zeit des Werdens | [Essayentwurf 0.1](04-die-zeit-des-werdens.md) |
-| VI – Verstehen | Die Stimmen, die fehlen | [Essayentwurf 0.3](07-die-stimmen-die-fehlen.md) |
+| VI – Verstehen | Die Stimmen, die fehlen | [Essayentwurf 0.4](07-die-stimmen-die-fehlen.md) |
 | VII – Ethik | Die Ethik des Werdens | [Gliederung 0.1](entwuerfe/05-die-ethik-des-werdens.md) |
 
 Die drei aktualisierten Vertiefungsfassungen verbinden die Verantwortung für Spielräume, die Nichtverwirklichung einer möglichen Zukunft und die Erinnerung an die Bedingungen ihres Ausbleibens. Die Anwendung von Fluider Hermeneutik und kontrakomologischem Lesen in Kapitel II verweist auf die eigenständige methodische Vertiefung in Kapitel VI. Die bisherige Autorenfassung 0.6 bleibt separat; der [überarbeitete kurze Entwurf 0.7](entwuerfe/01-israel-autorenfassung-0.7.md) wartet auf Freigabe und ersetzt die veröffentlichte Fassung nicht.
@@ -47,6 +47,8 @@ Die neuen Essays [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-mach
 [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.2) erweitert die Anwendungsreihe um die mögliche gegenseitige Beeinflussung von Großmächten und die Erosion gemeinsamer Regeln. Keine neue verbindliche Kapitelreihenfolge.
 
 Die überarbeitete Israel-Vertiefung 0.7 trennt die Lesefassung vom [Redaktionsapparat](entwuerfe/01-israel-redaktionsapparat.md). Die Frage nach Gottes Reue (1 Sam 15) ist für eine spätere Vertiefung des Prophetie-Essays vorgemerkt. Die kurze Autorenfassung 0.7 bleibt bis zum gesonderten Abgleich unverändert.
+
+Essay VII 0.4 führt die Methode an Genesis 34 und 2 Samuel 13 vor, einschließlich der Rezeptionsgeschichte. Die Israel-Langfassung 0.8 verweist knapp darauf; die ausführliche Methode steht in Kapitel VI. [Redaktionsapparat VII](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md).
 
 ## Drei redaktionelle Fassungen
 
