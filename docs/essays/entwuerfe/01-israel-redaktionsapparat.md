@@ -4,9 +4,9 @@ Thomas Peter Küper – Essaywerkstatt
 
 Entstanden: 02.01.2027  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.1 – Arbeitsnotizen, nicht zur Veröffentlichung
+Fassung: 0.2 – Arbeitsnotizen, nicht zur Veröffentlichung
 
-Bezug: [Vertiefungsfassung 0.7](../01-israel-im-spiegel-seiner-propheten.md). Frühere Fassung 0.6 bleibt in Git erhalten.
+Bezug: [Vertiefungsfassung 0.9](../01-israel-im-spiegel-seiner-propheten.md). Frühere Fassung 0.6 bleibt in Git erhalten.
 
 ## Rückmeldung und Bearbeitung
 
@@ -33,3 +33,8 @@ Neu hinzugekommene Bezüge zu Genesis 34, 1. Samuel 24, Deuteronomium 10 und 17,
 ## Weiterarbeit
 
 [Netanjahu-Recherche](netanjahu-kriegsbegruendungen-recherche.md), [Gegenrecherche](hamas-hisbollah-kriegsbegruendungen-recherche.md), [Essay VII](../07-die-stimmen-die-fehlen.md), [Prophetie](../02-prophetie-die-zukunft-die-nicht-eintreten-muss.md). Theologische Frage nach göttlicher Beständigkeit und antwortender Beziehung für die Prophetie-Vertiefung vormerken. Keine Kanonänderung. Vor Veröffentlichung vollständige Prüfung der Originaltexte und der verwendeten Literatur, insbesondere Heschel, sowie Autorfreigabe.
+
+
+## Arbeitsteilung 02.01.2027
+
+Dina und der familiäre Ehrbezug aus 0.8 gekürzt bzw. zurückgestellt. Vollständige Fassung 0.8 bleibt im Git-Verlauf erhalten. Die methodische Untersuchung liegt in VII, Verantwortung für Bedingungen in XII, kollektive Zuschreibung in VIII. Sichem und die Instrumentalisierung des Bundeszeichens, das moralische Urteil zur Vergeltung, die Quellen zu Gaza und die theologische Spannung in 1 Sam 15 bleiben erhalten. Die kurze Entwurfsfassung 0.7 und Website sind noch nicht abgeglichen; keine Veröffentlichung.
