@@ -4,7 +4,7 @@ Thomas Peter Küper – Essaywerkstatt
 
 Entstanden: 02.01.2027  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.1 – redaktioneller Arbeitsplan, keine Publikationsfreigabe
+Fassung: 0.2 – redaktioneller Arbeitsplan, keine Publikationsfreigabe
 
 Grundlage: Leserkommentar vom 02.01.2027 und Abgleich mit den tatsächlich gespeicherten Lang- und Arbeitsfassungen im Branch `essays/2026-12-20-werden`. Geltungsbereich: I, VII, VIII, IX, 10, 11, 12 (ursprüngliche Dateinummern, nicht die laufende Zyklusnummerierung). II, III und alle übrigen Texte sind in diesem Durchgang nicht systematisch überprüft.
 
@@ -52,7 +52,7 @@ Die Kürzungen betreffen die Wiederholung der Argumentation, nicht die notwendig
 3. I entlasten und die Langfassung bei 0.9 sichern; Kurzfassung vor späterer Freigabe gesondert abgleichen.
 4. IX und VIII entlasten (0.4 bzw. 0.8).
 5. XI gemeinsam mit dem Autor erzählen und X separat vertiefen; nicht auf eine schnelle Publikation drängen.
-6. In einem späteren Durchgang II, III und die übrigen Texte prüfen, jedoch nicht stillschweigend den Umfang dieses Arbeitsplans ausweiten.
+6. II, III und IV sind ausdrücklich im zweiten Durchgang ergänzt (siehe Abschnitt 6); übrige Texte noch nicht vollständig geprüft.
 
 ## 5. Freigabekriterien
 
@@ -65,3 +65,18 @@ Die Kürzungen betreffen die Wiederholung der Argumentation, nicht die notwendig
 Abgleich 02.01.2027: OMNI-Kanon (relationale Prozessontologie), Fluide Hermeneutik, Kontrakomologie (KG-0017 und Lesegrundlagen), Resonanzethik (Mitleid und Spielraum) erneut konsultiert. Keine Kanonänderung. Der Arbeitsplan dient der Redaktion, nicht als neues philosophisches System.
 
 [Zyklusregister](zyklus-macht-erinnerung-verantwortung.md) · [Buchwerkstatt](buch-vom-werden.md).
+
+## 6. Zweiter Durchgang – Grundlagen und persönliche Themen (02.01.2027)
+
+| Text | Eigene Aufgabe | Arbeitsstand |
+|---|---|---|
+| [Grundlagen](00-omnizedenz-grundlagen.md) | Ursprungserzählung vs. gegenwärtiger Kanon; Theodizee offen, Ethik eigenständig | 0.1 |
+| [IV](04-die-zeit-des-werdens.md) | Relativität, Zeitlosigkeit, Werden; Bach als eigenes Bild | 0.2 |
+| [III](03-das-gedaechtnis-des-werdens.md) | Tatsache, Wirkung, Zugänglichkeit; gewesener Brief | 0.6 |
+| [II](02-prophetie-die-zukunft-die-nicht-eintreten-muss.md) | Warnung, auch ohne ontologische Offenheit; Keïla und Jona | 0.6 |
+
+Buchlesefolge als Vorschlag: Grundlagen → IV → III → II → I. Keine Umnummerierung der Essays. Redaktionsapparate und ausgelagerte Abschnitte siehe Register. Die alte Notwendigkeitsformel gehört in den Apparat. Keine Entscheidung über Theodizee, Panentheismus oder Zeitontologie behauptet.
+
+Offen: Primärtexte und Seitenangaben zu Plotin, Zimzum, Molina, Frankl, Rietdijk/Putnam/Stein; genaue Bibelstellenprüfung, persönliche Autorstimme. Kein Ersatz der kanonischen Dokumente. Die Ethik muss auch unabhängig von der Ontologie diskutierbar sein.
+
+Neue Entwürfe: [Raum lassen – und dennoch da sein](entwuerfe/raum-lassen-gegenueber-sein.md) und [Einer Stimme Raum geben](entwuerfe/einer-stimme-raum-geben.md). Keine autobiografischen Tatsachen hinzuerfinden. Die persönlichen Erfahrungen und literarischen Beispiele wählt der Autor selbst. Die beiden Themen stehen neben den ausgegliederten Gedächtnistexten, nicht als bereits beschlossene neue Kapitel.
