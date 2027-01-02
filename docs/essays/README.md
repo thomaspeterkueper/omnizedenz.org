@@ -3,8 +3,8 @@
 Thomas Peter Küper
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 30.12.2026  
-Fassung: 0.14 (Arbeitsregister)
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.15 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -38,11 +38,13 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 ## Eigenständiger Essayzyklus
 
-[Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md): dreizehn politische, historische und hermeneutische Essays ausgehend vom Israel-Essay. Der Grundlagenzyklus bleibt separat. Neue Ergänzungen vom 29.12.2026 sind in den sechs vorhandenen Texten eingearbeitet; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) ist als Autorenentwurf 0.1 neu hinzugekommen. Keine Freigabe und keine Veröffentlichung.
+[Macht, Erinnerung und Verantwortung](zyklus-macht-erinnerung-verantwortung.md): vierzehn politische, historische und hermeneutische Essays ausgehend vom Israel-Essay. Der Grundlagenzyklus bleibt separat. Neue Ergänzungen vom 29.12.2026 sind in den sechs vorhandenen Texten eingearbeitet; [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) ist als Autorenentwurf 0.1 neu hinzugekommen. Keine Freigabe und keine Veröffentlichung.
 
 29.12.2026 (Nachtrag): [Kuba im Schatten der Macht](13-kuba-im-schatten-der-macht.md), Autorenentwurf 0.1, erweitert den Zyklus um eine eigenständige Anwendung derselben Maßstäbe außerhalb Israels. Drei weitere Gliederungen zu Bedrohungsspiralen, Selbstbegrenzung der Macht und ihren ersten Lernerfahrungen sind im Zyklusregister verlinkt. Keine Veröffentlichung.
 
 30.12.2026: Zwei Autorenentwürfe 0.1 erweitern die Reihe kulturübergreifend: [Wenn das Heilige der Macht dient](17-wenn-das-heilige-der-macht-dient.md) und [Die anderen Wege zum Frieden](18-die-anderen-wege-zum-frieden.md). [Vergleichsdossier](entwuerfe/kulturvergleich-macht-und-frieden.md) dokumentiert erste Quellen und offene Fragen. Keine Veröffentlichung.
+
+02.01.2027: [Wenn der Krieg wieder selbstverständlich wird](19-wenn-der-krieg-wieder-selbstverstaendlich-wird.md) (0.1) untersucht mögliche Rückwirkungen zwischen Großmächten und die Normalisierung militärischer Gewalt. Beobachtungen und vermutete Absichten bleiben getrennt. Keine Freigabe.
 
 ## Kanonischer Anschluss
 
