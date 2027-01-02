@@ -6,7 +6,7 @@
 
 Entstanden: 22.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.3 – Autorenentwurf, nicht freigegeben
+Fassung: 0.4 – Autorenentwurf, nicht freigegeben
 
 ### Was verändert sich?
 
@@ -47,15 +47,13 @@ Victor Klemperer hat in seiner 1947 erschienenen LTI beschrieben, wie die wieder
 
 Auch Gewöhnung und moralische Abstumpfung sind nicht dasselbe. Ein Mensch kann von bedrückenden Nachrichten erschöpft sein und das darin gezeigte Leid weiterhin als Unrecht erkennen.
 
-### Verantwortung für das Klima
+### Wenn Zugehörigkeit abgewertet wird
 
 Ali macht im Interview einen weiteren Unterschied: Während jüdische Linke wegen ihrer politischen Überzeugungen angegriffen werden, trifft die Feindseligkeit gegenüber arabischen Menschen eine Zugehörigkeit, die sie nicht einfach wechseln können.
 
 Auch im Gedankenbeispiel kann der betroffene Kollege der Abwertung seiner Herkunft nicht entgehen, indem er eine andere Meinung vertritt.
 
-Wer einem Menschen Gewalt antut, trägt Verantwortung für sein Handeln. Ein gesellschaftliches Klima entscheidet nicht an seiner Stelle. Umgekehrt endet die Verantwortung derjenigen, die ein solches Klima mitgestalten, nicht notwendig bei ihrer eigenen Absicht.
-
-Wer über Arbeitsplätze, politische Entscheidungen oder den Umgang mit Beschwerden bestimmt, besitzt andere Möglichkeiten, die Bedingungen zu verändern, als jemand, dessen Widerspruch mit persönlichen Nachteilen verbunden sein könnte. Eine tatsächliche Mitverursachung einer konkreten Tat muss jedoch gesondert untersucht werden. [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md) vertieft diese Frage.
+Die Verantwortung eines Menschen für sein Handeln bleibt bestehen, auch wenn ein gesellschaftliches Klima dieses Handeln begünstigt. Wer die Bedingungen dieses Klimas mitgestaltet, kann ebenfalls Verantwortung tragen; dieser Unterscheidung widmet sich [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
 ### Was Veränderung ermöglicht
 
