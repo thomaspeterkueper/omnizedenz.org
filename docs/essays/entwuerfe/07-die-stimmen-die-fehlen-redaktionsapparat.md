@@ -4,9 +4,9 @@ Thomas Peter Küper – Essaywerkstatt
 
 Entstanden: 02.01.2027  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.1 – Arbeitsnotizen, nicht freigegeben
+Fassung: 0.2 – Arbeitsnotizen, nicht freigegeben
 
-Bezug: [Essay VII, Fassung 0.4](../07-die-stimmen-die-fehlen.md). Die Fassung 0.3 bleibt über Git nachvollziehbar.
+Bezug: [Essay VII, Fassung 0.5](../07-die-stimmen-die-fehlen.md). Die Fassung 0.3 bleibt über Git nachvollziehbar.
 
 ## Prüfstand
 
@@ -37,3 +37,6 @@ Die ursprüngliche [Gliederung](entwuerfe/07-die-stimmen-die-fehlen.md) bleibt e
 ## Vor Veröffentlichung
 
 Autorenfreigabe, vollständige Lektüre der Forschungsliteratur, editionskritische Prüfung der rabbinischen Texte und Prüfung jüdischer feministischer Exegese. Die vorliegende Quellenprüfung trägt die zentralen Einzelbeobachtungen, ersetzt keinen umfassenden wissenschaftlichen Forschungsstand.
+
+
+02.01.2027: VII ist im Arbeitsplan der Hauptort für Dina/Lea/Tamar, Fuge, drei Erkenntnisebenen und die Anwendung der vier methodischen Prinzipien. Die Änderung in 0.5 beschränkt sich auf sprachliche Präzisierung und die Verlinkung dieses Apparats; keine neue Auslegung. Die umfassende Literaturlektüre bleibt offen.
