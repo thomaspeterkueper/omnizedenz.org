@@ -4,7 +4,7 @@ Thomas Peter Küper
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.19 (Arbeitsregister)
+Fassung: 0.20 (Arbeitsregister)
 
 Diese Ablage sichert die Inhalte der Gesprächswerkstatt vom 20.12.2026 außerhalb der Website-Content-Verzeichnisse. Keine Veröffentlichung als Website-Text, keine kanonische Statusänderung. Git-Repository und Branch-Sichtbarkeit sind davon getrennt.
 
@@ -19,8 +19,8 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 | [Die Ethik des Werdens](entwuerfe/05-die-ethik-des-werdens.md) | 0.1 – Gliederung |
 | [Warum Gott erschuf](entwuerfe/06-schoepfung-und-liebe.md) | 0.1 – Gliederung; Titelvorschlag |
 | [Die Stimmen, die fehlen](07-die-stimmen-die-fehlen.md) | 0.4 – Textlektüre, Auslegungsgeschichte und drei Ebenen des Verstehens; [Redaktionsapparat](entwuerfe/07-die-stimmen-die-fehlen-redaktionsapparat.md) |
-| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.6 – Autorenentwurf; Beirut, Sudan und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
-| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.2 – Autorenentwurf; moralische Gewöhnung, gesellschaftliche Bedingungen und Verantwortung |
+| [Die Versuchung der selektiven Empörung](08-die-versuchung-der-selektiven-empoerung.md) | 0.7 – Autorenentwurf; Beirut, Sudan und Selbstprüfung; [Quellenapparat separat](08-die-versuchung-der-selektiven-empoerung-quellen.md) |
+| [Wie Unrecht selbstverständlich wird](09-wie-unrecht-selbstverstaendlich-wird.md) | 0.3 – Autorenentwurf; Gewöhnung, pluralistische Ignoranz und Merkmale |
 
 22.12.2026: Essay I um den belegten Samuel-Bezug der Rede vom 19.12.2026 ergänzt; Essays I–III, VII und VIII durch gezielte Querverweise auf Essay IX verbunden. Die genaue erinnerte Formulierung ist weiter offen. Keine Veröffentlichung.
 
@@ -28,12 +28,12 @@ Die drei Haupttexte gehen auf redaktionell rekonstruierte Arbeitsfassungen zurü
 
 - [Netanjahus öffentliche Kriegsbegründungen und biblische Bezugnahmen](entwuerfe/netanjahu-kriegsbegruendungen-recherche.md) – Rechercheprotokoll 0.1, Quellenstatus und offene Originalprüfung.
 - [Hamas, Hisbollah – historische Erinnerung und politische Rechtfertigung](entwuerfe/hamas-hisbollah-kriegsbegruendungen-recherche.md) – Gegenrecherche 0.1; Selbstbeschreibungen, unabhängige Befunde, pluralistische Gegenstimmen.
-- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.6, noch kein veröffentlichungsreifer Essay; auch nichtreligiöse Fälle und Nichteskalation.
+- [Vom Anlass zur Zerstörung](entwuerfe/10-vom-anlass-zur-zerstoerung.md) – vergleichender Forschungsentwurf 0.7, mit [Pilotstudie Luxemburg/Bad Ems](entwuerfe/10-vergleich-1867-1870.md), noch kein veröffentlichungsreifer Essay.
 
 - [Die Levante – historischer Längsschnitt](entwuerfe/levante-historischer-laengsschnitt.md) – Recherche 0.2 von Frühgeschichte bis Gegenwart.
 - [Die Levante – Nachbarperspektiven](entwuerfe/levante-nachbarperspektiven.md) – Recherche 0.2 zu staatlichen, regionalen und zivilgesellschaftlichen Perspektiven.
 
-- [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) – Autorenentwurf 0.2, nicht freigegeben.
+- [Wem gehört die Vergangenheit?](entwuerfe/11-wem-gehoert-die-vergangenheit.md) – redaktioneller Entwurf 0.3, persönliche Heimatperspektive offen, nicht freigegeben.
 - [KG #503](https://github.com/thomaspeterkueper/kueper-knowledge-graph/issues/503), [ChronoMaps #1623](https://github.com/thomaspeterkueper/noxiagame/issues/1623): kulturhistorische Orts- und Handelsaufnahme. Keine Übertragung gegenwärtiger politischer Konflikte auf Fiktion/Simulation.
 
 ## Eigenständiger Essayzyklus
@@ -76,3 +76,5 @@ Die Dreiergruppe Verantwortung – Zukunft – Gedächtnis bildet hier eine eige
 ## Verbindlicher redaktioneller Abgleich für weitere Fassungen
 
 Vor Arbeiten am Zyklus immer die jeweils aktuellen Kanon- und Konsistenznotizen in OMNI, die Manuskripte in [Fluide Hermeneutik](https://github.com/thomaspeterkueper/fluide-hermeneutics.org) und die [Kontrakomologie-Grundlagen auf der Autorenseite](https://github.com/thomaspeterkueper/thomas-kueper.de/tree/main/src/content/kontrakomologie) lesen; bei Ethik zusätzlich Resonanzethik. Die eigenständige [Contracomology-Webfassade](https://github.com/thomaspeterkueper/contracomology) ist inzwischen identifiziert; sie verweist auf den KG als fachliche Quelle. Abgeglichen wurden deshalb zusätzlich [KG-0017](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/docs/KG-0017-CONTRACOMOLOGY-CANON.md), das KG-Kernmodell und die Lesegrundlagen der Autorenseite. Abgleich dokumentieren, ältere Fassungen nicht rückwirkend umdeuten. Bei Widersprüchen aktuelle Position und offene Hypothese trennen; Cross-Repo-Änderungswünsche über External Tasks. Die Gliederungen bleiben als historische Entwurfsstände erhalten. Insbesondere die alte Notwendigkeitsformel im Zeit-Gliederungsentwurf ist durch den Kanonstand 24.09.2026 überholt.
+
+02.01.2027: Essay IX 0.3, X 0.7 plus Fallstudie 0.1, XI 0.3 und XII 0.2 überarbeitet; VIII 0.7 mit Verweis auf XII. Quellen- und Redaktionsapparate ausgelagert. XI bleibt bis zur persönlichen Bearbeitung durch den Autor ein redaktioneller Entwurf. Keine Freigabe.
