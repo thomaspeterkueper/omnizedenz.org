@@ -6,7 +6,7 @@
 
 Entstanden: 20.12.2026  
 Letzte Überarbeitung: 02.01.2027  
-Fassung: 0.6 – Autorenentwurf, nicht freigegeben
+Fassung: 0.7 – Autorenentwurf, nicht freigegeben
 
 ### Warum gerade Israel?
 
@@ -26,9 +26,9 @@ Mich interessiert an dieser unterschiedlichen Akzentsetzung eine Frage, die auch
 
 Am 20. Dezember 2026 wurde von einer großen Demonstration in Beirut berichtet. Anhänger der Hisbollah protestierten gegen die Bestrebungen der libanesischen Regierung, die bewaffnete Organisation zu entwaffnen.
 
-Als ich darauf aufmerksam gemacht wurde, erschien mir die Nachricht erschreckend. Zugleich hatte ich schnell eine mögliche Erklärung zur Hand: Die Politik Israels und der USA könnte dazu beigetragen haben, die Angst der Demonstrierenden zu verstärken.
+Als ich darauf aufmerksam gemacht wurde, erschien mir die Nachricht erschreckend. Ich vermutete sehr schnell äußere Einflüsse, obwohl ich die Beweggründe der Demonstrierenden nicht kannte. Den Anlass und die Frage nach der individuellen Verantwortung beschreibe ich ausführlicher in [Verstehen ohne Rechtfertigung](entwuerfe/12-verstehen-ohne-rechtfertigung.md).
 
-Ich wusste jedoch nicht, was den Menschen dort gesagt worden war, wie sie die Lage einzeln einschätzten und warum sie sich an der Kundgebung beteiligten. Ich hatte die Verantwortung möglicher äußerer Einflüsse in den Vordergrund gerückt, bevor ich die Verantwortung der Handelnden selbst untersuchte.
+Ich hatte die Verantwortung möglicher äußerer Einflüsse in den Vordergrund gerückt, bevor ich die Verantwortung der Handelnden selbst untersuchte.
 
 Hier trifft mich meine eigene Frage. Wenn mir jemand angesichts der Zerstörung in Gaza zunächst nur die Angst der israelischen Bevölkerung als Erklärung für das Handeln ihrer Regierung anbietet, frage ich nach deren Entscheidungen und nach ihrer Verantwortung. Warum hatte ich in Beirut so schnell den Blick auf die Politik anderer gelenkt, statt ebenso nach den Entscheidungen derjenigen zu fragen, die eine bewaffnete Organisation unterstützen?
 
