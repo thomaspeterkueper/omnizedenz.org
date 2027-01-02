@@ -5,8 +5,8 @@
 **Thomas Peter Küper**
 
 Entstanden: 20.12.2026  
-Letzte Überarbeitung: 22.12.2026  
-Fassung: 0.5 – redaktionelle Arbeitsfassung (Querabgleich mit Essay I; Wortlaut- und Quellenabgleich offen)
+Letzte Überarbeitung: 02.01.2027  
+Fassung: 0.6 – redaktioneller Entwurf, Autorfreigabe offen
 
 ### 1. Das Paradox der unerfüllten Prophetie
 
@@ -32,23 +32,15 @@ Wer gegenwärtige Bedingungen versteht, kann mögliche Folgen erkennen. Seine Er
 
 Die Zukunft wäre nicht ausschließlich Gegenstand des Wissens, sondern auch Gegenstand des Werdens.
 
-### 3. Omnizedenz – das Ganze im Werden
+### 3. Erkenntnis als Bestandteil des Werdens
 
-Omnizedenz ist eine eigene philosophische Wortbildung für eine Wirklichkeit, die ihrem Werden nicht äußerlich gegenübersteht. Sie ist keine Simulationshypothese. Der Ansatz entstand aus theologischen und existenziellen Fragen und wurde mit informatischem und systemischem Denken weiterentwickelt.
-
-Das Ganze ist vollständig, aber nicht fertig. Die Teile sind wirklich unterscheidbar, ohne absolut unabhängig vom Ganzen zu sein.
-
-Nicht die Differenz ist Illusion, sondern die Selbständigkeit des Getrennten.
-
-Was im Teil geschieht, geschieht dem Ganzen. Diese ontologische Annahme bedeutet nicht, dass jedes Geschehen moralisch gebilligt oder jede Erfahrung einem göttlichen Bewusstsein zugeschrieben werden muss.
+Die [gemeinsamen Grundlagen der Omnizedenz](00-omnizedenz-grundlagen.md) beschreiben den Menschen als Teil einer relationalen Wirklichkeit. Seine Erkenntnis verändert nicht nur sein Verständnis, sondern kann durch sein Handeln auch die Bedingungen weiterer Entwicklungen verändern.
 
 Erkenntnis bleibt nicht notwendig Betrachtung. Sie kann selbst zu einem Ereignis des Werdens werden.
 
 ### 4. Möglichkeitsraum, Filter und Speicherung
 
 Der relationale Möglichkeitsraum bezeichnet nicht einfach alles Denkbare, sondern die unter gegebenen Bedingungen und Beziehungen verfügbaren Entwicklungen. Filter sind die Bedingungen, welche Möglichkeiten verwirklicht werden können. Speicherung bezeichnet die fortbestehenden Ergebnisse des Gewordenen, die weiteres Werden beeinflussen.
-
-Omnizedenz versteht Wirklichkeit als prozessual verfasst. Die frühere Formel „Dass gespielt wird, ist notwendig. Was gespielt wird, ist offen“ gehört zum Denkstand vom 15.09.2026; die behauptete metaphysische Notwendigkeit wurde am 24.09.2026 zurückgenommen. Ontologische Offenheit der Zukunft bleibt eine zu prüfende These.
 
 Eine Warnung kann zu einer neuen Bedingung werden. Sie verändert Erkenntnis, Entscheidungen und dadurch möglicherweise den Verlauf der Entwicklung. Die Folgen der Warnung können selbst wieder Teil des Gewordenen werden.
 
@@ -74,15 +66,17 @@ Auch außerhalb religiöser Zusammenhänge können begründete Warnungen eine En
 
 Wenn das angekündigte Ereignis ausbleibt, ist die Warnung dadurch nicht notwendig widerlegt. Ihr Erfolg kann darin bestehen, die Bedingungen verändert zu haben.
 
+Dafür muss die Zukunft nicht ontologisch offen sein. Auch in einem deterministischen Modell kann die Warnung eine Ursache der Sicherungsmaßnahme sein. Die Aussage, dass ohne diese Maßnahme das Bauwerk versagt hätte, bezeichnet eine kontrafaktische Beziehung, keine zweite tatsächlich existierende Geschichte. Die Wirksamkeit einer Warnung beweist daher weder freien Willen noch ontologische Offenheit.
+
 Umgekehrt ist eine nicht eingetretene Vorhersage nicht schon deshalb wahr, weil man sie nachträglich als erfolgreiche Warnung ausgibt. Der Zusammenhang zwischen ursprünglichen Bedingungen, Warnung, Handlung und Ausgang bedarf einer nachvollziehbaren Begründung. Die nicht eingetretene Alternative ist nicht direkt beobachtbar.
 
-Eine verwandte, aber nicht mit Prophetie gleichzusetzende Form der Nichtverwirklichung ist der bewusste Verzicht auf eine Handlung. Im ersten Essay dieser Reihe wird dies am Beispiel Davids erörtert, der Saul verschont. Das Unterlassen einer möglichen Tat kann weitere Spielräume bewahren; umgekehrt kann auch Nichtstun angesichts erkennbaren Unrechts Spielraum zerstören. Entscheidend sind die konkreten Alternativen, Folgen und Handlungsmöglichkeiten, nicht die bloße Tatsache, dass etwas ausbleibt.
+Eine verwandte, aber nicht mit Prophetie gleichzusetzende Form der Nichtverwirklichung ist der bewusste Verzicht auf eine Handlung. Im Israel-Essay wird dies am Beispiel Davids erörtert, der Saul verschont. Das Unterlassen einer möglichen Tat kann weitere Spielräume bewahren; umgekehrt kann auch Nichtstun angesichts erkennbaren Unrechts Spielraum zerstören. Entscheidend sind die konkreten Alternativen, Folgen und Handlungsmöglichkeiten, nicht die bloße Tatsache, dass etwas ausbleibt.
 
 Deuteronomium 18,20–22 erinnert an die Notwendigkeit der Prüfung prophetischer Aussagen. Die Frage nach Wahrheit wird durch die Frage nach Wirksamkeit ergänzt, nicht ersetzt.
 
 ### 8. Drei biblische Formen bedingter Zukunft
 
-In 1. Samuel 23,10–13 wird David über das mögliche Verhalten der Bewohner Keïlas unterrichtet. Seine Reaktion verändert die Situation, sodass die angekündigte Entwicklung nicht eintritt.
+In 1. Samuel 23,10–13 wird David über das mögliche Verhalten der Bewohner Keïlas unterrichtet. Gott beantwortet die Frage, was geschehen würde, wenn David bliebe. Dieser Text ist ein Prüfstein für Luis de Molinas Lehre vom mittleren Wissen: Gott weiß nach Molina vor seiner freien Entscheidung zur Schöpfung, wie freie Geschöpfe unter bestimmten Umständen handeln würden. Das ist mehr als Wissen darüber, was sie tun könnten. Die Keïla-Erzählung lässt eine solche Lesart zu, beweist aber weder Molinas metaphysische Voraussetzungen noch echte ontologische Offenheit. Davids Reaktion verändert die Situation, sodass die angekündigte Entwicklung nicht eintritt.
 
 Jeremia 18 beschreibt grundsätzlich das Verhältnis zwischen dem Verhalten eines Volkes und dem angekündigten Gericht.
 
@@ -100,7 +94,9 @@ Eine Gemeinschaft muss nicht nur bewahren, was geschehen ist. Sie muss auch zu v
 
 ### 10. Göttliches Wissen und die Offenheit der Zukunft
 
-Göttliches Vorwissen ist nicht notwendig Ursache menschlicher Entscheidungen. Klassische Vorstellungen göttlicher Zeitlosigkeit, Gersonides' Überlegungen zur Kontingenz und Molinas mittleres Wissen bieten unterschiedliche Zugänge. Prozesstheologie und offener Theismus sind weitere Gesprächspartner, ohne mit der Omnizedenz gleichgesetzt werden zu können.
+Göttliches Vorwissen ist nicht notwendig Ursache menschlicher Entscheidungen. Klassische Vorstellungen göttlicher Zeitlosigkeit, Gersonides' Überlegungen zur Kontingenz und das in Abschnitt 8 erläuterte mittlere Wissen Molinas bieten unterschiedliche Zugänge. Prozesstheologie und offener Theismus sind weitere Gesprächspartner, ohne mit der Omnizedenz gleichgesetzt werden zu können.
+
+Eine Gegenstimme steht in 1. Samuel 15,29: Israels Ruhm ist dort eine Gottesbezeichnung; Gott täuscht nicht und bereut nicht wie ein Mensch. Im selben Kapitel wird jedoch erzählt, dass Gott Sauls Erhebung zum König bereut (V. 11 und 35). Auch Jona 3 und Jeremia 18 erzählen von der Rücknahme angekündigten Unheils. Die Spannung zwischen göttlicher Verlässlichkeit und veränderter Beziehung ist ernst zu nehmen; eine mögliche Lesart unterscheidet Verlässlichkeit des göttlichen Handelns von Unveränderlichkeit jeder Ankündigung. Sie ist keine abschließende Exegese und kein Beweis einer offenen Zukunft. Vgl. [Essay I](01-israel-im-spiegel-seiner-propheten.md).
 
 Was wäre, wenn göttliche Vollkommenheit nicht ausschließlich als Besitz sämtlicher bereits feststehender Wahrheiten, sondern auch als umfassende Gegenwart in allem Werden gedacht werden müsste?
 
@@ -112,7 +108,7 @@ Das ist eine metaphysische Denkmöglichkeit, keine abschließende Lösung des Ve
 
 ### 11. Das Gericht als mögliche Konsequenz
 
-Unter der Annahme einer offenen Zukunft kann eine Warnung zum Bestandteil ihrer Veränderung werden. Genau diese Struktur lässt sich in Jeremia 18 erkennen.
+Eine Warnung kann zum Bestandteil der Entwicklung werden, die sie beeinflusst; die Frage nach ihrer metaphysischen Offenheit bleibt davon zu unterscheiden. Genau diese Struktur lässt sich in Jeremia 18 erkennen.
 
 Das Gericht muss nicht erst erfahren werden, damit Erkenntnis entsteht. Der Mensch muss nicht jedes Unrecht bis zu seiner letzten Konsequenz verwirklichen, um zu verstehen, wohin es führt.
 
@@ -160,14 +156,11 @@ Die Verantwortung besteht deshalb darin, rechtzeitig zu erkennen und zu handeln.
 
 ### 16. Schlussbetrachtung – Die andere Zukunft
 
-Jona muss lernen, dass die Bestätigung seiner Ankündigung nicht das höchste Ziel seiner Sendung ist. Die Rettung der Menschen besitzt einen größeren Wert.
+Die Erzählung stellt Jona vor die Frage, ob die Bestätigung seiner Ankündigung wirklich das höchste Ziel seiner Sendung ist. Die Rettung der Menschen besitzt einen größeren Wert.
 
 Göttliche Offenbarung, menschliche Erkenntnis und menschliches Handeln können Bestandteile eines gemeinsamen Werdens sein. Prophetie kann die Eröffnung dessen sein, was anders werden kann. Gericht die Begegnung mit Folgen, Gnade die Möglichkeit einer anderen Richtung und Mündigkeit die Bereitschaft, diese Möglichkeit wahrzunehmen.
 
 **Eine angekündigte Zukunft, die durch menschliche Erkenntnis und Umkehr niemals Wirklichkeit wird, ist keine verlorene Zukunft. Sie ist eine gewonnene Möglichkeit des Werdens.**
 
-### Arbeitsapparat
 
-Bibel: 1. Samuel 23,10–13; 24 (Querverweis auf [Essay I](01-israel-im-spiegel-seiner-propheten.md)); Deuteronomium 18,20–22; Jeremia 18,1–12; 26,17–23; Ezechiel 33,10–20; Amos 7–8; Jona 3–4.
-
-Philosophische Gesprächspartner (Fundstellen/Primärquellen noch abgleichen): Aristoteles, De interpretatione 9; Gersonides, Die Kriege des Herrn; Luis de Molina, Concordia (1588); Alfred North Whitehead, Process and Reality (1929); Charles Hartshorne, The Divine Relativity (1948); Abraham Joshua Heschel, The Prophets (1962); Hans Jonas, Das Prinzip Verantwortung (1979); Clark Pinnock u. a., The Openness of God (1994); Jean-Pierre Dupuy, Pour un catastrophisme éclairé (2002).
+[Quellen und Redaktionsapparat](entwuerfe/02-prophetie-redaktionsapparat.md)
